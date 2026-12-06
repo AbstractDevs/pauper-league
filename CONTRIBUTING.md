@@ -41,6 +41,8 @@ alone do not change enforcement.
 
 ## Deployment
 
-Merging does not deploy the application. Deployment remains a separate, explicitly
-authorized action using the manual **Deploy GitHub Pages** workflow. Select `main`
-and verify the intended commit before deploying.
+Every push to `main`, including a merged pull request, automatically runs the
+**Deploy GitHub Pages** workflow. It runs validation and browser tests before
+publishing the static application. Merging therefore authorizes publication of
+the change. To redeploy manually, dispatch the workflow from `main` and verify the
+intended commit.

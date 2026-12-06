@@ -92,10 +92,11 @@ change while retaining the data-service boundary.
 
 ## GitHub Pages
 
-The manual **Deploy GitHub Pages** workflow validates and publishes only
-`build/client`. Before first deployment, choose **GitHub Actions** as the Pages
-source in repository settings. Dispatch the workflow only when ready to publish.
-CI runs automatically on pull requests and pushes to `main`.
+The **Deploy GitHub Pages** workflow validates and publishes only `build/client`
+automatically on every push to `main`, including merged pull requests. GitHub Pages
+uses **GitHub Actions** as its publishing source. The workflow can also be dispatched
+manually from `main` to redeploy. CI runs automatically on pull requests and pushes
+to `main`.
 
 The deployment defaults to `/pauper-league/`. Routing, assets, and pre-rendering
 share the same base-path setting. `scripts/prepare-static.ts` moves pre-rendered
