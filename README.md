@@ -5,14 +5,18 @@ static application slice, built from real Season 0 data. Product scope lives in
 [the product plan](docs/product-plan.md); domain language lives in
 [the glossary](GLOSSARY.md).
 
+See [the development and review workflow](CONTRIBUTING.md) for branches, pull
+requests, checks, and merging.
+
 ## Run locally
 
-Use Node **26.14.0** (`nvm use`) and npm **12.2.3**. Dependencies are pinned and the
-lockfile is committed.
+Use Node **26.14.0** (`nvm use`), npm **12.2.3**, and Make (the default macOS
+`make` or GNU Make on Linux). Dependencies are pinned and the lockfile is committed.
+Run commands from the repository root.
 
 ```sh
-npm ci
-npm run dev
+make install
+make dev
 ```
 
 Open the local URL printed by Vite. Available pages are `/` and `/season-0`.
@@ -20,12 +24,22 @@ The complete leaderboard, archetype detail pages, and history import are tracked
 under [the static-site epic](https://github.com/AbstractDevs/pauper-league/issues/1).
 There are no accounts, database, or editing interface yet.
 
+Run `make` or `make help` to list all commands. To build and preview the production
+application locally:
+
+```sh
+make build
+make preview
+```
+
+Stop development and preview servers with Ctrl-C.
+
 ## Checks
 
 ```sh
-npm run check
+make check
 npx playwright install chromium
-npm run test:e2e
+make test-e2e
 ```
 
 `check` runs formatting, Oxlint, route type generation and strict TypeScript,
@@ -34,14 +48,25 @@ no SPA fallback, on desktop and mobile Chromium. CI checks both root hosting and
 the GitHub Pages repository path.
 
 ```sh
-SITE_BASE_PATH=/pauper-league/ npm run build
-SITE_BASE_PATH=/pauper-league/ npm run test:e2e
+SITE_BASE_PATH=/pauper-league/ make build
+SITE_BASE_PATH=/pauper-league/ make test-e2e
 ```
 
-`npm run format` formats source. `npm run test:watch` starts Vitest in watch mode.
+`make format` formats source. `make test-watch` starts Vitest in watch mode.
+Individual checks are available as `make format-check`, `make lint`,
+`make typecheck`, and `make test`.
 Husky runs staged linting and formatting on commit. Complete checks run in CI.
-A local production preview is available through `npm run preview` after building;
+A local production preview is available through `make preview` after building;
 use the same `SITE_BASE_PATH` for build, preview, and browser tests.
+
+## Adding commands
+
+The Makefile delegates to npm scripts, which remain the source of command behavior
+and can still be run directly. For a new workflow, add or reuse an npm script,
+then add a Makefile target with a tab-indented recipe, include it in `.PHONY`, and
+add a `## Short description` on its target line so it appears in `make help`.
+Use hyphens for Make target names (for example, `format-check` wraps
+`format:check`). Document any prerequisites or environment settings here.
 
 ## Architecture
 
