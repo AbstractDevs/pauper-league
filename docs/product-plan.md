@@ -17,6 +17,31 @@ direction, but is not a first-release requirement. Architecture planning should
 allow league concepts to exist independently of the external export format;
 details of that boundary remain to be designed.
 
+## Mobile usability
+
+Expect many users to access the league on phones. Mobile usability is a core
+requirement for every user-facing design and feature, including future organizer
+workflows. Design the narrow-screen journey alongside desktop from the outset.
+
+- Keep primary information and actions easy to find on small screens. Adapt
+  layout and information density while retaining the ability to complete the
+  same tasks on mobile.
+- Make controls comfortable to use with touch and spacing that avoids accidental
+  taps. Provide visible labels and focus states; make interactions available
+  without hover and usable with a keyboard.
+- Keep text readable without zooming and prevent page-level horizontal overflow.
+  Where wide tables need horizontal scrolling, contain it within a clearly
+  usable, keyboard-accessible region and preserve access to every column.
+- Account for mobile loading costs when adding images, media, or dependencies.
+- Include mobile behavior in acceptance criteria for user-facing work. Before
+  marking it complete, visually inspect affected screens and exercise the
+  changed journey at a narrow phone width (320–390 CSS pixels) and on desktop,
+  in both light and dark modes. Check navigation, controls, long content, and
+  applicable loading, empty, and error states. Record what was checked and any
+  remaining limitations; browser emulation should be identified as such.
+- Cover new or changed critical journeys with mobile browser tests. Automated
+  checks complement visual and interaction review.
+
 ## Learning and exploration
 
 The league emphasizes learning and exploration. The season leaderboard is one
