@@ -30,5 +30,215 @@
       "path": "data/tournaments/2026_12_05/2026_12_05.json",
       "sha256": "8caee68e6962af7b6b32140fe8ffd77831d0d7d55d494844eb5e9c74b44cb740"
     }
+  ],
+  "deckSources": [
+    {
+      "path": "data/tournaments/2026_06_06/decks/2026_06_06-EqqeAR3wQn-4ZDQ7GLtIHw.txt",
+      "sha256": "33c293e7e5d0316d47683c48bf45cca8c78769a69d275f3c4105a3ad8a950331"
+    },
+    {
+      "path": "data/tournaments/2026_06_06/decks/2026_06_06-xJeeAR7zSHel0eDShZfmxg.txt",
+      "sha256": "624ba79d2d52284d8546d3a657be9124ffd15c53548de6bebc45479c23bc0ef1"
+    },
+    {
+      "path": "data/tournaments/2026_06_06/decks/2026_06_06-xJeeAQNFG327BPT8cDKLjA.txt",
+      "sha256": "437d9b96ee3b66a471eb5066b9d3ed9681dc26894710fa44500634d86a99ab95"
+    },
+    {
+      "path": "data/tournaments/2026_06_06/decks/2026_06_06-y5eeAex2hXWe8MODkKwaEg.txt",
+      "sha256": "e2d35403996ec79c8427c85fdf35a6dba2d35d458bea22b2e63215b157b31721"
+    },
+    {
+      "path": "data/tournaments/2026_06_06/decks/2026_06_06-w5eeAZNp2XmFvTOWowaP2A.txt",
+      "sha256": "d6d6e489540eee5f98fd147075d54bb5eefb3d9fa94d419981614db8ba852b10"
+    },
+    {
+      "path": "data/tournaments/2026_06_06/decks/2026_06_06-9PGeAU_gA3OK9JGWpAKqWQ.txt",
+      "sha256": "e654ebc439d301edd7cc256bb99ca878e781c674ae5331d74acfab2b9ad30d9b"
+    },
+    {
+      "path": "data/tournaments/2026_06_06/decks/2026_06_06-9bCBxvAJ0k6seOkhhwVfwg.txt",
+      "sha256": "0559988f5b91a43e827951ee59c36fe8bd58779ba05956df6f82402654e81ca0"
+    },
+    {
+      "path": "data/tournaments/2026_06_06/decks/2026_06_06-EKTVOGum5UGET0EmpLCPZQ.txt",
+      "sha256": "5fc4b1f216b1bf04e881037e102f7a103a0edaf94ba9db686e2306e1a5376df5"
+    },
+    {
+      "path": "data/tournaments/2026_06_06/decks/2026_06_06--4CB1UrDkE6jw71_ue20uQ.txt",
+      "sha256": "44926cbf3dc6d47b0bfae83ec1aea56e73964d074dd06c7db1b0e33db9558b60"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/decks/2026_07_19-0jPIz8BHyUesKglIPCdSjg.txt",
+      "sha256": "95971609c4333a6e85d17b196e3409227c11a48e7ff41f2428fa06a51e821dc3"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/decks/2026_07_19-jxTEhUpjBU2IvVwaQW9sNA.txt",
+      "sha256": "b396d5e84418932aee447346ae41c48be9c34222b63ac6aba593e7a629c0b3b7"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/decks/2026_07_19-L1lELtth_E-AcdPBFXhq9g.txt",
+      "sha256": "a481a792131a2e893db3be0f2e3edf6bdb80c522bb2957022bd648fad5d56812"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/decks/2026_07_19-0XBRPPzj9UOtlmvwGs70ew.txt",
+      "sha256": "437d9b96ee3b66a471eb5066b9d3ed9681dc26894710fa44500634d86a99ab95"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/decks/2026_07_19-thyxVxVPPEK2O2xogcQumA.txt",
+      "sha256": "daf96db9a5d978a42aaa21b2a9297f0ea4a5a86ed2912d1cee4b0b775cf00bbf"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/decks/2026_07_19-tFQlM55cc0u5dMLmx29C7A.txt",
+      "sha256": "16c23db7c2344e79631280a1c05d2a0c96225467484afd43e858263b49a62e7d"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/decks/2026_07_19-X6zBUpxitE-I6eMEm__KuA.txt",
+      "sha256": "76c9ebb299f7f001d11d44758507948d911d15d214030e6367a90bae85191c9a"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/decks/2026_07_19-yImfASS2wHmKU9daOZGDIw.txt",
+      "sha256": "5fc4b1f216b1bf04e881037e102f7a103a0edaf94ba9db686e2306e1a5376df5"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/decks/2026_07_19-tHbYa1NJ1UWvcqCHOidHOg.txt",
+      "sha256": "d1293f5fb0712aa161f97e544d49f90ebc3c21857104a89e06c2fec3c60762dd"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/decks/2026_07_19-zpPi9lmqTkmzj30dEVlhvw.txt",
+      "sha256": "c7dd4dabd55c4d1faac24c46ef8d623d5ee5564cf6bf2e45e980e7d909d98d5c"
+    },
+    {
+      "path": "data/tournaments/2026_08_16/decks/2026_08_16-QLE_XgEq3ky31U1dbqGceA.txt",
+      "sha256": "0a14545fda7152698629e7f8d4aff53752d6ae884add9ce2b5475836ff66616c"
+    },
+    {
+      "path": "data/tournaments/2026_08_16/decks/2026_08_16-T0leTjk_4UmJqNcKj3W7xA.txt",
+      "sha256": "446a03e2be96192839ad201a433ffa7c49542786970c4ba52b1b0d31392423c7"
+    },
+    {
+      "path": "data/tournaments/2026_08_16/decks/2026_08_16-NMlpXpGwpEix4IHXakDBvw.txt",
+      "sha256": "9630f66243dca7a2caf1d7cc99a689c36eb3498c574fae3bb9d707c7caf3fbf1"
+    },
+    {
+      "path": "data/tournaments/2026_08_16/decks/2026_08_16-vli3jrMwREu_9vkZb9XHtw.txt",
+      "sha256": "a5372de9fae0e17d138f287d3fcf53faf1b61932ca163e528566c455d121f8e7"
+    },
+    {
+      "path": "data/tournaments/2026_08_16/decks/2026_08_16-TXzKSCxoYkaqNUXBePpfQQ.txt",
+      "sha256": "48ff3e19c273f1e007aaaf27eedd90fecb43f32fcda566c3307011cb3f1ab3ab"
+    },
+    {
+      "path": "data/tournaments/2026_08_16/decks/2026_08_16-DyhpDtn8OEGxpJ0hMNaIWw.txt",
+      "sha256": "1781bf36fbbb80ef8aba64a0dac558de51e5d933c4f26a4e34302b0b1232061a"
+    },
+    {
+      "path": "data/tournaments/2026_08_16/decks/2026_08_16-6596CwEjzkS9ugIJfPdJTQ.txt",
+      "sha256": "d6f06bb349970f7461258ec94216d6e2606fe5206b2bc42304fe14dcfc2aaa18"
+    },
+    {
+      "path": "data/tournaments/2026_08_16/decks/2026_08_16-4WTC7gQx_k6ybhf6zXAWAw.txt",
+      "sha256": "e7351593844701c1b45eb6de27fa946b2c540be4417a4455cf1ba3b525d04317"
+    },
+    {
+      "path": "data/tournaments/2026_08_16/decks/2026_08_16-AB7ARQyNbkaox-fisGdWEg.txt",
+      "sha256": "d44e568e52a6e57634846ff77212ada8669277051f2837e156b1d4b58a348ec6"
+    },
+    {
+      "path": "data/tournaments/2026_09_26/decks/2026_09_26-3J-N2-9flk6wNhmaYDIheg.txt",
+      "sha256": "d520175f30fd002038d06535c83442f5c2e13f6e6b2aa9409a29bfee32e66751"
+    },
+    {
+      "path": "data/tournaments/2026_09_26/decks/2026_09_26-mzPwn7MG8EavJD9xEON02g.txt",
+      "sha256": "efa1b0b2ea60d033771d39bec6208571d2e54e879d74912da9d7a1a147ac9af3"
+    },
+    {
+      "path": "data/tournaments/2026_09_26/decks/2026_09_26-vkOgs8kgzkKa54062EpDgQ.txt",
+      "sha256": "48ff3e19c273f1e007aaaf27eedd90fecb43f32fcda566c3307011cb3f1ab3ab"
+    },
+    {
+      "path": "data/tournaments/2026_09_26/decks/2026_09_26-hj3gOQUlVku9_pRtyV2sOQ.txt",
+      "sha256": "1dd48711be8487f252cbba547c134e782c7dbc3eeb3b01b740eeee0305130719"
+    },
+    {
+      "path": "data/tournaments/2026_09_26/decks/2026_09_26-Y44SHDdnM066djsCqLkMvw.txt",
+      "sha256": "8ebf0a289ac8e2056f41ba10b783158ab3c3f513e44832009d30e6905db0ccbb"
+    },
+    {
+      "path": "data/tournaments/2026_09_26/decks/2026_09_26-xQbWh-cqy0mql_aaXQjE3w.txt",
+      "sha256": "42090df9e6ab61a3b3290267abf1f042b505f7937565195c00f3087aa0090688"
+    },
+    {
+      "path": "data/tournaments/2026_09_26/decks/2026_09_26-J58RVKPqaEOEjbt5OODlWA.txt",
+      "sha256": "f8f393cc3c95fbc8829d8950c3dd9239214f98e5056c9afaa2c059ec4039a314"
+    },
+    {
+      "path": "data/tournaments/2026_10_17/decks/2026_10_17-F3OhAfvdFn-p1j213oOQOA.txt",
+      "sha256": "d520175f30fd002038d06535c83442f5c2e13f6e6b2aa9409a29bfee32e66751"
+    },
+    {
+      "path": "data/tournaments/2026_10_17/decks/2026_10_17-6R1LJJo8PUOIJNpWrGIOkw.txt",
+      "sha256": "f2dc8a78e9126b23fb8f08954e4422e8d403a043fac258e483a67e8eba6ffac9"
+    },
+    {
+      "path": "data/tournaments/2026_10_17/decks/2026_10_17-NNMPs2eWUU22X_7_KyiiXw.txt",
+      "sha256": "2de602a6a0fe3378c6b16ffd543509f2f2028be13e4d6f1dca35c76a25779a11"
+    },
+    {
+      "path": "data/tournaments/2026_10_17/decks/2026_10_17-S4KhAYkgLXmRSv5-kmGhYg.txt",
+      "sha256": "cf175049a0673c70b1acc882e921d9c1acbdac26c808d15fcecd3b099673ac82"
+    },
+    {
+      "path": "data/tournaments/2026_10_17/decks/2026_10_17-Uk0atTGK6ESrYDJEj66hRg.txt",
+      "sha256": "e41779df08ad6152232fdf603cd9a119ef13b4ddf32ece1b238b2bba91d1e30f"
+    },
+    {
+      "path": "data/tournaments/2026_10_17/decks/2026_10_17-eYKhATFXeXiVxsKdP8oJ7A.txt",
+      "sha256": "11e0e58511a962bd539b16c6ed0e841bf32f799cf999ba7b7716927835e90b2a"
+    },
+    {
+      "path": "data/tournaments/2026_10_17/decks/2026_10_17-YVj7l9ss_kuHfJLUr2CKqw.txt",
+      "sha256": "126310f77bb9ea6195d6fe63c3639a2959f3ddb8e93503b532861dc8ef090851"
+    },
+    {
+      "path": "data/tournaments/2026_11_15/decks/2026_11_15-PIHOsaf8t025_j6DFOa87Q.txt",
+      "sha256": "2ed752333d89a43315e3b340c6ddac81fcf3630d8a8e75ed2a77d8196ca0d103"
+    },
+    {
+      "path": "data/tournaments/2026_11_15/decks/2026_11_15-Icm9-J2Yq0aJp7rAbeIzlg.txt",
+      "sha256": "b7b8e676932379b88e5025da47010a8ee8e0543dca635c1f3458cfc48f829185"
+    },
+    {
+      "path": "data/tournaments/2026_11_15/decks/2026_11_15-h2jcfdtr80yY29ZyZpvaAQ.txt",
+      "sha256": "2ed2e6b33a695925da220aac8f54719cc6382e7ef546862018a23b9096210eed"
+    },
+    {
+      "path": "data/tournaments/2026_11_15/decks/2026_11_15-yto3FPERPXEO5Eymi9PjZQg.txt",
+      "sha256": "9c911278d66aef9d4a164a2e595211c188e41e6385f30b26341efd7e0becb89e"
+    },
+    {
+      "path": "data/tournaments/2026_12_05/decks/2026_12_05-5sf-4dU6G0OTn8iO7_1ISg.txt",
+      "sha256": "d2dbc1887efaa60ea51e08a863f8f1bb1659f0711a6dd68acab7346f2fbf5aab"
+    },
+    {
+      "path": "data/tournaments/2026_12_05/decks/2026_12_05-P-qLsjhXNUCDdBebXoej3w.txt",
+      "sha256": "48ff3e19c273f1e007aaaf27eedd90fecb43f32fcda566c3307011cb3f1ab3ab"
+    },
+    {
+      "path": "data/tournaments/2026_12_05/decks/2026_12_05-sN-_yJqYOEqlSxU_fp8Low.txt",
+      "sha256": "e289c3480c9a7a68d7c541b9f3c8beb8f5cfd06a81b67af4b0490ac9ba76a406"
+    },
+    {
+      "path": "data/tournaments/2026_12_05/decks/2026_12_05-dkMHoUh7TEaV-8NV2OUzAw.txt",
+      "sha256": "be11fada841fcee93f62606f3f438583a59a24d1745ba3567d3dd6dc13e851f2"
+    },
+    {
+      "path": "data/tournaments/2026_12_05/decks/2026_12_05-Qs2fKJItNUeq4PZ2XRIpdw.txt",
+      "sha256": "5fd8b65caa6f960dd80cdf83e1a3c6eb5e72cb61c5ebbd60230907d4b2ec5756"
+    },
+    {
+      "path": "data/tournaments/2026_12_05/decks/2026_12_05-Tz1s1s9XK0KIp_YcVwBdlw.txt",
+      "sha256": "74280a3c71dedb67a78ae188dde4b39afcfecfc3950f20ef3c25390bbf401ed6"
+    }
   ]
 }

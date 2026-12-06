@@ -1,6 +1,6 @@
 .DEFAULT_GOAL := help
 
-.PHONY: help install dev build preview check lint typecheck format format-check test test-watch test-e2e import-leaderboard-results
+.PHONY: help install dev build preview check lint typecheck format format-check test test-watch test-e2e import-leaderboard-results import-history
 
 help: ## List available commands
 	@awk 'BEGIN { FS = ":.*## " } /^[a-zA-Z0-9_-]+:.*## / { printf "  %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
@@ -43,3 +43,6 @@ test-e2e: ## Run browser tests against the built application
 
 import-leaderboard-results: ## Enrich result records (PROTOTYPE_ROOT=/path/to/prototype)
 	npm run import:leaderboard-results -- "$(PROTOTYPE_ROOT)"
+
+import-history: ## Rebuild Season 0 history (PROTOTYPE_ROOT=/path/to/prototype)
+	npm run import:history -- "$(PROTOTYPE_ROOT)"
