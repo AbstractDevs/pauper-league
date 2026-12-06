@@ -16,16 +16,15 @@ export default function Season({
       <section className="page-intro">
         <Link to="/">League home</Link>
         <p className="eyebrow">June–December 2026 · Complete</p>
-        <h1>Our first chapter.</h1>
+        <h1>Season 0</h1>
         <p>
           {summary.players} players, {summary.events} events, and{" "}
-          {summary.archetypes.length} different archetypes. A look back at
-          Season 0.
+          {summary.archetypes.length} archetypes.
         </p>
       </section>
       <section id="events" className="section-block">
         <div className="section-heading">
-          <h2>The events</h2>
+          <h2>Events</h2>
           <Badge variant="outline" className="text-sm h-7">
             Season 0
           </Badge>
@@ -65,15 +64,8 @@ export default function Season({
       </section>
       <section id="archetypes" className="section-block">
         <div className="section-heading">
-          <div>
-            <p className="eyebrow">The decks we played</p>
-            <h2>Room for every idea.</h2>
-          </div>
-          <p>
-            Archetype names follow the source exports.
-            <br />
-            Detailed archetype pages are coming later.
-          </p>
+          <h2>Deck archetypes</h2>
+          <p>Archetype names follow the source exports.</p>
         </div>
         <div className="archetype-grid">
           {summary.archetypes.map((a) => (

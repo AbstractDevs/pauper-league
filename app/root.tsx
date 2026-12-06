@@ -54,10 +54,7 @@ export default function App() {
         <Outlet />
       </main>
       <footer className="shell site-footer">
-        <div>
-          <strong>Good games. Better together.</strong>
-          <p>An Abstract Games community project.</p>
-        </div>
+        <p>An Abstract Games community project.</p>
         <p>
           Magic: The Gathering imagery © Wizards of the Coast.
           <br />
