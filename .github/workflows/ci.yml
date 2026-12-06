@@ -20,10 +20,11 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm install --global npm@12.2.3
-      - run: npm ci
-      - run: npm run check
+      - run: make help
+      - run: make install
+      - run: make check
       - run: npx playwright install --with-deps chromium
-      - run: npm run test:e2e
+      - run: make test-e2e
       - uses: actions/upload-artifact@v4
         if: failure()
         with:
