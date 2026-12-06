@@ -60,12 +60,12 @@ p {
 h1,
 h2,
 h3 {
+  font-family: "DM Sans", "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  font-weight: 700;
   text-wrap: balance;
 }
 h1,
 h2 {
-  font-family: Georgia, "Times New Roman", serif;
-  font-weight: 700;
   letter-spacing: -0.04em;
   line-height: 1.12;
 }
@@ -271,7 +271,6 @@ nav a[aria-current="page"] {
 }
 .event-list h3 {
   font-size: 1rem;
-  font-weight: 600;
 }
 .event-meta {
   margin-left: auto;
@@ -348,10 +347,6 @@ tbody th {
   padding: 24px;
   border: 1px solid var(--color-border);
   border-radius: 5px;
-}
-.archetype-card h3 {
-  font-family: Georgia, serif;
-  font-weight: 700;
 }
 .archetype-card p {
   font-size: 0.875rem;
@@ -526,9 +521,7 @@ tbody th {
   background: var(--surface);
 }
 .archetype-card h3 {
-  font-family: inherit;
   font-size: 1.0625rem;
-  font-weight: 600;
 }
 thead th {
   font-size: 0.6875rem;
