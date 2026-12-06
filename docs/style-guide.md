@@ -72,3 +72,31 @@ Keep essential information available without hover. Follow the
 [mobile usability requirements](product-plan.md#mobile-usability) for acceptance
 criteria and validation, including both themes. Check intermediate widths as
 well as phone and desktop: container sizing can expose issues between breakpoints.
+
+## Leaderboards and player results
+
+Start the leaderboard directly with a compact page heading, season context, and
+player search above the table. Do not add a separate hero or introductory slogan.
+Place compact, single-select view chips beneath the heading. Use a slim visible
+pill with a larger touch target, a filled green selected state, and wrapping on
+phones. Label the upcoming season and show a clear empty state without a table
+or search control until it has results.
+
+Order standings columns as rank, player, points, events, match record, match win
+percentage, game record, and game win percentage.
+Keep rank narrow at every screen width. Center numeric headers and values;
+player names stay left-aligned in a consistent-width column beside rank.
+Visible statistic columns share the remaining width equally.
+Show a solid trophy icon beside the player’s name for full-season 3–0 finishes,
+adding a ×N multiplier for multiple trophies. Include an accessible total and a
+visible legend; omit icons for zero trophies. Points receive modest typographic
+emphasis. Hide trailing columns from right to left as the table’s available
+width shrinks; always retain rank, player, and points without horizontal
+scrolling. Player names wrap when necessary. A visible hint directs readers to
+player pages for every statistic. Search and column sorting preserve season ranks. Default to ascending rank;
+use accessible header buttons with direction indicators and aria-sort.
+
+Distinguish best-five points and rank from full-season statistics in visible
+copy. Put the provisional scoring explanation in a keyboard-accessible details
+element. Player pages use compact statistic blocks and event rows that stack on
+phones; counted-event badges remain visible without hover.

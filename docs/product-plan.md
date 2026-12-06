@@ -86,14 +86,52 @@ hosting capabilities, and resource organization remain to be decided.
 ## Season leaderboard
 
 Proceed with the prototype's best-five-events scoring: three points per match
-win, one per draw, with match win percentage and then game win percentage as
-ranking tiebreakers. These rules remain provisional while the league explores
+win, one per draw, with match win percentage and then game win percentage across
+those same five events as ranking tiebreakers. These rules remain provisional
+while the league explores
 its scoring approach; they are not confirmed historical official rules.
 
 The season leaderboard and other statistical views serve different purposes.
 All-event exploration should remain available independently of which events
-count toward the leaderboard. Remaining scoring details should be confirmed
-before implementation.
+count toward the leaderboard. The agreed provisional rules are:
+
+- Select up to five completed events by points, then match win percentage, then
+  game win percentage, then recency; use the higher stable event ID for otherwise
+  identical selections. Include every participant, including zero-point players.
+- Calculate percentages from combined records as wins divided by wins plus
+  losses, excluding draws. No decisive results displays “—” and ranks as zero.
+- Include awarded bye wins and game scores. Players equal on selected-event
+  points and both percentages share competition ranks (1, 2, 2, 4).
+- Only points and rank use selected events. Display full-season trophies,
+  attendance, match/game records, and match/game win percentages. Trophies mean exactly 3–0, including byes.
+- Default `/leaderboards` to ascending rank with player search and sortable
+  columns. Sorting changes display order without changing season ranks. Its eight columns are
+  rank, player, points, events, match record, match win percentage, game record,
+  and game win percentage. Show trophies as a solid icon
+  beside player names, with a ×N multiplier for multiple trophies. Hide columns from right to left
+  as available width shrinks, always showing rank, player, and points. All
+  statistics remain available on the player page.
+- Minimal player pages show season rank and counted points, full-season records
+  and percentages, and event results identifying which events count. Deeper
+  analysis and further player-page design remain future work.
+
+## Leaderboard views
+
+Provide single-select view chips for Lifetime, Current season, and individual
+historical seasons. Lifetime counts every completed event once, with no best-five
+cap; rank uses total points, then match and game win percentages across those
+events. Individual seasons retain best-five scoring. Sorting defaults to rank
+and search resets when switching views.
+
+Season 1 is currently a virtual upcoming season with no events or participants.
+The Current season chip opens it and explains that the season has not yet begun.
+Do not infer a start date or populate it with historical participants. Its chip
+is labeled “Current Season”; the view heading identifies Season 1.
+
+Selections are bookmarkable through the `view` query parameter (`lifetime`,
+`current`, or a season ID). Existing unqualified URLs continue to show Season 0.
+Player links and their return navigation retain the selected scope so points,
+ranks, and counted-event markers agree with the originating leaderboard.
 
 ## Initial design phase and historical data
 
