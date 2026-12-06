@@ -51,7 +51,7 @@ export default function Home({
               {
                 value: summary.players,
                 label: "players",
-                to: "/season-0#events",
+                to: "/leaderboards",
               },
               {
                 value: summary.events,

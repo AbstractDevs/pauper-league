@@ -87,12 +87,12 @@ test("theme switching works when storage is blocked", async ({ page }) => {
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
 });
 
-test("hero summary links open the relevant season sections", async ({
+test("hero summary links open the relevant league pages and sections", async ({
   page,
 }) => {
   for (const { name, heading } of [
     { name: "7 events", heading: "Events" },
-    { name: "17 players", heading: "Events" },
+    { name: "17 players", heading: "Leaderboards" },
     { name: "27 archetypes", heading: "Deck archetypes" },
     { name: "75 matches", heading: "Events" },
   ]) {

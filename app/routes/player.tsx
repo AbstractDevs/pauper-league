@@ -1,0 +1,134 @@
+import { Link } from "react-router";
+import { Badge } from "~/components/ui/badge";
+import { formatPercentage, formatRecord } from "~/domain/leaderboard";
+import { eventDate } from "~/lib/date";
+import { loadLeaderboardViews } from "~/services/leaderboard.server";
+import { useLeaderboardView } from "~/lib/leaderboard-view";
+import type { Route } from "./+types/player";
+
+export async function loader({ params }: Route.LoaderArgs) {
+  const { views } = await loadLeaderboardViews();
+  const profiles = views.flatMap(({ players, ...view }) => {
+    const player = players.find((player) => player.slug === params.playerSlug);
+    return player ? [{ ...view, player }] : [];
+  });
+  if (!profiles.length) throw new Response("Player not found", { status: 404 });
+  return { profiles };
+}
+export const meta: Route.MetaFunction = ({ loaderData }) => [
+  {
+    title: `${loaderData?.profiles[0]?.player.name ?? "Player not found"} — Abstract Pauper`,
+  },
+];
+
+export default function Player({
+  loaderData: { profiles },
+}: Route.ComponentProps) {
+  const view = useLeaderboardView(profiles);
+  const { player } = view;
+  const counted = player.events.filter((event) => event.counted).length;
+  return (
+    <>
+      <section className="page-intro">
+        <Link to={`/leaderboards?view=${view.query}`}>
+          Back to leaderboards
+        </Link>
+        <p className="eyebrow">{view.name} · Player</p>
+        <h1>{player.name}</h1>
+        <p>
+          Rank {player.rank} · {player.selected.points} points from {counted}{" "}
+          counted {counted === 1 ? "event" : "events"}.
+        </p>
+        <p className="player-scoring-note">
+          Provisional standings ·{" "}
+          <Link to={`/leaderboards?view=${view.query}#scoring`}>
+            How scoring works
+          </Link>
+        </p>
+      </section>
+      <section className="section-block" aria-labelledby="full-season-heading">
+        <div className="section-heading">
+          <h2 id="full-season-heading">
+            {view.lifetime ? "Lifetime statistics" : "Full season"}
+          </h2>
+          <p>
+            All {player.events.length} events
+            {view.lifetime
+              ? " across the league."
+              : ", including those outside your best five."}
+          </p>
+        </div>
+        <dl className="player-stats">
+          {[
+            ["Events attended", player.events.length],
+            ["Trophies", player.fullSeason.trophies],
+            ["Match record", formatRecord(player.fullSeason.matchRecord)],
+            [
+              "Match win percentage",
+              formatPercentage(player.fullSeason.matchRecord),
+            ],
+            ["Game record", formatRecord(player.fullSeason.gameRecord)],
+            [
+              "Game win percentage",
+              formatPercentage(player.fullSeason.gameRecord),
+            ],
+          ].map(([label, value]) => (
+            <div key={label}>
+              <dt>{label}</dt>
+              <dd>{value}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="data-note">
+          Records are wins–losses–draws. Win percentages exclude draws; “—”
+          means no decisive results. Awarded byes are included. Trophies mark
+          3–0 events.
+        </p>
+      </section>
+      <section
+        className="section-block player-events"
+        aria-labelledby="player-events-heading"
+      >
+        <div className="section-heading">
+          <h2 id="player-events-heading">Event results</h2>
+          <p>
+            {counted} of {player.events.length} events count toward leaderboard
+            points and rank.
+          </p>
+        </div>
+        {player.events.map((event) => (
+          <article className="player-event" key={event.id}>
+            <div className="player-event-heading">
+              <div>
+                <p className="event-date">{eventDate(event.date)}</p>
+                <h3>{event.name}</h3>
+                <p className="event-archetype">{event.archetype}</p>
+              </div>
+              <Badge variant={event.counted ? "default" : "outline"}>
+                {event.counted ? "Counts toward leaderboard" : "Not counted"}
+              </Badge>
+            </div>
+            <dl className="event-results">
+              <div>
+                <dt>Match record</dt>
+                <dd>{formatRecord(event.matchRecord)}</dd>
+              </div>
+              <div>
+                <dt>Game record</dt>
+                <dd>{formatRecord(event.gameRecord)}</dd>
+              </div>
+              <div>
+                <dt>Event points</dt>
+                <dd>{event.points}</dd>
+              </div>
+              <div>
+                <dt>Trophy</dt>
+                <dd>{event.trophy ? "3–0 finish" : "—"}</dd>
+              </div>
+            </dl>
+          </article>
+        ))}
+      </section>
+    </>
+  );
+}

@@ -14,55 +14,145 @@
           "playerId": "6",
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 3,
+            "losses": 0,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 6,
+            "losses": 2,
+            "draws": 0
+          }
         },
         {
           "playerId": "8",
           "playerName": "Nick B",
           "archetype": "Mono Red Madness",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 1
+          },
+          "gameRecord": {
+            "wins": 5,
+            "losses": 3,
+            "draws": 1
+          }
         },
         {
           "playerId": "4",
           "playerName": "Chase H",
           "archetype": "Dimir Terror",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 3,
+            "draws": 0
+          }
         },
         {
           "playerId": "5",
           "playerName": "Greg S",
           "archetype": "White Weenie",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 1
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 3,
+            "draws": 1
+          }
         },
         {
           "playerId": "2",
           "playerName": "Alex M",
           "archetype": "Grixis Affinity",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 1
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 3,
+            "draws": 1
+          }
         },
         {
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 1
+          },
+          "gameRecord": {
+            "wins": 3,
+            "losses": 3,
+            "draws": 1
+          }
         },
         {
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Boros Synthesizer",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "1",
           "playerName": "Alex L",
           "archetype": "Altar Tron",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 2,
+            "losses": 5,
+            "draws": 0
+          }
         },
         {
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "Monster Tron",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 4,
+            "draws": 0
+          }
         }
       ]
     },
@@ -78,61 +168,161 @@
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "GW Bogles",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 3,
+            "losses": 0,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 6,
+            "losses": 2,
+            "draws": 0
+          }
         },
         {
           "playerId": "2",
           "playerName": "Alex M",
           "archetype": "Naya Gates",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 1
+          },
+          "gameRecord": {
+            "wins": 5,
+            "losses": 1,
+            "draws": 0
+          }
         },
         {
           "playerId": "6",
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 5,
+            "losses": 3,
+            "draws": 0
+          }
         },
         {
           "playerId": "4",
           "playerName": "Chase H",
           "archetype": "Dimir Terror",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 5,
+            "losses": 3,
+            "draws": 0
+          }
         },
         {
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 5,
+            "losses": 2,
+            "draws": 0
+          }
         },
         {
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "Elves",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 2,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "5",
           "playerName": "Greg S",
           "archetype": "Dimir Terror",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 3,
+            "losses": 5,
+            "draws": 0
+          }
         },
         {
           "playerId": "1",
           "playerName": "Alex L",
           "archetype": "Altar Tron",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 3,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "11",
           "playerName": "Ben B",
           "archetype": "Grixis Affinity",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 0,
+            "losses": 2,
+            "draws": 1
+          },
+          "gameRecord": {
+            "wins": 1,
+            "losses": 5,
+            "draws": 0
+          }
         },
         {
           "playerId": "10",
           "playerName": "Lily M",
           "archetype": "Golgari Food",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 0,
+            "losses": 3,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 0,
+            "losses": 6,
+            "draws": 0
+          }
         }
       ]
     },
@@ -148,55 +338,145 @@
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "Grixis Affinity",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 0,
+            "draws": 1
+          },
+          "gameRecord": {
+            "wins": 5,
+            "losses": 1,
+            "draws": 1
+          }
         },
         {
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Persistent Petitioners",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 3,
+            "draws": 0
+          }
         },
         {
           "playerId": "6",
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 3,
+            "draws": 0
+          }
         },
         {
           "playerId": "8",
           "playerName": "Nick B",
           "archetype": "Rakdos Madness",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 5,
+            "losses": 2,
+            "draws": 0
+          }
         },
         {
           "playerId": "4",
           "playerName": "Chase H",
           "archetype": "Jund Wildfire",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 2
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 2,
+            "draws": 2
+          }
         },
         {
           "playerId": "5",
           "playerName": "Greg S",
           "archetype": "Eggs Tron",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 1,
+            "draws": 1
+          },
+          "gameRecord": {
+            "wins": 3,
+            "losses": 3,
+            "draws": 0
+          }
         },
         {
           "playerId": "13",
           "playerName": "Will O",
           "archetype": "Jund Wildfire",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 3,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "12",
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 2,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "14",
           "playerName": "Nate M",
           "archetype": "Golgari Food",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 0,
+            "losses": 1,
+            "draws": 2
+          },
+          "gameRecord": {
+            "wins": 2,
+            "losses": 4,
+            "draws": 1
+          }
         }
       ]
     },
@@ -212,49 +492,119 @@
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 3,
+            "losses": 0,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 5,
+            "losses": 1,
+            "draws": 1
+          }
         },
         {
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "Elves",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 5,
+            "losses": 2,
+            "draws": 0
+          }
         },
         {
           "playerId": "4",
           "playerName": "Chase H",
           "archetype": "Jund Wildfire",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 2,
+            "draws": 1
+          }
         },
         {
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Mono Blue Faeries",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 3,
+            "draws": 0
+          }
         },
         {
           "playerId": "8",
           "playerName": "Nick B",
           "archetype": "Mono Red Rally",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 3,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "12",
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 3,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "6",
           "playerName": "Jens H",
           "archetype": "Reality Acid",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 2,
+            "losses": 4,
+            "draws": 0
+          }
         }
       ]
     },
     {
       "id": "8",
-      "name": "2026.10.17 Pauper League - October \u201826",
+      "name": "2026.10.17 Pauper League - October ‘26",
       "date": "2026-10-17",
       "rounds": 3,
       "playedMatches": 9,
@@ -264,43 +614,113 @@
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 3,
+            "losses": 0,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 6,
+            "losses": 0,
+            "draws": 0
+          }
         },
         {
           "playerId": "12",
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 3,
+            "draws": 0
+          }
         },
         {
           "playerId": "14",
           "playerName": "Nate M",
           "archetype": "Golgari Gardens",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 2,
+            "draws": 0
+          }
         },
         {
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "White Weenie",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 2,
+            "draws": 0
+          }
         },
         {
           "playerId": "5",
           "playerName": "Greg S",
           "archetype": "Gruul Eldrazi",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 2,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "15",
           "playerName": "Sam D",
           "archetype": "Monster Tron",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 2,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Mono Black Sacrifice",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 3,
+            "losses": 4,
+            "draws": 0
+          }
         }
       ]
     },
@@ -316,31 +736,71 @@
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Dimir Control",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 2,
+            "draws": 0
+          }
         },
         {
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "Altar Tron",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 3,
+            "draws": 0
+          }
         },
         {
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Cycling Storm",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 3,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "6",
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 3,
+            "losses": 5,
+            "draws": 0
+          }
         }
       ]
     },
     {
       "id": "10",
-      "name": "2026.12.5 Pauper League - December \u201826",
+      "name": "2026.12.5 Pauper League - December ‘26",
       "date": "2026-12-05",
       "rounds": 3,
       "playedMatches": 12,
@@ -350,49 +810,129 @@
           "playerId": "15",
           "playerName": "Sam D",
           "archetype": "GW Bogles",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 3,
+            "losses": 0,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 6,
+            "losses": 1,
+            "draws": 0
+          }
         },
         {
           "playerId": "4",
           "playerName": "Chase H",
           "archetype": "Jund Wildfire",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 3,
+            "draws": 0
+          }
         },
         {
           "playerId": "16",
           "playerName": "Tanner B",
           "archetype": "Grixis Affinity",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 2,
+            "draws": 0
+          }
         },
         {
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Hot Dogs",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 5,
+            "losses": 2,
+            "draws": 0
+          }
         },
         {
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "UG Turbofog",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 2,
+            "losses": 1,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 4,
+            "draws": 0
+          }
         },
         {
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Dimir Control",
-          "hasDecklist": true
+          "hasDecklist": true,
+          "matchRecord": {
+            "wins": 1,
+            "losses": 2,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 4,
+            "losses": 5,
+            "draws": 0
+          }
         },
         {
           "playerId": "17",
           "playerName": "Dan C",
           "archetype": "Dimir Poison",
-          "hasDecklist": false
+          "hasDecklist": false,
+          "matchRecord": {
+            "wins": 0,
+            "losses": 3,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 0,
+            "losses": 6,
+            "draws": 0
+          }
         },
         {
           "playerId": "12",
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
-          "hasDecklist": false
+          "hasDecklist": false,
+          "matchRecord": {
+            "wins": 0,
+            "losses": 3,
+            "draws": 0
+          },
+          "gameRecord": {
+            "wins": 2,
+            "losses": 6,
+            "draws": 0
+          }
         }
       ]
     }

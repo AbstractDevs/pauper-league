@@ -19,9 +19,9 @@ make install
 make dev
 ```
 
-Open the local URL printed by Vite. Available pages are `/` and `/season-0`.
-The complete leaderboard, archetype detail pages, and history import are tracked
-under [the static-site epic](https://github.com/AbstractDevs/pauper-league/issues/1).
+Open the local URL printed by Vite. Available pages are `/`, `/season-0`, `/leaderboards`,
+and `/players/:playerSlug` (for example, `/players/josh-e`) for each Season 0 participant. Archetype detail pages
+and the full history import are tracked under [the static-site epic](https://github.com/AbstractDevs/pauper-league/issues/1).
 There are no accounts, database, or editing interface yet.
 
 Run `make` or `make help` to list all commands. To build and preview the production
@@ -57,7 +57,17 @@ Individual checks are available as `make format-check`, `make lint`,
 `make typecheck`, and `make test`.
 Husky runs staged linting and formatting on commit. Complete checks run in CI.
 A local production preview is available through `make preview` after building;
-use the same `SITE_BASE_PATH` for build, preview, and browser tests.
+use the same `SITE_BASE_PATH` for build, preview, and browser tests. Set `PORT`
+for preview and browser tests when the default port (4173) is already occupied.
+
+To reproduce leaderboard records from the provenance-pinned local prototype:
+
+```sh
+make import-leaderboard-results PROTOTYPE_ROOT=/path/to/pauper-unwrapped
+```
+
+This validates and enriches existing Season 0 entries; see
+[data provenance](app/data/README.md) for its scope.
 
 ## Adding commands
 
@@ -76,7 +86,7 @@ Use hyphens for Make target names (for example, `format-check` wraps
   implementation. Schema failures become `InvalidLeagueData` errors.
 - `app/services/overview.server.ts`: the boundary where route loaders run an
   Effect and receive ordinary typed data. These loaders run at build time.
-- `app/data/`: normalized public summary fixture and source-file provenance.
+- `app/data/`: normalized public participation/result fixture and source-file provenance.
 - `app/routes/`: page components and loaders.
 - `app/components/ui/`: owned shadcn/ui components using Base UI primitives.
 - `app/app.css`: Tailwind tokens and the initial editorial visual treatment.
@@ -101,9 +111,11 @@ to `main`.
 The deployment defaults to `/pauper-league/`. Routing, assets, and pre-rendering
 share the same base-path setting. `scripts/prepare-static.ts` moves pre-rendered
 pages from React Router’s basename directory to the Pages artifact root.
-Both current pages are generated as HTML so
-bookmarks and refreshes work without a runtime server. Future dynamic route
-pages must be enumerated for pre-rendering when added. A data/content change
+All public pages are generated as HTML so bookmarks and refreshes work without
+a runtime server. Player routes use lowercase first-name/last-initial slugs, validated for uniqueness
+across participants; source IDs remain the data identity. Routes are enumerated
+from the fixture; future dynamic
+route pages must also be enumerated for pre-rendering when added. A data/content change
 requires rebuilding.
 
 The future domain is **pauper.abstract-games.org** under **abstract-games.org**.

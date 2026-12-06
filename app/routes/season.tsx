@@ -21,6 +21,7 @@ export default function Season({
           {summary.players} players, {summary.events} events, and{" "}
           {summary.archetypes.length} archetypes.
         </p>
+        <Link to="/leaderboards">View season standings</Link>
       </section>
       <section id="events" className="section-block">
         <div className="section-heading">
