@@ -1,6 +1,6 @@
 .DEFAULT_GOAL := help
 
-.PHONY: help install dev build preview check lint typecheck format format-check test test-watch test-e2e
+.PHONY: help install dev build preview check lint typecheck format format-check test test-watch test-e2e import-leaderboard-results
 
 help: ## List available commands
 	@awk 'BEGIN { FS = ":.*## " } /^[a-zA-Z0-9_-]+:.*## / { printf "  %-16s %s\n", $$1, $$2 }' $(MAKEFILE_LIST)
@@ -40,3 +40,6 @@ test-watch: ## Run unit tests in watch mode
 
 test-e2e: ## Run browser tests against the built application
 	npm run test:e2e
+
+import-leaderboard-results: ## Enrich result records (PROTOTYPE_ROOT=/path/to/prototype)
+	npm run import:leaderboard-results -- "$(PROTOTYPE_ROOT)"

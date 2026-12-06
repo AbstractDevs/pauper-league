@@ -20,6 +20,8 @@ describe("Season 0 public snapshot", () => {
       playerName: "Player",
       archetype: "Deck",
       hasDecklist: true,
+      matchRecord: { wins: 0, losses: 0, draws: 0 },
+      gameRecord: { wins: 0, losses: 0, draws: 0 },
     };
     const season: Season = {
       id: "test",

@@ -5,11 +5,19 @@ const Count = Schema.Number.check(
   Schema.isGreaterThanOrEqualTo(0)
 );
 const NonEmpty = Schema.String.check(Schema.isMinLength(1));
+export const ResultRecord = Schema.Struct({
+  wins: Count,
+  losses: Count,
+  draws: Count,
+});
+export type ResultRecord = typeof ResultRecord.Type;
 const Entry = Schema.Struct({
   playerId: NonEmpty,
   playerName: NonEmpty,
   archetype: NonEmpty,
   hasDecklist: Schema.Boolean,
+  matchRecord: ResultRecord,
+  gameRecord: ResultRecord,
 });
 const Event = Schema.Struct({
   id: NonEmpty,
