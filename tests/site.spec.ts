@@ -53,3 +53,74 @@ test("keyboard users can skip navigation", async ({ page }) => {
     page.getByRole("link", { name: "Skip to content" })
   ).toBeFocused();
 });
+
+test("theme follows the system until chosen, then persists across pages and reloads", async ({
+  page,
+}) => {
+  await page.emulateMedia({ colorScheme: "dark" });
+  await page.goto("./");
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await page.emulateMedia({ colorScheme: "light" });
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+  await page.getByRole("button", { name: "Toggle color theme" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await page.getByRole("link", { name: "View Season 0", exact: true }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+  await page.getByRole("button", { name: "Toggle color theme" }).click();
+  await page.reload();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+});
+
+test("theme switching works when storage is blocked", async ({ page }) => {
+  await page.addInitScript(() => {
+    Object.defineProperty(window, "localStorage", {
+      get() {
+        throw new Error("Storage unavailable");
+      },
+    });
+  });
+  await page.emulateMedia({ colorScheme: "light" });
+  await page.goto("./");
+  await page.getByRole("button", { name: "Toggle color theme" }).click();
+  await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
+});
+
+test("hero summary links open the relevant season sections", async ({
+  page,
+}) => {
+  for (const { name, heading } of [
+    { name: "7 events", heading: "Events" },
+    { name: "17 players", heading: "Events" },
+    { name: "27 archetypes", heading: "Deck archetypes" },
+    { name: "75 matches", heading: "Events" },
+  ]) {
+    await page.goto("./");
+    await page.getByRole("link", { name, exact: true }).click();
+    await expect(
+      page.getByRole("heading", { name: heading, exact: true })
+    ).toBeInViewport();
+  }
+});
+
+test("summary labels stay inside their links across responsive widths", async ({
+  page,
+}) => {
+  for (const width of [320, 390, 701, 768, 900, 1024, 1280]) {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("./");
+    for (const link of await page.locator(".summary-link").all()) {
+      const box = await link.boundingBox();
+      const label = await link.locator(".summary-label").boundingBox();
+      expect(box).not.toBeNull();
+      expect(label).not.toBeNull();
+      if (box && label) {
+        expect(
+          label.x + label.width,
+          `label at ${width}px`
+        ).toBeLessThanOrEqual(box.x + box.width);
+      }
+    }
+  }
+});
