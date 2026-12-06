@@ -10,13 +10,28 @@ import {
 import type { Route } from "./+types/root";
 import { Layers3 } from "lucide-react";
 import "./app.css";
+import { ThemeToggle, themeScript } from "~/components/theme-toggle";
+
+export const links: Route.LinksFunction = () => [
+  { rel: "preconnect", href: "https://fonts.googleapis.com" },
+  {
+    rel: "preconnect",
+    href: "https://fonts.gstatic.com",
+    crossOrigin: "anonymous",
+  },
+  {
+    rel: "stylesheet",
+    href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@700&display=swap",
+  },
+];
 
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <Meta />
         <Links />
       </head>
@@ -42,12 +57,15 @@ export default function App() {
               abstract<span className="wordmark-light"> / pauper</span>
             </span>
           </NavLink>
-          <nav aria-label="Main navigation">
-            <NavLink to="/" end>
-              League home
-            </NavLink>
-            <NavLink to="/season-0">Season 0</NavLink>
-          </nav>
+          <div className="header-actions">
+            <nav aria-label="Main navigation">
+              <NavLink to="/" end>
+                Home
+              </NavLink>
+              <NavLink to="/season-0">Season 0</NavLink>
+            </nav>
+            <ThemeToggle />
+          </div>
         </div>
       </header>
       <main id="main" className="shell">

@@ -1,5 +1,5 @@
 import { Link } from "react-router";
-import { Layers3, Users } from "lucide-react";
+import { ArrowUpRight, Layers3 } from "lucide-react";
 import { Badge } from "~/components/ui/badge";
 import { buttonVariants } from "~/components/ui/button";
 import { loadOverview } from "~/services/overview.server";
@@ -23,6 +23,7 @@ export default function Home({
     <>
       <section className="hero">
         <div className="hero-copy">
+          <p className="eyebrow">Abstract Games · Pauper</p>
           <h1>Abstract Pauper League</h1>
           <p className="hero-description">
             View Season 0 events, participation, and deck archetypes.
@@ -36,67 +37,48 @@ export default function Home({
             View Season 0
           </Link>
         </div>
-        <figure
-          className="hero-art"
-          aria-label="Three Pauper cards: Nihil Spellbomb, Malevolent Rumble, and Breath Weapon"
-        >
-          <img
-            className="playing-card card-left"
-            src={`${import.meta.env.BASE_URL}cards/nihil-spellbomb.jpg`}
-            alt=""
-          />
-          <img
-            className="playing-card card-right"
-            src={`${import.meta.env.BASE_URL}cards/breath-weapon.jpg`}
-            alt=""
-          />
-          <img
-            className="playing-card card-center"
-            src={`${import.meta.env.BASE_URL}cards/malevolent-rumble.jpg`}
-            alt=""
-          />
-        </figure>
-      </section>
-      <section className="season-strip" aria-label="Season 0 at a glance">
-        <div>
-          <Badge variant="outline" className="text-sm h-7">
-            Season 0 · Complete
-          </Badge>
-          <p>June–December 2026</p>
-        </div>
-        <dl>
-          {[
-            [summary.events, "events"],
-            [summary.players, "players"],
-            [summary.archetypes.length, "archetypes"],
-            [summary.playedMatches, "matches played"],
-          ].map(([value, label]) => (
-            <div key={label}>
-              <dt>{label}</dt>
-              <dd>{value}</dd>
-            </div>
-          ))}
-        </dl>
-      </section>
-      <section className="section-block">
-        <div className="section-heading">
-          <h2>Season 0 overview</h2>
-        </div>
-        <div className="discovery-grid">
-          <article className="discovery-card forest">
-            <Layers3 aria-hidden="true" />
-            <h3>{summary.archetypes.length} archetypes</h3>
-            <Link to="/season-0#archetypes">View archetypes</Link>
-          </article>
-          <article className="discovery-card">
-            <Users aria-hidden="true" />
-            <h3>{summary.players} players</h3>
-            <p>
-              {summary.entries} event entries across {summary.events} events.
-            </p>
-            <Link to="/season-0#events">View events</Link>
-          </article>
-        </div>
+        <section className="season-summary" aria-label="Season 0 at a glance">
+          <div>
+            <Link to="/season-0" className="season-summary-heading">
+              <Badge variant="outline" className="text-sm h-7">
+                Season 0 · Complete
+              </Badge>
+            </Link>
+            <p>June–December 2026</p>
+          </div>
+          <ul className="summary-links">
+            {[
+              {
+                value: summary.players,
+                label: "players",
+                to: "/season-0#events",
+              },
+              {
+                value: summary.events,
+                label: "events",
+                to: "/season-0#events",
+              },
+              {
+                value: summary.archetypes.length,
+                label: "archetypes",
+                to: "/season-0#archetypes",
+              },
+              {
+                value: summary.playedMatches,
+                label: "matches",
+                to: "/season-0#events",
+              },
+            ].map(({ value, label, to }) => (
+              <li key={label}>
+                <Link to={to} className="summary-link">
+                  <span className="summary-value">{value}</span>
+                  <span className="summary-label">{label}</span>
+                  <ArrowUpRight size={16} aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       </section>
       <section className="section-block recent-section">
         <div>

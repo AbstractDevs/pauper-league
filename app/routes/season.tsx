@@ -29,7 +29,13 @@ export default function Season({
             Season 0
           </Badge>
         </div>
-        <div className="table-scroll">
+        <section
+          className="table-scroll"
+          aria-label="Season 0 events table"
+          // Keyboard users need focus here to scroll the wide table.
+          // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex
+          tabIndex={0}
+        >
           <table>
             <caption className="sr-only">Completed Season 0 events</caption>
             <thead>
@@ -56,7 +62,7 @@ export default function Season({
               ))}
             </tbody>
           </table>
-        </div>
+        </section>
         <p className="data-note">
           Played matches exclude byes. Decklist coverage counts captured lists;
           linked lists may have changed after the event.
