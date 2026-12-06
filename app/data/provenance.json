@@ -1,0 +1,34 @@
+{
+  "sourceRepository": "pauper-unwrapped",
+  "capturedOn": "2026-12-06",
+  "sources": [
+    {
+      "path": "data/tournaments/2026_06_06/2026_06_06.json",
+      "sha256": "a0a3b1c105e488067e561823470d9651715b50b3c055e500cbd042329ae268e8"
+    },
+    {
+      "path": "data/tournaments/2026_07_19/2026_07_19.json",
+      "sha256": "acf54957ba5c543814b8618ae7fa522b659e284c16edfa47664f0c29b7198ace"
+    },
+    {
+      "path": "data/tournaments/2026_08_16/2026_08_16.json",
+      "sha256": "b64b3b09de26a1921fa5f11030c3e3c9f2efe49572cdde7b8f10ba6eabe30971"
+    },
+    {
+      "path": "data/tournaments/2026_09_26/2026_09_26.json",
+      "sha256": "b60075cd35559561e95cd26602895f99a331701c71e36fdc89e59b578ea36806"
+    },
+    {
+      "path": "data/tournaments/2026_10_17/2026_10_17.json",
+      "sha256": "3529b73f365e200b34ad2c1e433655e887a6207e24833c6f09346b90cb38a626"
+    },
+    {
+      "path": "data/tournaments/2026_11_15/2026_11_15.json",
+      "sha256": "2a6a76b6a9f2b45997965caaa534c335eb5d1840bcf55c7aa615592f5ee674cb"
+    },
+    {
+      "path": "data/tournaments/2026_12_05/2026_12_05.json",
+      "sha256": "8caee68e6962af7b6b32140fe8ffd77831d0d7d55d494844eb5e9c74b44cb740"
+    }
+  ]
+}

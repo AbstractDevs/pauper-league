@@ -1,0 +1,8 @@
+node_modules
+build
+.react-router
+coverage
+playwright-report
+test-results
+package-lock.json
+app/data/season-0.json

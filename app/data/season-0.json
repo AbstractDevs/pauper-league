@@ -1,0 +1,400 @@
+{
+  "id": "season-0",
+  "name": "Season 0",
+  "events": [
+    {
+      "id": "1",
+      "name": "2026.06.06 Pauper League - June '26",
+      "date": "2026-06-06",
+      "rounds": 3,
+      "playedMatches": 12,
+      "byes": 3,
+      "entries": [
+        {
+          "playerId": "6",
+          "playerName": "Jens H",
+          "archetype": "UWx Familiar",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "8",
+          "playerName": "Nick B",
+          "archetype": "Mono Red Madness",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "4",
+          "playerName": "Chase H",
+          "archetype": "Dimir Terror",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "5",
+          "playerName": "Greg S",
+          "archetype": "White Weenie",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "2",
+          "playerName": "Alex M",
+          "archetype": "Grixis Affinity",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "3",
+          "playerName": "Brenden B",
+          "archetype": "Naya Gates",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "9",
+          "playerName": "Sam E",
+          "archetype": "Boros Synthesizer",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "1",
+          "playerName": "Alex L",
+          "archetype": "Altar Tron",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "7",
+          "playerName": "Josh E",
+          "archetype": "Monster Tron",
+          "hasDecklist": true
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "2026.07.15 Pauper League - July '26",
+      "date": "2026-07-19",
+      "rounds": 3,
+      "playedMatches": 15,
+      "byes": 0,
+      "entries": [
+        {
+          "playerId": "9",
+          "playerName": "Sam E",
+          "archetype": "GW Bogles",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "2",
+          "playerName": "Alex M",
+          "archetype": "Naya Gates",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "6",
+          "playerName": "Jens H",
+          "archetype": "UWx Familiar",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "4",
+          "playerName": "Chase H",
+          "archetype": "Dimir Terror",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "3",
+          "playerName": "Brenden B",
+          "archetype": "Naya Gates",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "7",
+          "playerName": "Josh E",
+          "archetype": "Elves",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "5",
+          "playerName": "Greg S",
+          "archetype": "Dimir Terror",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "1",
+          "playerName": "Alex L",
+          "archetype": "Altar Tron",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "11",
+          "playerName": "Ben B",
+          "archetype": "Grixis Affinity",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "10",
+          "playerName": "Lily M",
+          "archetype": "Golgari Food",
+          "hasDecklist": true
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "2026.08.16 Pauper League - August '26",
+      "date": "2026-08-16",
+      "rounds": 3,
+      "playedMatches": 12,
+      "byes": 3,
+      "entries": [
+        {
+          "playerId": "7",
+          "playerName": "Josh E",
+          "archetype": "Grixis Affinity",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "9",
+          "playerName": "Sam E",
+          "archetype": "Persistent Petitioners",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "6",
+          "playerName": "Jens H",
+          "archetype": "UWx Familiar",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "8",
+          "playerName": "Nick B",
+          "archetype": "Rakdos Madness",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "4",
+          "playerName": "Chase H",
+          "archetype": "Jund Wildfire",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "5",
+          "playerName": "Greg S",
+          "archetype": "Eggs Tron",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "13",
+          "playerName": "Will O",
+          "archetype": "Jund Wildfire",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "12",
+          "playerName": "Nick A",
+          "archetype": "Gruul Eldrazi",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "14",
+          "playerName": "Nate M",
+          "archetype": "Golgari Food",
+          "hasDecklist": true
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "2026.09.26 Pauper League - September '26",
+      "date": "2026-09-26",
+      "rounds": 3,
+      "playedMatches": 9,
+      "byes": 3,
+      "entries": [
+        {
+          "playerId": "3",
+          "playerName": "Brenden B",
+          "archetype": "Naya Gates",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "7",
+          "playerName": "Josh E",
+          "archetype": "Elves",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "4",
+          "playerName": "Chase H",
+          "archetype": "Jund Wildfire",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "9",
+          "playerName": "Sam E",
+          "archetype": "Mono Blue Faeries",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "8",
+          "playerName": "Nick B",
+          "archetype": "Mono Red Rally",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "12",
+          "playerName": "Nick A",
+          "archetype": "Gruul Eldrazi",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "6",
+          "playerName": "Jens H",
+          "archetype": "Reality Acid",
+          "hasDecklist": true
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "2026.10.17 Pauper League - October \u201826",
+      "date": "2026-10-17",
+      "rounds": 3,
+      "playedMatches": 9,
+      "byes": 3,
+      "entries": [
+        {
+          "playerId": "3",
+          "playerName": "Brenden B",
+          "archetype": "Naya Gates",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "12",
+          "playerName": "Nick A",
+          "archetype": "Gruul Eldrazi",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "14",
+          "playerName": "Nate M",
+          "archetype": "Golgari Gardens",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "7",
+          "playerName": "Josh E",
+          "archetype": "White Weenie",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "5",
+          "playerName": "Greg S",
+          "archetype": "Gruul Eldrazi",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "15",
+          "playerName": "Sam D",
+          "archetype": "Monster Tron",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "9",
+          "playerName": "Sam E",
+          "archetype": "Mono Black Sacrifice",
+          "hasDecklist": true
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "2026.11.15 Pauper League - November '26",
+      "date": "2026-11-15",
+      "rounds": 3,
+      "playedMatches": 6,
+      "byes": 0,
+      "entries": [
+        {
+          "playerId": "3",
+          "playerName": "Brenden B",
+          "archetype": "Dimir Control",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "7",
+          "playerName": "Josh E",
+          "archetype": "Altar Tron",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "9",
+          "playerName": "Sam E",
+          "archetype": "Cycling Storm",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "6",
+          "playerName": "Jens H",
+          "archetype": "UWx Familiar",
+          "hasDecklist": true
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "2026.12.5 Pauper League - December \u201826",
+      "date": "2026-12-05",
+      "rounds": 3,
+      "playedMatches": 12,
+      "byes": 0,
+      "entries": [
+        {
+          "playerId": "15",
+          "playerName": "Sam D",
+          "archetype": "GW Bogles",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "4",
+          "playerName": "Chase H",
+          "archetype": "Jund Wildfire",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "16",
+          "playerName": "Tanner B",
+          "archetype": "Grixis Affinity",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "9",
+          "playerName": "Sam E",
+          "archetype": "Hot Dogs",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "7",
+          "playerName": "Josh E",
+          "archetype": "UG Turbofog",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "3",
+          "playerName": "Brenden B",
+          "archetype": "Dimir Control",
+          "hasDecklist": true
+        },
+        {
+          "playerId": "17",
+          "playerName": "Dan C",
+          "archetype": "Dimir Poison",
+          "hasDecklist": false
+        },
+        {
+          "playerId": "12",
+          "playerName": "Nick A",
+          "archetype": "Gruul Eldrazi",
+          "hasDecklist": false
+        }
+      ]
+    }
+  ]
+}

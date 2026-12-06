@@ -1,0 +1,83 @@
+import {
+  Links,
+  Meta,
+  NavLink,
+  Outlet,
+  Scripts,
+  ScrollRestoration,
+  isRouteErrorResponse,
+} from "react-router";
+import type { Route } from "./+types/root";
+import { Layers3 } from "lucide-react";
+import "./app.css";
+
+export function Layout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="en">
+      <head>
+        <meta charSet="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <Meta />
+        <Links />
+      </head>
+      <body>
+        <a className="skip-link" href="#main">
+          Skip to content
+        </a>
+        {children}
+        <ScrollRestoration />
+        <Scripts />
+      </body>
+    </html>
+  );
+}
+export default function App() {
+  return (
+    <>
+      <header className="site-header">
+        <div className="shell header-inner">
+          <NavLink to="/" className="wordmark">
+            <Layers3 size={25} aria-hidden="true" />
+            <span>
+              abstract<span className="wordmark-light"> / pauper</span>
+            </span>
+          </NavLink>
+          <nav aria-label="Main navigation">
+            <NavLink to="/" end>
+              League home
+            </NavLink>
+            <NavLink to="/season-0">Season 0</NavLink>
+          </nav>
+        </div>
+      </header>
+      <main id="main" className="shell">
+        <Outlet />
+      </main>
+      <footer className="shell site-footer">
+        <div>
+          <strong>Good games. Better together.</strong>
+          <p>An Abstract Games community project.</p>
+        </div>
+        <p>
+          Magic: The Gathering imagery © Wizards of the Coast.
+          <br />
+          Independent community site. Card images via Scryfall.
+        </p>
+      </footer>
+    </>
+  );
+}
+export function ErrorBoundary({ error }: Route.ErrorBoundaryProps) {
+  const notFound = isRouteErrorResponse(error) && error.status === 404;
+  return (
+    <main id="main" className="shell error-page">
+      <h1>{notFound ? "Page not found" : "We couldn’t load this page"}</h1>
+      <p>
+        {notFound
+          ? "This page may have moved."
+          : "Please try again. If the problem continues, let an organizer know."}
+      </p>
+      <a href={import.meta.env.BASE_URL}>Return to the league</a>
+    </main>
+  );
+}

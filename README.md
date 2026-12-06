@@ -1,0 +1,96 @@
+# Abstract Pauper
+
+A league for learning, experimenting, and sharing good games. This is the first
+static application slice, built from real Season 0 data. Product scope lives in
+[the product plan](docs/product-plan.md); domain language lives in
+[the glossary](GLOSSARY.md).
+
+## Run locally
+
+Use Node **26.14.0** (`nvm use`) and npm **12.2.3**. Dependencies are pinned and the
+lockfile is committed.
+
+```sh
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. Available pages are `/` and `/season-0`.
+The complete leaderboard, archetype detail pages, and history import are tracked
+under [the static-site epic](https://github.com/AbstractDevs/pauper-league/issues/1).
+There are no accounts, database, or editing interface yet.
+
+## Checks
+
+```sh
+npm run check
+npx playwright install chromium
+npm run test:e2e
+```
+
+`check` runs formatting, Oxlint, route type generation and strict TypeScript,
+Vitest, and a production build. Browser tests use the **built static files**, with
+no SPA fallback, on desktop and mobile Chromium. CI checks both root hosting and
+the GitHub Pages repository path.
+
+```sh
+SITE_BASE_PATH=/pauper-league/ npm run build
+SITE_BASE_PATH=/pauper-league/ npm run test:e2e
+```
+
+`npm run format` formats source. `npm run test:watch` starts Vitest in watch mode.
+Husky runs staged linting and formatting on commit. Complete checks run in CI.
+A local production preview is available through `npm run preview` after building;
+use the same `SITE_BASE_PATH` for build, preview, and browser tests.
+
+## Architecture
+
+- `app/domain/`: Effect schemas and pure statistical functions. No React or
+  provider-specific JSON shapes.
+- `app/services/league.ts`: the `LeagueData` Effect service and a static
+  implementation. Schema failures become `InvalidLeagueData` errors.
+- `app/services/overview.server.ts`: the boundary where route loaders run an
+  Effect and receive ordinary typed data. These loaders run at build time.
+- `app/data/`: normalized public summary fixture and source-file provenance.
+- `app/routes/`: page components and loaders.
+- `app/components/ui/`: owned shadcn/ui components using Base UI primitives.
+- `app/app.css`: Tailwind tokens and the initial editorial visual treatment.
+
+Start learning Effect with `app/services/league.test.ts`: it demonstrates typed
+failure handling and replacing a service without changing its consumer. Keep
+simple calculations pure and React presentation ordinary. Add abstractions when
+there is an actual second behavior to support.
+
+The fixture currently summarizes seven completed events; it is not the complete
+match/deck history model. Detailed import is tracked in issue #3. The UI can
+change while retaining the data-service boundary.
+
+## GitHub Pages
+
+The manual **Deploy GitHub Pages** workflow validates and publishes only
+`build/client`. Before first deployment, choose **GitHub Actions** as the Pages
+source in repository settings. Dispatch the workflow only when ready to publish.
+CI runs automatically on pull requests and pushes to `main`.
+
+The deployment defaults to `/pauper-league/`. Routing, assets, and pre-rendering
+share the same base-path setting. `scripts/prepare-static.ts` moves pre-rendered
+pages from React Router’s basename directory to the Pages artifact root.
+Both current pages are generated as HTML so
+bookmarks and refreshes work without a runtime server. Future dynamic route
+pages must be enumerated for pre-rendering when added. A data/content change
+requires rebuilding.
+
+The future domain is **pauper.abstract-games.org** under **abstract-games.org**.
+When ready, configure and verify it in GitHub Pages, configure DNS, set the
+repository Actions variable `SITE_BASE_PATH` to `/`, and rebuild/deploy. No DNS,
+custom-domain setting, or `CNAME` is activated by this foundation.
+
+Backend hosting will be selected later for authentication, private drafts,
+imports, and editing. Never place secrets or unpublished data in public fixtures
+or browser assets.
+
+## Data and artwork
+
+See [data provenance](app/data/README.md). Card images are cached from the
+existing prototype, supplied by Scryfall; Magic: The Gathering imagery belongs
+to Wizards of the Coast. This is an independent community project.
