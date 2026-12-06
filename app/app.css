@@ -109,9 +109,9 @@ nav a[aria-current="page"] {
 }
 .hero {
   display: grid;
-  grid-template-columns: 1.15fr 1fr;
+  grid-template-columns: minmax(0, 1fr) 280px;
   gap: 30px;
-  padding: 68px 0 64px;
+  padding: 32px 0;
   align-items: center;
 }
 .eyebrow {
@@ -120,83 +120,39 @@ nav a[aria-current="page"] {
   font-size: 0.75rem;
   font-weight: 700;
 }
-.hero .eyebrow {
-  margin-bottom: 24px;
-}
-.hero h1 em {
-  color: #607559;
-  font-weight: 400;
-}
 .hero-description {
-  margin: 26px 0 28px;
+  margin: 16px 0 20px;
   max-width: 470px;
   color: #566158;
   font-size: 1.0625rem;
   line-height: 1.8;
 }
-.hero-footnote {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 24px;
-  font-size: 0.8125rem;
-  color: #59635b;
-}
-.small-line {
-  width: 24px;
-  height: 1px;
-  background: #7f8a76;
-}
 .hero-art {
-  height: 430px;
+  height: 230px;
+  margin: 0;
   position: relative;
   isolation: isolate;
-  background: #e8ede2;
-  border-radius: 48% 48% 4px 4px;
-  overflow: hidden;
-}
-.art-orbit {
-  position: absolute;
-  border: 1px solid #bcc8b0;
-  border-radius: 50%;
-  width: 370px;
-  height: 370px;
-  left: 50%;
-  top: 15px;
-  transform: translateX(-50%);
 }
 .playing-card {
   width: 39%;
   position: absolute;
-  border-radius: 10px;
-  box-shadow: 0 18px 30px #18362035;
+  border-radius: 5px;
+  box-shadow: 0 4px 10px #18362020;
 }
 .card-left {
   left: 8%;
-  top: 100px;
-  transform: rotate(-17deg);
+  top: 45px;
+  transform: rotate(-10deg);
 }
 .card-right {
   right: 7%;
-  top: 100px;
-  transform: rotate(17deg);
+  top: 45px;
+  transform: rotate(10deg);
 }
 .card-center {
-  left: 30%;
-  top: 65px;
-  transform: rotate(-3deg);
+  left: 30.5%;
+  top: 25px;
   z-index: 1;
-}
-.art-caption {
-  position: absolute;
-  bottom: 22px;
-  left: 0;
-  right: 0;
-  text-align: center;
-  font-family: Georgia, serif;
-  font-style: italic;
-  color: #4d634b;
-  font-size: 1rem;
 }
 .season-strip {
   display: flex;
@@ -233,7 +189,7 @@ nav a[aria-current="page"] {
   margin-top: 5px;
 }
 .section-block {
-  padding: 54px 0;
+  padding: 32px 0;
   scroll-margin-top: 24px;
 }
 .section-heading {
@@ -252,7 +208,7 @@ nav a[aria-current="page"] {
 }
 .discovery-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
 }
 .discovery-card {
@@ -262,15 +218,10 @@ nav a[aria-current="page"] {
   display: flex;
   flex-direction: column;
   align-items: start;
-  min-height: 340px;
   border-radius: 5px;
 }
 .discovery-card > svg {
   margin-bottom: 24px;
-}
-.discovery-card .eyebrow {
-  font-size: 0.6875rem;
-  margin-bottom: 10px;
 }
 .discovery-card h3 {
   font-family: Georgia, serif;
@@ -284,12 +235,9 @@ nav a[aria-current="page"] {
   opacity: 0.9;
   margin-bottom: 24px;
 }
-.discovery-card a,
-.quiet-label {
+.discovery-card a {
   margin-top: auto;
   font-size: 0.875rem;
-}
-.discovery-card a {
   text-decoration: underline;
   font-weight: 600;
 }
@@ -298,29 +246,14 @@ nav a[aria-current="page"] {
   color: #fff;
   border-color: #264b3a;
 }
-.discovery-card.lavender {
-  background: #eeedf3;
-  border-color: #dfdce9;
-}
-.quiet-label {
-  color: #625e70;
-  font-style: italic;
-}
 .recent-section {
   display: grid;
   grid-template-columns: 1fr 2fr;
   gap: 70px;
   border-top: 1px solid var(--color-border);
 }
-.recent-section .eyebrow {
-  margin-bottom: 14px;
-}
 .recent-section h2 {
   margin-bottom: 16px;
-}
-.recent-section > div > p:not(.eyebrow) {
-  color: #59635b;
-  margin-bottom: 24px;
 }
 .recent-section a {
   font-weight: 600;
@@ -381,12 +314,6 @@ nav a[aria-current="page"] {
   padding-block: 30px;
   font-size: 0.8125rem;
   color: #59635b;
-}
-.site-footer strong {
-  color: #263b2e;
-  font-family: Georgia, serif;
-  font-size: 1.1rem;
-  font-weight: 400;
 }
 .page-intro {
   padding-top: 54px;
@@ -472,9 +399,6 @@ tbody th {
   .hero {
     gap: 24px;
   }
-  .hero-art {
-    height: 360px;
-  }
   .season-strip dl {
     gap: 30px;
   }
@@ -506,13 +430,11 @@ tbody th {
     padding: 40px 0;
   }
   .hero-art {
-    height: 370px;
-    max-width: 420px;
-    width: 100%;
-    margin: 10px auto 0;
+    width: min(100%, 280px);
+    margin: 0 auto;
   }
   .hero h1 {
-    font-size: 3.15rem;
+    font-size: 2.5rem;
   }
   .season-strip {
     align-items: start;
@@ -539,9 +461,6 @@ tbody th {
   .archetype-grid {
     grid-template-columns: 1fr;
   }
-  .discovery-card {
-    min-height: 300px;
-  }
   .recent-section {
     gap: 30px;
   }
@@ -558,10 +477,6 @@ tbody th {
   .event-meta {
     white-space: normal;
     min-width: 95px;
-  }
-  .art-orbit {
-    width: 320px;
-    height: 320px;
   }
   td,
   th {

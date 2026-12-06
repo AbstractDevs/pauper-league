@@ -8,14 +8,10 @@ test("public pages render, navigate, and refresh on a static server", async ({
   const home = await page.goto("./");
   expect(home?.status()).toBe(200);
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
-    "Common cards."
+    "Abstract Pauper League"
   );
-  await page
-    .getByRole("link", { name: "Explore Season 0", exact: true })
-    .click();
-  await expect(
-    page.getByRole("heading", { name: "Our first chapter." })
-  ).toBeVisible();
+  await page.getByRole("link", { name: "View Season 0", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Season 0" })).toBeVisible();
   const refresh = await page.reload();
   expect(refresh?.status()).toBe(200);
   await expect(page.getByRole("table")).toBeVisible();
@@ -34,7 +30,7 @@ test("direct detail links, images, and unknown paths behave honestly", async ({
   const direct = await page.goto("season-0");
   expect(direct?.status()).toBe(200);
   await expect(
-    page.getByRole("heading", { name: "Room for every idea." })
+    page.getByRole("heading", { name: "Deck archetypes" })
   ).toBeVisible();
   await page.goto("./");
   for (const image of await page.locator("img").all()) {
