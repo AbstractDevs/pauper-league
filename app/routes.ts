@@ -5,5 +5,7 @@ export default [
   route("season-1", "routes/season.tsx"),
   route("leaderboards", "routes/leaderboards.tsx"),
   route("archetypes/:archetypeId", "routes/archetype.tsx"),
+  route("decks/:deckId", "routes/deck.tsx"),
+  route("events/:eventId", "routes/event.tsx"),
   route("players/:playerSlug", "routes/player.tsx"),
 ] satisfies RouteConfig;

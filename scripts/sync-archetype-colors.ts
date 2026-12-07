@@ -8,6 +8,11 @@ import {
   type CardMana,
 } from "../app/domain/archetype-colors.ts";
 
+import {
+  findScryfallCard,
+  scryfallCardBatches,
+} from "./lib/scryfall-collection.ts";
+
 const history = Schema.decodeUnknownSync(History)(
   JSON.parse(await readFile("app/data/history-1.json", "utf8"))
 );
@@ -39,33 +44,14 @@ const Response = Schema.Struct({
   not_found: Schema.Array(Schema.Unknown),
 });
 const cards: CardMana[] = [];
-for (let start = 0; start < names.length; start += 75) {
-  if (start) await new Promise((resolve) => setTimeout(resolve, 120));
-  const response = await fetch("https://api.scryfall.com/cards/collection", {
-    method: "POST",
-    headers: {
-      "User-Agent": "PauperLeague/1.0",
-      Accept: "application/json",
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      identifiers: names.slice(start, start + 75).map((name) => ({ name })),
-    }),
-    signal: AbortSignal.timeout(20000),
-  });
-  if (!response.ok)
-    throw new Error(`Scryfall mana lookup failed: ${response.status}`);
-  const result = Schema.decodeUnknownSync(Response)(await response.json());
+for await (const { batch, result } of scryfallCardBatches(
+  names,
+  Schema.decodeUnknownSync(Response)
+)) {
   if (result.not_found.length)
     throw new Error(`Cards not found: ${JSON.stringify(result.not_found)}`);
-  for (const name of names.slice(start, start + 75)) {
-    const card = result.data.find(
-      (candidate) =>
-        candidate.name.toLowerCase() === name.toLowerCase() ||
-        candidate.card_faces?.some(
-          (face) => face.name.toLowerCase() === name.toLowerCase()
-        )
-    );
+  for (const name of batch) {
+    const card = findScryfallCard(result.data, name);
     if (!card)
       throw new Error(`No matching card metadata returned for ${name}`);
     cards.push({

@@ -4,7 +4,7 @@ import { History } from "../domain/history";
 import { buildArchetype } from "../domain/archetype";
 import { InvalidLeagueData } from "./league";
 
-/** Build-time only: return just this archetype's public deck contents. */
+/** Build-time only: return just this archetype's entries and captured deck IDs. */
 export function loadArchetype(id: string) {
   return Effect.runPromise(
     Schema.decodeUnknownEffect(History)(history).pipe(

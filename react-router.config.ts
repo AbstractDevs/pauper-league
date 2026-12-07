@@ -3,6 +3,8 @@ import { deploymentBase } from "./app/lib/deployment.ts";
 import { Schema } from "effect";
 import { Season } from "./app/domain/season";
 import { buildLeaderboard } from "./app/domain/leaderboard";
+import { deckPath, eventPath } from "./app/domain/deck";
+import { capturedDecks } from "./app/services/history.server";
 import season from "./app/data/season-1.json";
 
 import { archetypes } from "./app/domain/archetype";
@@ -21,6 +23,8 @@ export default {
     "/season-0",
     "/season-1",
     "/leaderboards",
+    ...season.events.map((event) => eventPath(event.id)),
+    ...[...capturedDecks.keys()].map(deckPath),
     ...archetypes.map((archetype) => `/archetypes/${archetype.id}`),
     ...players.map((player) => `/players/${encodeURIComponent(player.slug)}`),
   ],
