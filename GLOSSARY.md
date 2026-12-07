@@ -24,6 +24,9 @@ A person authorized to manage league results and publish content.
 **Registration**:
 A **Player**’s participation in one **Event**, retaining their recorded name and deck archetype.
 
+**Event placement**:
+A **Player**’s final position in the standings published for an **Event**.
+
 **Deck snapshot**:
 Captured deck contents associated with a **Registration**. A snapshot records what was captured, which may differ from the deck played at the event.
 

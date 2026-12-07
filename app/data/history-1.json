@@ -86,6 +86,7 @@
           "playerId": "6",
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
+          "placement": 1,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -227,6 +228,7 @@
           "playerId": "8",
           "playerName": "Nick B",
           "archetype": "Mono Red Madness",
+          "placement": 2,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -324,6 +326,7 @@
           "playerId": "4",
           "playerName": "Chase H",
           "archetype": "Dimir Terror",
+          "placement": 3,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -461,6 +464,7 @@
           "playerId": "5",
           "playerName": "Greg S",
           "archetype": "White Weenie",
+          "placement": 4,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -582,6 +586,7 @@
           "playerId": "2",
           "playerName": "Alex M",
           "archetype": "Grixis Affinity",
+          "placement": 5,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -715,6 +720,7 @@
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
+          "placement": 6,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -832,6 +838,7 @@
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Boros Synthesizer",
+          "placement": 7,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -945,6 +952,7 @@
           "playerId": "1",
           "playerName": "Alex L",
           "archetype": "Altar Tron",
+          "placement": 8,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1078,6 +1086,7 @@
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "Monster Tron",
+          "placement": 9,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1396,6 +1405,7 @@
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "GW Bogles",
+          "placement": 1,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1513,6 +1523,7 @@
           "playerId": "2",
           "playerName": "Alex M",
           "archetype": "Naya Gates",
+          "placement": 2,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1642,6 +1653,7 @@
           "playerId": "6",
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
+          "placement": 3,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1771,6 +1783,7 @@
           "playerId": "4",
           "playerName": "Chase H",
           "archetype": "Dimir Terror",
+          "placement": 4,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1908,6 +1921,7 @@
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
+          "placement": 5,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2037,6 +2051,7 @@
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "Elves",
+          "placement": 6,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2142,6 +2157,7 @@
           "playerId": "5",
           "playerName": "Greg S",
           "archetype": "Dimir Terror",
+          "placement": 7,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2275,6 +2291,7 @@
           "playerId": "1",
           "playerName": "Alex L",
           "archetype": "Altar Tron",
+          "placement": 8,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2408,6 +2425,7 @@
           "playerId": "11",
           "playerName": "Ben B",
           "archetype": "Grixis Affinity",
+          "placement": 9,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2537,6 +2555,7 @@
           "playerId": "10",
           "playerName": "Lily M",
           "archetype": "Golgari Food",
+          "placement": 10,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2855,6 +2874,7 @@
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "Grixis Affinity",
+          "placement": 1,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2992,6 +3012,7 @@
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Persistent Petitioners",
+          "placement": 2,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3105,6 +3126,7 @@
           "playerId": "6",
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
+          "placement": 3,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3230,6 +3252,7 @@
           "playerId": "8",
           "playerName": "Nick B",
           "archetype": "Rakdos Madness",
+          "placement": 4,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3347,6 +3370,7 @@
           "playerId": "4",
           "playerName": "Chase H",
           "archetype": "Jund Wildfire",
+          "placement": 5,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3492,6 +3516,7 @@
           "playerId": "5",
           "playerName": "Greg S",
           "archetype": "Eggs Tron",
+          "placement": 6,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3633,6 +3658,7 @@
           "playerId": "13",
           "playerName": "Will O",
           "archetype": "Jund Wildfire",
+          "placement": 7,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3778,6 +3804,7 @@
           "playerId": "12",
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
+          "placement": 8,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3899,6 +3926,7 @@
           "playerId": "14",
           "playerName": "Nate M",
           "archetype": "Golgari Food",
+          "placement": 9,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4221,6 +4249,7 @@
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
+          "placement": 1,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4342,6 +4371,7 @@
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "Elves",
+          "placement": 2,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4455,6 +4485,7 @@
           "playerId": "4",
           "playerName": "Chase H",
           "archetype": "Jund Wildfire",
+          "placement": 3,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4600,6 +4631,7 @@
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Mono Blue Faeries",
+          "placement": 4,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4693,6 +4725,7 @@
           "playerId": "8",
           "playerName": "Nick B",
           "archetype": "Mono Red Rally",
+          "placement": 5,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4794,6 +4827,7 @@
           "playerId": "12",
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
+          "placement": 6,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4911,6 +4945,7 @@
           "playerId": "6",
           "playerName": "Jens H",
           "archetype": "Reality Acid",
+          "placement": 7,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5195,6 +5230,7 @@
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
+          "placement": 1,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5316,6 +5352,7 @@
           "playerId": "12",
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
+          "placement": 2,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5433,6 +5470,7 @@
           "playerId": "14",
           "playerName": "Nate M",
           "archetype": "Golgari Gardens",
+          "placement": 3,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5562,6 +5600,7 @@
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "White Weenie",
+          "placement": 4,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5675,6 +5714,7 @@
           "playerId": "5",
           "playerName": "Greg S",
           "archetype": "Gruul Eldrazi",
+          "placement": 5,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5792,6 +5832,7 @@
           "playerId": "15",
           "playerName": "Sam D",
           "archetype": "Monster Tron",
+          "placement": 6,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5925,6 +5966,7 @@
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Mono Black Sacrifice",
+          "placement": 7,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6181,6 +6223,7 @@
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Dimir Control",
+          "placement": 1,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6310,6 +6353,7 @@
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "Altar Tron",
+          "placement": 2,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6447,6 +6491,7 @@
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Cycling Storm",
+          "placement": 3,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6568,6 +6613,7 @@
           "playerId": "6",
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
+          "placement": 4,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6784,6 +6830,7 @@
           "playerId": "15",
           "playerName": "Sam D",
           "archetype": "GW Bogles",
+          "placement": 1,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6901,6 +6948,7 @@
           "playerId": "4",
           "playerName": "Chase H",
           "archetype": "Jund Wildfire",
+          "placement": 2,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -7046,6 +7094,7 @@
           "playerId": "16",
           "playerName": "Tanner B",
           "archetype": "Grixis Affinity",
+          "placement": 3,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -7183,6 +7232,7 @@
           "playerId": "9",
           "playerName": "Sam E",
           "archetype": "Hot Dogs",
+          "placement": 4,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -7292,6 +7342,7 @@
           "playerId": "7",
           "playerName": "Josh E",
           "archetype": "UG Turbofog",
+          "placement": 5,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -7421,6 +7472,7 @@
           "playerId": "3",
           "playerName": "Brenden B",
           "archetype": "Dimir Control",
+          "placement": 6,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -7566,6 +7618,7 @@
           "playerId": "17",
           "playerName": "Dan C",
           "archetype": "Dimir Poison",
+          "placement": 7,
           "dropped": false,
           "deck": {
             "status": "missing",
@@ -7577,6 +7630,7 @@
           "playerId": "12",
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
+          "placement": 8,
           "dropped": false,
           "deck": {
             "status": "missing",

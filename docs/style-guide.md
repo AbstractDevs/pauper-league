@@ -101,6 +101,36 @@ copy. Put the provisional scoring explanation in a keyboard-accessible details
 element. Player pages use compact statistic blocks and event rows that stack on
 phones; counted-event badges remain visible without hover.
 
+## Event results
+
+Use the event name as a compact page heading directly above the standings table.
+
+As the standings table narrows, collapse secondary columns before placement,
+player, deck, and match record. Keep those four and the artwork visible in portrait and let
+long player and deck names wrap. Restore the full standings in landscape. On
+landscape screens that are too narrow to fit every column, keep horizontal
+scrolling inside the accessible table region.
+
+Use the same square archetype crop as player history in the standings and
+round matchups. Show a simple deck icon when artwork is unavailable and keep
+the archetype name visible in either case.
+
+Put the artwork before the placement in each standings row, flush with the
+row edges and with square corners. Link the artwork to the archetype page.
+Link the deck name to the captured decklist when available and to the archetype
+page when the list is missing.
+
+Start with Round 1 just below the standings table and show each round expanded
+in order. Use one column of matches on narrow screens and two when the round has
+room. Give each match in the two-column grid a quiet, square-cornered border.
+In wide matches, place the artwork at both outer edges. In narrow matches, stack the
+players with artwork on the left and game wins on the right. Use square-cornered
+artwork the height of a player row, flush with the box edge and spaced away from
+the name. Separate the linked player name and archetype with a vertical bar.
+Put draw details below a divider so the artwork uses the same size for every result.
+For an awarded bye, put “Bye” in the opponent position and a dash in the score
+position.
+
 ## Archetype details
 
 Use a compact heading and the shared statistic blocks for entry, pilot, and

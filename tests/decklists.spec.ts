@@ -55,8 +55,10 @@ for (const colorScheme of ["light", "dark"] as const) {
     });
     await page.goto("season-1#events");
     await page.getByRole("link", { name: /Pauper League - June/ }).click();
-    const result = page.getByRole("article").filter({ hasText: "Jens H" });
-    await result.getByRole("link", { name: /View captured decklist/ }).click();
+    const result = page.getByRole("row").filter({ hasText: "Jens H" });
+    await result
+      .getByRole("link", { name: "UWx Familiar (captured decklist)" })
+      .click();
     await expect(page).toHaveURL(/decks\/1:6$/);
     expect((await page.reload())?.status()).toBe(200);
     await expect(
