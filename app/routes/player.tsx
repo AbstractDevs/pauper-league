@@ -1,3 +1,5 @@
+import { ArchetypeArt } from "~/components/archetype-art";
+import { archetypeForLabel } from "~/domain/archetype";
 import { Link } from "react-router";
 import { Badge } from "~/components/ui/badge";
 import { formatPercentage, formatRecord } from "~/domain/leaderboard";
@@ -102,7 +104,17 @@ export default function Player({
               <div>
                 <p className="event-date">{eventDate(event.date)}</p>
                 <h3>{event.name}</h3>
-                <p className="event-archetype">{event.archetype}</p>
+                <div className="event-archetype">
+                  <Link
+                    to={`/archetypes/${archetypeForLabel(event.archetype).id}`}
+                  >
+                    {archetypeForLabel(event.archetype).name}
+                  </Link>
+                  <ArchetypeArt
+                    archetype={archetypeForLabel(event.archetype)}
+                    shape="square"
+                  />
+                </div>
               </div>
               <Badge variant={event.counted ? "default" : "outline"}>
                 {event.counted ? "Counts toward leaderboard" : "Not counted"}

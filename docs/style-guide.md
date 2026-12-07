@@ -100,3 +100,52 @@ Distinguish best-five points and rank from full-season statistics in visible
 copy. Put the provisional scoring explanation in a keyboard-accessible details
 element. Player pages use compact statistic blocks and event rows that stack on
 phones; counted-event badges remain visible without hover.
+
+## Archetype details
+
+Use a compact heading and the shared statistic blocks for entry, pilot, and
+captured-decklist counts. Season archetype tiles are full-card links with hover/focus feedback. List all pilots as wrapping links,
+then dated event entries with inline deck disclosures. Render main deck and
+sideboard as quantity/name lists side by side on desktop and stacked on phones.
+Keep missing-list and capture-uncertainty notes visible outside the disclosures.
+
+Archetype artwork is optional. Detail pages and player rows omit unavailable
+images; grid tiles reserve their artwork region with a neutral labeled placeholder. Use one selected printing for wide
+header/tile strips and square player-history thumbnails; center each crop unless
+its configuration overrides the position. Keep headings outside the image and
+show artist/copyright credits on archetype detail pages and player rows. Reserve image proportions, lazy-load
+art, and remove failed images without hiding names or navigation.
+
+## Archetype tiles
+
+Follow the MTG-Decks tile composition: generous edge-to-edge landscape artwork,
+a segmented mana-color bar directly beneath it, and a solid neutral surface for
+the title. Use square corners and compact vertical padding in the title area,
+with a small gap before the entry/pilot counts in both sizes. Keep titles
+prominent without underlines.
+Keep artwork credits on the linked archetype page, not in the season grid. Do not show a format label. Tiles without
+artwork retain a labeled placeholder of the same proportions; missing decklists
+show an explicit unknown-color message rather than a colorless bar. Artwork failure preserves the title,
+color information, and link.
+
+Use W/U/B/R/G letters and an accessible summary so color alone is not required.
+Separate segments with angled dividers, keeping small segments wide enough for
+readable labels. Ratios are proportional except for this minimum label width.
+Use one column on phones, two at intermediate widths, and three on wide screens.
+Keep the calculation explanation visible above the grid.
+
+Offer labeled Large/Small tile buttons beside the archetype heading, with grid
+icons, visible selected states, keyboard focus, and comfortable touch targets.
+Large remains the default layout. Small uses more columns where space permits,
+with reduced title sizes, spacing, and mana-bar height; keep artwork, counts,
+and all color letters available. On narrow phones retain a readable
+single column. Remember the choice in browser storage and apply it before paint;
+the control still works for the current session when storage is unavailable.
+
+Keep tiles aligned within each row, including tiles with no selected artwork
+or a failed image. Small tiles use content-sized rows so a wrapping title in
+another row does not add empty space beneath every label. Large tiles retain
+their uniform grid height. Use the same reserved image ratio and color-bar height
+for placeholders, with titles and navigation always available. Apply a subtle
+image-only zoom on hover and keyboard focus for hover-capable devices, clipped
+inside the artwork region. Disable the zoom when reduced motion is requested.

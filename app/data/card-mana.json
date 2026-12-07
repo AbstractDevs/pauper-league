@@ -1,0 +1,1502 @@
+[
+  {
+    "name": "Abandon Attachments",
+    "id": "74ca45a4-97ab-4255-9129-884e8b42b984",
+    "manaCost": "{1}{U/R}"
+  },
+  {
+    "name": "Abraded Bluffs",
+    "id": "19e96521-b4ce-4a36-a887-200e05ccc804",
+    "manaCost": ""
+  },
+  {
+    "name": "Abundant Growth",
+    "id": "88b8b051-3f05-4cc1-9506-732faa25553a",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Accursed Marauder",
+    "id": "5da14d86-0780-4821-a799-96f64b377df4",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Alms of the Vein",
+    "id": "79b80948-a3cd-4962-8fce-d58f2db7e68e",
+    "manaCost": "{2}{B}"
+  },
+  {
+    "name": "Ancestral Anger",
+    "id": "6c5a93d6-d4ab-4062-bb3c-1b5330bf15ad",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Ancestral Mask",
+    "id": "c7a19fc5-20f3-48d2-8c12-e012d3b302e7",
+    "manaCost": "{2}{G}"
+  },
+  {
+    "name": "Ancient Den",
+    "id": "d9a7b0f6-97f9-4937-865c-e25c142c3ed7",
+    "manaCost": ""
+  },
+  {
+    "name": "Ancient Stirrings",
+    "id": "726039a0-6c0d-48ef-9b42-99de5d4e41d2",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Apostle's Blessing",
+    "id": "fdfbc07e-d726-4d42-9394-6aa0f5fc3a3a",
+    "manaCost": "{1}{W/P}"
+  },
+  {
+    "name": "Arcane Denial",
+    "id": "5eb843ef-b223-40d0-a461-54b16d188d0e",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Archaeomancer",
+    "id": "aac088e2-dd80-42f2-b20d-4e7a6a419e63",
+    "manaCost": "{2}{U}{U}"
+  },
+  {
+    "name": "Armadillo Cloak",
+    "id": "fa232c65-dbb4-4414-bd95-b3bbd321c653",
+    "manaCost": "{1}{G}{W}"
+  },
+  {
+    "name": "Ash Barrens",
+    "id": "e8510205-4baa-4f1c-bf64-5d931e2ddf48",
+    "manaCost": ""
+  },
+  {
+    "name": "Ashnod's Altar",
+    "id": "3c0f7157-a375-499c-92c7-d47d2e95dbad",
+    "manaCost": "{3}"
+  },
+  {
+    "name": "Assault Strobe",
+    "id": "9b505c78-5dbd-483d-92bb-5144060e962f",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Avenging Hunter",
+    "id": "f4072640-0f9b-4f0a-84cc-eda415cc92e7",
+    "manaCost": "{4}{G}"
+  },
+  {
+    "name": "Azorius Chancery",
+    "id": "50ef0ac3-e911-4d67-a751-8d86160ae843",
+    "manaCost": ""
+  },
+  {
+    "name": "Baleful Strix",
+    "id": "be8439e6-f779-49f0-806a-b04995697a6a",
+    "manaCost": "{U}{B}"
+  },
+  {
+    "name": "Barkform Harvester",
+    "id": "f77049a6-0f22-415b-bc89-20bcb32accf6",
+    "manaCost": "{3}"
+  },
+  {
+    "name": "Barrels of Blasting Jelly",
+    "id": "4fd83083-3779-41f0-90a0-a00e3270e4e6",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Barren Moor",
+    "id": "380eb7fd-bc79-4cad-9c2b-9b2b10761a72",
+    "manaCost": ""
+  },
+  {
+    "name": "Basilisk Gate",
+    "id": "4a306025-d429-4006-b7ed-bdb287e83f57",
+    "manaCost": ""
+  },
+  {
+    "name": "Battle Screech",
+    "id": "90301f8c-f7af-4179-8faf-9901931bba8d",
+    "manaCost": "{2}{W}{W}"
+  },
+  {
+    "name": "Behold the Multiverse",
+    "id": "27855a38-a682-4f97-ad22-ac625e86faec",
+    "manaCost": "{3}{U}"
+  },
+  {
+    "name": "Bequeathal",
+    "id": "20aae577-9683-4d9b-bfd5-52702b38d3a7",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Black Mage's Rod",
+    "id": "35e8f140-055f-4fc7-a765-fb030d828214",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Blood Fountain",
+    "id": "1b0c4931-3260-411a-9c7d-b67c87e7aecc",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Bloodthrone Vampire",
+    "id": "ee7354fe-fb76-4196-a69b-0916af73bf45",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Bojuka Bog",
+    "id": "55b5b094-9d2d-4d96-b90c-78fecdae725a",
+    "manaCost": ""
+  },
+  {
+    "name": "Bonder's Ornament",
+    "id": "89486719-4aba-4465-986b-fecbe4d409a1",
+    "manaCost": "{3}"
+  },
+  {
+    "name": "Boros Garrison",
+    "id": "76ec3366-98f3-4903-8f7b-cfcdd60e3be1",
+    "manaCost": ""
+  },
+  {
+    "name": "Boulderbranch Golem",
+    "id": "6e6e5338-9b95-4ac7-a57c-5efaa6423531",
+    "manaCost": "{7}"
+  },
+  {
+    "name": "Brainstorm",
+    "id": "1ede3080-8c47-48a0-b757-92c3fa91fac0",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Bramble Wurm",
+    "id": "7ed00113-a0d7-4825-b066-f911a1ffb900",
+    "manaCost": "{6}{G}"
+  },
+  {
+    "name": "Breath Weapon",
+    "id": "0174e40a-0ef5-4439-91e6-3fc39f482520",
+    "manaCost": "{2}{R}"
+  },
+  {
+    "name": "Brinebarrow Intruder",
+    "id": "89960a74-9e17-4e30-874a-4286dd4c917d",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Bristling Backwoods",
+    "id": "d61dfeb7-7f6b-4601-8396-2cbb98165489",
+    "manaCost": ""
+  },
+  {
+    "name": "Brood Birthing",
+    "id": "0e44f7ff-1cfa-4bc4-a0f7-9d71ba48a97a",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Burning-Tree Emissary",
+    "id": "ba327a5e-bd57-4e24-b4b4-062202df30e1",
+    "manaCost": "{R/G}{R/G}"
+  },
+  {
+    "name": "Cabal Ritual",
+    "id": "a5d85875-22da-4054-ae42-e85b472a6d5d",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Campfire",
+    "id": "34b64d10-c012-4370-b475-755c4025a348",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Candy Trail",
+    "id": "1a860925-d912-49e5-9ddc-41ab26916bb3",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Carrion Feeder",
+    "id": "0a19da90-880e-4eca-8cf7-6d7baf090d53",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Cartouche of Solidarity",
+    "id": "4d2bc626-7104-4995-bf29-6cba08cbaf9d",
+    "manaCost": "{W}"
+  },
+  {
+    "name": "Cast Down",
+    "id": "aba79021-39af-4e74-beb5-f2f508c865b2",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Cauldron Familiar",
+    "id": "32cf273e-b8f7-434b-9d5d-883dfd6f7423",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Chain Lightning",
+    "id": "2105a0d9-ea2e-4ffc-be08-424b5617205d",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Chromatic Star",
+    "id": "c2e8d492-2c67-410b-b556-c157a14c4cec",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Citadel Gate",
+    "id": "c0e6f002-9a10-49a1-8604-2b8ff57732dd",
+    "manaCost": ""
+  },
+  {
+    "name": "Cleansing Wildfire",
+    "id": "492d77e5-acc6-41b8-8930-f39d69234919",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Cliffgate",
+    "id": "557470dc-c594-4b26-81b9-356bedb0c215",
+    "manaCost": ""
+  },
+  {
+    "name": "Clockwork Percussionist",
+    "id": "10986e5a-9fc6-41e2-8352-289328245171",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Conduit Pylons",
+    "id": "5ffa48cc-b991-4d47-b7ec-cf678915c758",
+    "manaCost": ""
+  },
+  {
+    "name": "Contaminated Aquifer",
+    "id": "9fad6994-1280-4a8e-a2f5-34b4ed6ef6f5",
+    "manaCost": ""
+  },
+  {
+    "name": "Contaminated Landscape",
+    "id": "a91fa6ef-3ee8-4de0-ae90-97c3eb2cea6d",
+    "manaCost": ""
+  },
+  {
+    "name": "Counterspell",
+    "id": "4f616706-ec97-4923-bb1e-11a69fbaa1f8",
+    "manaCost": "{U}{U}"
+  },
+  {
+    "name": "Crash Through",
+    "id": "9eb16918-6363-4849-8d74-e26822a0ddf7",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Crop Rotation",
+    "id": "523414cb-f8db-407a-808a-01454e03d8b9",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Cryoshatter",
+    "id": "7b62b1e2-9e43-4a66-a647-7e5de2871f2a",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Crypt Rats",
+    "id": "96916db2-5121-4ff1-880c-369744f11ecf",
+    "manaCost": "{2}{B}"
+  },
+  {
+    "name": "Crystal Grotto",
+    "id": "6f6f9d3d-600d-43f3-a915-612e5d53aaa1",
+    "manaCost": ""
+  },
+  {
+    "name": "Custodi Squire",
+    "id": "1771d71b-18b1-44dd-b413-4319519b0778",
+    "manaCost": "{4}{W}"
+  },
+  {
+    "name": "Cut Down",
+    "id": "753db072-5d6a-4f37-8f7d-255572ecd3bd",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Dark Ritual",
+    "id": "11e12a84-e7be-4afc-a230-c2e644743fa8",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Deep Analysis",
+    "id": "1a297bae-f259-4fc7-b76a-285f972d69e3",
+    "manaCost": "{3}{U}"
+  },
+  {
+    "name": "Defile",
+    "id": "5bcb4398-edd1-41a7-a496-b12bce22ceb6",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Desert",
+    "id": "c74e13eb-6f82-4db1-9d0d-8310f48d9f6d",
+    "manaCost": ""
+  },
+  {
+    "name": "Dimir Aqueduct",
+    "id": "84bf9d60-64b8-4209-acfe-e07eefc6bf1f",
+    "manaCost": ""
+  },
+  {
+    "name": "Dispel",
+    "id": "bceab6b3-6b64-4964-a501-ce806a6c13ad",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Drannith Healer",
+    "id": "ff5a821c-eaec-4f69-97c7-8299cdebc2f4",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Drannith Stinger",
+    "id": "612ee4be-e7a2-423c-a37c-7c6ca97f630e",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Dream Stalker",
+    "id": "e59b4729-74c1-4aa9-937d-27cda960f157",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Drossforge Bridge",
+    "id": "5b46b8d8-723a-4752-b97d-29ef83bd294c",
+    "manaCost": ""
+  },
+  {
+    "name": "Eagles of the North",
+    "id": "068a5bf7-6faf-41d5-924d-cdf387c1a193",
+    "manaCost": "{5}{W}"
+  },
+  {
+    "name": "Echoing Courage",
+    "id": "04367e72-3f8c-4cba-8bdf-5a1ba9c9f01f",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Eldrazi Repurposer",
+    "id": "37f79ba7-7b65-4387-b498-f770816ce8dd",
+    "manaCost": "{2}{G}"
+  },
+  {
+    "name": "Elvish Mystic",
+    "id": "08b9a296-3b76-4f8f-9d71-7c9af92bb3b4",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Embrace the Paradox",
+    "id": "c0cf5e0f-3668-46f2-850d-d91a538e8ead",
+    "manaCost": "{3}{G}{U}"
+  },
+  {
+    "name": "Ephemerate",
+    "id": "2da5f3f8-5eef-498f-ba2c-2f3fbc3745aa",
+    "manaCost": "{W}"
+  },
+  {
+    "name": "Escape Tunnel",
+    "id": "5df90940-15ea-418c-8547-6c75d69ec6d3",
+    "manaCost": ""
+  },
+  {
+    "name": "Ethereal Armor",
+    "id": "fd0e8a82-0201-483e-a976-5f29764b35a4",
+    "manaCost": "{W}"
+  },
+  {
+    "name": "Eviscerator's Insight",
+    "id": "b00573bd-5bbb-4531-a0bb-a40f62b92b88",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Expedition Map",
+    "id": "08e66835-c228-48fa-bcaa-eb96edbd4f5a",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Experimental Synthesizer",
+    "id": "c47931c9-685d-4b83-8299-bc347224b4e8",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Extract a Confession",
+    "id": "256c8b6e-4031-458b-8eb9-bbfe58405a0c",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Faerie Miscreant",
+    "id": "28aa0337-94bd-4274-b2ee-6f43747c77b3",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Faerie Seer",
+    "id": "f0b96dc7-d046-4b64-b3a8-8bf5ac7c8f9b",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Faith's Fetters",
+    "id": "4c943591-3674-444d-bec1-1d7b0dde6077",
+    "manaCost": "{3}{W}"
+  },
+  {
+    "name": "Faithless Looting",
+    "id": "fc019ffa-4461-4f3d-ab8d-e4d20e77ca0c",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Fanatical Offering",
+    "id": "d896dd52-b134-4b55-ab91-ccb05ecc50f4",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Fangren Marauder",
+    "id": "f5cf62a2-d03a-495d-924a-bf79524175fa",
+    "manaCost": "{5}{G}"
+  },
+  {
+    "name": "Festival Crasher",
+    "id": "d8d050c1-ae0c-46c1-8aa7-7cde4606105b",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Fiery Temper",
+    "id": "1d3a3a1d-c393-4a57-8a0e-5907d1722331",
+    "manaCost": "{1}{R}{R}"
+  },
+  {
+    "name": "Fireblast",
+    "id": "a0ab67cc-b553-4451-9cda-0e5fe3303940",
+    "manaCost": "{4}{R}{R}"
+  },
+  {
+    "name": "Flicker of Fate",
+    "id": "59e19bac-176c-4e37-bfc8-27c00de7c37f",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Fog",
+    "id": "bbc3152e-7b3b-4ac6-8b33-abfebde216aa",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Forecasting Fortune Teller",
+    "id": "023e7ad4-6af0-4f29-a716-27a313974227",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Forest",
+    "id": "2e781bfd-f8cb-4d20-b977-4359f3a21311",
+    "manaCost": ""
+  },
+  {
+    "name": "Fyndhorn Elves",
+    "id": "450744cf-7eba-491b-97b0-ca80c6368bbb",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Galvanic Blast",
+    "id": "0cf8cb1e-314a-4894-82df-f9812825f52e",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Generous Ent",
+    "id": "85d22d5d-3875-42ff-b51e-c6e21db201f5",
+    "manaCost": "{5}{G}"
+  },
+  {
+    "name": "Ghitu Amplifier",
+    "id": "b1845806-7585-40d5-9d3a-f13667e6a9d2",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Ghostly Flicker",
+    "id": "dc143ba3-2a58-4980-9fa0-a05a9e9ed082",
+    "manaCost": "{2}{U}"
+  },
+  {
+    "name": "Giant's Boulder",
+    "id": "ce254758-c928-4b43-a952-13fac1845668",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Gingerbread Cabin",
+    "id": "3b583cc8-95e6-4772-afe3-d405b65836e0",
+    "manaCost": ""
+  },
+  {
+    "name": "Gingerbrute",
+    "id": "81ff4bca-f552-4e89-affe-31d6c91c82fc",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Gixian Infiltrator",
+    "id": "c94a3317-7d1f-4f29-8353-180f1ab48d18",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Glacial Floodplain",
+    "id": "9de5fadd-4559-479f-b45d-abe792f0f6e5",
+    "manaCost": ""
+  },
+  {
+    "name": "Gladecover Scout",
+    "id": "e112d77d-f019-4709-b31a-b02952df0e35",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Glimpse the Impossible",
+    "id": "133ad0dd-5b61-4c38-9264-0b0e75b95d95",
+    "manaCost": "{2}{R}"
+  },
+  {
+    "name": "Glint Hawk",
+    "id": "284c4710-4183-4743-9c8b-515cc98cbbb8",
+    "manaCost": "{W}"
+  },
+  {
+    "name": "Glistener Seer",
+    "id": "c22aaaec-bad5-43e9-8e92-9c4bde95fcfd",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Gnaw to the Bone",
+    "id": "416148c8-13d3-46d3-ac93-6eb7cbab2881",
+    "manaCost": "{2}{G}"
+  },
+  {
+    "name": "Goblin Bushwhacker",
+    "id": "4085a5bf-a71b-4c73-9b39-0dcc328fe11b",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Goblin Tomb Raider",
+    "id": "018160fe-f602-43f5-8495-241a08eaa69c",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "God-Pharaoh's Faithful",
+    "id": "9cb8a25b-2ad0-4ffe-b41a-6b3f8b48c1e9",
+    "manaCost": "{W}"
+  },
+  {
+    "name": "Golem Foundry",
+    "id": "18724f37-d50b-4b00-bd47-c5bc6e62697a",
+    "manaCost": "{3}"
+  },
+  {
+    "name": "Golgari Rot Farm",
+    "id": "42486edd-24b7-4299-84fa-50559917b2a8",
+    "manaCost": ""
+  },
+  {
+    "name": "Grab the Prize",
+    "id": "50895202-f1a1-4840-a11a-55b78b8b5929",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Great Furnace",
+    "id": "74c5bb44-d72c-4c1a-a38f-86b4a8f49ae1",
+    "manaCost": ""
+  },
+  {
+    "name": "Greatsword of Tyr",
+    "id": "50088a60-642b-47ed-a289-ef0b617b688f",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Growth Spiral",
+    "id": "4e518ba7-371d-4996-bebb-9f618e02db63",
+    "manaCost": "{G}{U}"
+  },
+  {
+    "name": "Gruul Turf",
+    "id": "f19d2b68-1415-4a0c-bb68-cfacb611c4d2",
+    "manaCost": ""
+  },
+  {
+    "name": "Guardians' Pledge",
+    "id": "e7e6105c-8633-46f7-a7ca-2a5c36c6d548",
+    "manaCost": "{1}{W}{W}"
+  },
+  {
+    "name": "Gurmag Angler",
+    "id": "cedd44eb-f381-46e1-bcb0-88416b4ce33d",
+    "manaCost": "{6}{B}"
+  },
+  {
+    "name": "Gut Shot",
+    "id": "461987da-8860-4a04-8f93-d182523ca311",
+    "manaCost": "{R/P}"
+  },
+  {
+    "name": "Guttersnipe",
+    "id": "f6bb1ffc-2251-4655-b8f9-4c8047dd5d5f",
+    "manaCost": "{2}{R}"
+  },
+  {
+    "name": "Harrier Strix",
+    "id": "70ca61a9-8938-41bf-bd14-5759f4de6521",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Haunted Fengraf",
+    "id": "97a1d55a-39a8-4bf4-91b7-5565146c9c40",
+    "manaCost": ""
+  },
+  {
+    "name": "Haunted Mire",
+    "id": "3e041aef-5771-4a3f-af07-e85a66c48979",
+    "manaCost": ""
+  },
+  {
+    "name": "Heaped Harvest",
+    "id": "3b5349db-0e0a-4b15-886e-0db403ef49cb",
+    "manaCost": "{2}{G}"
+  },
+  {
+    "name": "Heliod's Pilgrim",
+    "id": "cafce2f5-f4f4-465b-96dc-bcdd29d4e4bb",
+    "manaCost": "{2}{W}"
+  },
+  {
+    "name": "Heritage Reclamation",
+    "id": "4f8fee37-a050-4329-8b10-46d150e7a95e",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Highway Robbery",
+    "id": "31a88429-9204-4a23-a7a8-babbd6bab79f",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Horrific Assault",
+    "id": "cfa6ed13-7bba-40c0-8e0e-4ffd3cea6241",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Horror of the Broken Lands",
+    "id": "fb1f0958-5bf6-4a4f-a4bc-2943c93ba15e",
+    "manaCost": "{4}{B}"
+  },
+  {
+    "name": "Ice Tunnel",
+    "id": "8cff3ef0-4dfb-472e-aa1e-77613dd0f6d8",
+    "manaCost": ""
+  },
+  {
+    "name": "Ichor Wellspring",
+    "id": "1ccdb407-ac8f-4736-89d3-ab0d086096ea",
+    "manaCost": "{2}"
+  },
+  {
+    "name": "Idyllic Grange",
+    "id": "ca2c611c-3a6f-44b0-9daa-837a465845e0",
+    "manaCost": ""
+  },
+  {
+    "name": "Impact Tremors",
+    "id": "d0b7cecf-b51b-4d30-b7e9-cd7976271e07",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Imposing Vantasaur",
+    "id": "b6fa5feb-f5e9-4079-acc9-84e458044769",
+    "manaCost": "{5}{W}"
+  },
+  {
+    "name": "Infestation Sage",
+    "id": "d40c73de-7a5f-46f2-a70b-449bc8ecfe24",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Inventor's Axe",
+    "id": "3b2f918c-bd02-4a63-b4c2-ca204c77b208",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Iron Giant",
+    "id": "e48cf6d5-4d32-4b66-80be-3495ecd3e906",
+    "manaCost": "{7}"
+  },
+  {
+    "name": "Island",
+    "id": "1335d293-3dd2-4f13-bd2c-22181f4528ee",
+    "manaCost": ""
+  },
+  {
+    "name": "Jagged Barrens",
+    "id": "5d809f5b-d965-4cb1-a9f8-2048f8534373",
+    "manaCost": ""
+  },
+  {
+    "name": "Journey to Nowhere",
+    "id": "4686b51c-e02b-48c1-bafe-e8d08a5407b9",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Kabira Crossroads",
+    "id": "7a78246d-4cbd-4b6c-bc3a-277f96db900b",
+    "manaCost": ""
+  },
+  {
+    "name": "Kessig Flamebreather",
+    "id": "303ad78a-b02a-44dc-afe6-7f95781a5062",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Khalni Garden",
+    "id": "3e0f6ae6-b303-405a-8efa-91de9692768e",
+    "manaCost": ""
+  },
+  {
+    "name": "Kiln Fiend",
+    "id": "2c0b93d1-8f74-4a69-b42c-be7d08a31f8a",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Kitchen Imp",
+    "id": "836ae711-e62f-49ec-850e-d25f6fd2a4d4",
+    "manaCost": "{3}{B}"
+  },
+  {
+    "name": "Kor Skyfisher",
+    "id": "d7501662-1216-4e08-bd2b-e0a459057942",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Krark-Clan Shaman",
+    "id": "975f9ea8-af2c-456f-acd0-ffa9ea0d98c1",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Lava Dart",
+    "id": "b16dd041-451d-4914-8c46-aa315a90d802",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Lead the Stampede",
+    "id": "9e76b676-c7a3-4de6-a78d-3059a0df83f2",
+    "manaCost": "{2}{G}"
+  },
+  {
+    "name": "Lembas",
+    "id": "3b46aacf-b31a-4380-9e4b-82795fbaba3b",
+    "manaCost": "{2}"
+  },
+  {
+    "name": "Leonardo, Big Brother",
+    "id": "e802838f-cc8c-4313-8c3b-32a6a7248e64",
+    "manaCost": "{2}{W}"
+  },
+  {
+    "name": "Lightning Bolt",
+    "id": "7673784e-db4b-43a1-8d55-1bb9fc1e284f",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Llanowar Elves",
+    "id": "6a0b230b-d391-4998-a3f7-7b158a0ec2cd",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Lonely Sandbar",
+    "id": "42f8591e-df30-49ec-962c-a75d32e6d9f5",
+    "manaCost": ""
+  },
+  {
+    "name": "Lórien Revealed",
+    "id": "209204c7-aae5-4768-91b8-89c8c4d4a97f",
+    "manaCost": "{3}{U}{U}"
+  },
+  {
+    "name": "Lotus Petal",
+    "id": "f85ab5f9-508e-45de-8fa1-ce1f16552ffc",
+    "manaCost": "{0}"
+  },
+  {
+    "name": "Lunarch Veteran",
+    "id": "438e3302-daf9-436b-8b08-24b3f33295f6",
+    "manaCost": "{W}"
+  },
+  {
+    "name": "Maelstrom Colossus",
+    "id": "d7e724d7-05e7-4717-b4d9-dc7a5cf00e3b",
+    "manaCost": "{8}"
+  },
+  {
+    "name": "Makeshift Munitions",
+    "id": "60715b6d-b223-431a-85d8-27d7c05469b2",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Malevolent Rumble",
+    "id": "a178cfe8-f9fa-4255-88d0-54a0bed079f5",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Manor Gate",
+    "id": "793d4978-9e00-453d-8dc2-6d51ad6c26b7",
+    "manaCost": ""
+  },
+  {
+    "name": "Masked Vandal",
+    "id": "f0a9c72a-e450-41e3-80e5-06f2f1171245",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Meeting of Minds",
+    "id": "508b8650-c283-4e54-abdc-32ec2fb1ee34",
+    "manaCost": "{3}{U}"
+  },
+  {
+    "name": "Melded Moxite",
+    "id": "474c067f-eb24-4ae8-b4c0-f6f8e24cdb2a",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Mental Note",
+    "id": "1f343724-6ecd-494f-8bfc-93676af4e173",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Mistvault Bridge",
+    "id": "9f36a6e2-3e51-4a30-a225-10cfe6650b9d",
+    "manaCost": ""
+  },
+  {
+    "name": "Molten Gatekeeper",
+    "id": "9f5ba065-2806-4e99-a330-168cfe76250f",
+    "manaCost": "{2}{R}"
+  },
+  {
+    "name": "Moment's Peace",
+    "id": "40ebe935-ccf9-435e-8fe8-53bcbf3526e7",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Monstrous Carabid",
+    "id": "b09e668d-02ca-4164-88ee-c7ea6c665975",
+    "manaCost": "{3}{B}{R}"
+  },
+  {
+    "name": "Moon-Circuit Hacker",
+    "id": "670760bf-1fed-4e99-91ae-8dac8ade16dd",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Mortician Beetle",
+    "id": "978f2a31-1c89-43cb-92f2-195026c9311a",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Mortuary Mire",
+    "id": "058f30e5-64a9-4d6b-b7a6-0fd95d460cae",
+    "manaCost": ""
+  },
+  {
+    "name": "Mothdust Changeling",
+    "id": "18acffb1-c1e8-4729-a350-64823b2f9d29",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Mountain",
+    "id": "85177bd7-6c50-48da-b692-ae5fe7bd357c",
+    "manaCost": ""
+  },
+  {
+    "name": "Mulldrifter",
+    "id": "3de308cc-14ac-407e-99e7-568572ecd0e7",
+    "manaCost": "{4}{U}"
+  },
+  {
+    "name": "Murmuring Mystic",
+    "id": "d3fbbf86-d784-4dd0-b3f1-818c2a74a940",
+    "manaCost": "{3}{U}"
+  },
+  {
+    "name": "Mutagenic Growth",
+    "id": "2e0861a2-1858-47af-8154-20a977c2b298",
+    "manaCost": "{G/P}"
+  },
+  {
+    "name": "Myr Enforcer",
+    "id": "78a6ec6a-b59d-4c39-a0fa-7e1d2a8a0df3",
+    "manaCost": "{7}"
+  },
+  {
+    "name": "Myr Kinsmith",
+    "id": "6046e50a-f4c9-4029-a589-62a19371b734",
+    "manaCost": "{4}"
+  },
+  {
+    "name": "Myr Retriever",
+    "id": "7f0149d4-0731-474a-a1c3-28c25e486c14",
+    "manaCost": "{2}"
+  },
+  {
+    "name": "Mysidian Elder",
+    "id": "6bc39af4-be19-4889-b930-df7ebf7b9481",
+    "manaCost": "{2}{R}"
+  },
+  {
+    "name": "Negate",
+    "id": "c57ee875-5ce7-4c47-841c-9639d622fe00",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Nest Invader",
+    "id": "3085f5b1-d2e3-4dd4-8263-024b2b5da4b4",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Nested Shambler",
+    "id": "9851f290-f502-49f8-9b48-67f7966d4e34",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Nezumi Linkbreaker",
+    "id": "6dd0095b-6136-4368-94cb-4c82621aaf37",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Nihil Spellbomb",
+    "id": "e5892a23-efae-4731-9b8f-41c87960fe93",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Ninja of the Deep Hours",
+    "id": "fb245a12-4cbd-4291-af67-f3677ca822dc",
+    "manaCost": "{3}{U}"
+  },
+  {
+    "name": "Novice Inspector",
+    "id": "0ad38866-fc5f-4f62-89c1-afc0f50765aa",
+    "manaCost": "{W}"
+  },
+  {
+    "name": "Nutrient Block",
+    "id": "a26064bb-c568-4ed6-86db-3aab69b050db",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Nyxborn Hydra",
+    "id": "902a969e-9f22-4e92-93eb-9d4536ca82e5",
+    "manaCost": "{X}{G}"
+  },
+  {
+    "name": "Of One Mind",
+    "id": "c95fb136-f21d-4f3a-82b7-bcf490b7e90c",
+    "manaCost": "{2}{U}"
+  },
+  {
+    "name": "Outlaw Medic",
+    "id": "2feaa51e-47fb-4849-b420-ee7278f3489a",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Pactdoll Terror",
+    "id": "70226354-47b7-4f9d-a5a8-559d17f07720",
+    "manaCost": "{3}{B}"
+  },
+  {
+    "name": "Page, Loose Leaf",
+    "id": "8c6fecfd-8241-4cf0-b1eb-19472b99e0ed",
+    "manaCost": "{2}"
+  },
+  {
+    "name": "Persistent Petitioners",
+    "id": "27be522d-bdef-4a95-a405-98247c58b71a",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Pestilence",
+    "id": "29d852c4-bd53-4a3b-b1e2-896917cbc27f",
+    "manaCost": "{2}{B}{B}"
+  },
+  {
+    "name": "Pinnacle Kill-Ship",
+    "id": "bf784de8-5ae2-4c07-92bb-a5b7f593b773",
+    "manaCost": "{7}"
+  },
+  {
+    "name": "Plains",
+    "id": "09ac862f-0a51-44dd-b86f-9412b8218b13",
+    "manaCost": ""
+  },
+  {
+    "name": "Plunder the Trollshaws",
+    "id": "afb73190-b9bd-4744-a011-a37cd9c0148d",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Polluted Mire",
+    "id": "bb724bec-3509-4f5f-84c0-b1b54063d06f",
+    "manaCost": ""
+  },
+  {
+    "name": "Pond Prophet",
+    "id": "fb959e74-61ea-453d-bb9f-ad0183c0e1b1",
+    "manaCost": "{G/U}{G/U}"
+  },
+  {
+    "name": "Preordain",
+    "id": "dd29a0e5-c1de-4e8a-8866-715e9f9cde1f",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Priest of Titania",
+    "id": "eb11921b-1b28-483f-a707-4de21a6daa31",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Prismatic Strands",
+    "id": "efd85985-abc1-430a-9210-63109c90a82d",
+    "manaCost": "{2}{W}"
+  },
+  {
+    "name": "Prohibit",
+    "id": "0ae544bf-7229-4b82-99ad-32c3af36e30f",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Prophetic Prism",
+    "id": "261d621b-4dc3-49a0-a08b-40618270bec6",
+    "manaCost": "{2}"
+  },
+  {
+    "name": "Pulse of Murasa",
+    "id": "a4b9f8f4-d704-4f16-8495-cf8185285859",
+    "manaCost": "{2}{G}"
+  },
+  {
+    "name": "Pursue the Past",
+    "id": "4584d5f7-b1f1-4c8e-80c5-ad35e44a968e",
+    "manaCost": "{R}{W}"
+  },
+  {
+    "name": "Quirion Ranger",
+    "id": "320fdf89-e158-41c5-b0bf-fee9dec36a75",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Raffine's Informant",
+    "id": "4e64ff87-2099-4360-94f6-164277b7b514",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Rakdos Carnarium",
+    "id": "20c799a9-ab94-46e6-9111-00505e071c41",
+    "manaCost": ""
+  },
+  {
+    "name": "Rally at the Hornburg",
+    "id": "ee7292f7-1c7e-449c-9c52-7584d6a14c2c",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Ram Through",
+    "id": "44063a90-e4cf-4bcd-a128-792de15371a7",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Ramosian Rally",
+    "id": "7fc0ff04-43e7-4a0d-b7e2-8bab72cc6cc0",
+    "manaCost": "{3}{W}"
+  },
+  {
+    "name": "Rancor",
+    "id": "86d6b411-4a31-4bfc-8dd6-e19f553bb29b",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Raphael, Tough Turtle",
+    "id": "f24c90c8-ed04-4b4e-8b19-c7d07a90c6b8",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Reality Acid",
+    "id": "a8510381-e05c-4cc4-98aa-c9327e18ec02",
+    "manaCost": "{2}{U}"
+  },
+  {
+    "name": "Reaping the Graves",
+    "id": "760a66bd-2821-4710-8f02-3c30772dd884",
+    "manaCost": "{2}{B}"
+  },
+  {
+    "name": "Reckless Charge",
+    "id": "1754a8db-060e-470f-94c0-37f12d82978a",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Reckless Impulse",
+    "id": "5bca43d8-7c69-47f4-8f82-48dd2b6a7cba",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Reckoner's Bargain",
+    "id": "6338942d-d650-4571-8ec6-4d658792c53e",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Refurbished Familiar",
+    "id": "b338e078-629c-4cac-bd1d-e1f0a132728d",
+    "manaCost": "{3}{B}"
+  },
+  {
+    "name": "Relic of Progenitus",
+    "id": "436cd66c-0622-43cd-8748-af4d21a2db3f",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Remote Isle",
+    "id": "a340af37-c0a7-4f26-974b-95397b5c32f7",
+    "manaCost": ""
+  },
+  {
+    "name": "Revoke Existence",
+    "id": "7bd4fc26-8351-4371-948b-f43346c3e771",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Rite of Consumption",
+    "id": "f62d999c-c81e-4bea-aefd-0d12251dcdd1",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Rowan's Grim Search",
+    "id": "1be6786e-0569-42dd-b03c-82da7b32a14f",
+    "manaCost": "{2}{B}"
+  },
+  {
+    "name": "Rustvale Bridge",
+    "id": "da54e458-1d4f-45f0-a225-99eb9c4049fb",
+    "manaCost": ""
+  },
+  {
+    "name": "Sacred Cat",
+    "id": "08891c78-13c1-4d84-aa9c-78346b3b7d18",
+    "manaCost": "{W}"
+  },
+  {
+    "name": "Sagu Wildling",
+    "id": "d8b43b00-f4d1-436c-bf3f-6d414cd4ce38",
+    "manaCost": "{4}{G} // {G}"
+  },
+  {
+    "name": "Sea Gate Oracle",
+    "id": "498743ce-0ca5-488a-ae5e-d348b274bf3b",
+    "manaCost": "{2}{U}"
+  },
+  {
+    "name": "Seat of the Synod",
+    "id": "57a194b3-2899-4dee-977a-c77df0b94dfe",
+    "manaCost": ""
+  },
+  {
+    "name": "Secluded Steppe",
+    "id": "aaa5bee9-3f6a-45b0-a282-6b23222e948f",
+    "manaCost": ""
+  },
+  {
+    "name": "Seeker of the Way",
+    "id": "e9e3cb28-d318-4d5d-b5bf-1ea7c6249a89",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Seraph Sanctuary",
+    "id": "e1c1fa29-362f-40b4-b67f-513f6592fb3b",
+    "manaCost": ""
+  },
+  {
+    "name": "Sewer-veillance Cam",
+    "id": "ab47a37b-b66d-4f70-9bf0-4d5ed6b518f3",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Shambling Ghast",
+    "id": "856e95de-792d-478a-91cf-fe0df549abdb",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Silhana Ledgewalker",
+    "id": "21a2d11e-48b7-4e9a-a574-838cc26c2b17",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Silverbluff Bridge",
+    "id": "8f14540a-479f-4a3c-8e5b-f482caf48451",
+    "manaCost": ""
+  },
+  {
+    "name": "Simian Spirit Guide",
+    "id": "0e57335d-4066-4d73-83cd-67a215e01a4e",
+    "manaCost": "{2}{R}"
+  },
+  {
+    "name": "Simic Growth Chamber",
+    "id": "212d97c5-c144-483b-b42e-00623477e928",
+    "manaCost": ""
+  },
+  {
+    "name": "Slagwoods Bridge",
+    "id": "e51b48e9-a75a-4acd-9462-5e1ac2b0d803",
+    "manaCost": ""
+  },
+  {
+    "name": "Slippery Bogle",
+    "id": "c4e4bbea-7e3f-4de0-bb01-dfd67f21c254",
+    "manaCost": "{G/U}"
+  },
+  {
+    "name": "Snap",
+    "id": "f13406c6-f208-402a-94d3-a94a24f03563",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Sneaky Snacker",
+    "id": "0e3aedae-e4bb-48e3-9f8b-bea0430df306",
+    "manaCost": "{U}{B}"
+  },
+  {
+    "name": "Snuff Out",
+    "id": "75bbe89f-09af-494e-b58e-271f64bde4b5",
+    "manaCost": "{3}{B}"
+  },
+  {
+    "name": "Songs of the Damned",
+    "id": "9133b267-295d-4987-b1d6-f32a85b66081",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Spell Pierce",
+    "id": "8dd4374f-0301-4b2e-bc99-2cd19568cb3b",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Spellstutter Sprite",
+    "id": "3899605d-2203-4ab6-9ff5-69490382eea4",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Spider-Man, Web-Slinger",
+    "id": "b93628ad-5fdf-4f8f-982b-51921113d09d",
+    "manaCost": "{2}{W}"
+  },
+  {
+    "name": "Spinning Darkness",
+    "id": "58e64a8e-84b1-416c-9fa7-8b10130dc9e9",
+    "manaCost": "{4}{B}{B}"
+  },
+  {
+    "name": "Spreading Seas",
+    "id": "37454c1c-4098-4ac2-884e-3f65f1384bdb",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Stream of Thought",
+    "id": "8b75bef5-a039-4edf-8e43-56b8d089605e",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Street Wraith",
+    "id": "5d09cc57-2275-4b6b-aaf6-a6d781cd9365",
+    "manaCost": "{3}{B}{B}"
+  },
+  {
+    "name": "Suffocating Fumes",
+    "id": "66b562e4-35df-4aee-848d-ceb4204bbe58",
+    "manaCost": "{2}{B}"
+  },
+  {
+    "name": "Sunscape Familiar",
+    "id": "9621f341-bf85-4b77-bf19-2fb013b4c955",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Supernatural Stamina",
+    "id": "2b349b4b-f08d-45e8-81f6-3467a02e6d23",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Swamp",
+    "id": "b233b117-9369-45c1-80c5-cc857386b6be",
+    "manaCost": ""
+  },
+  {
+    "name": "Tangle",
+    "id": "635ca3c1-d544-44fc-a178-3bfe4fe69551",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Tangled Islet",
+    "id": "bb1920f1-aab3-4066-8be9-029102886d03",
+    "manaCost": ""
+  },
+  {
+    "name": "Teferi's Time Twist",
+    "id": "c878bdc0-d697-4a2f-bba5-758b27f4247a",
+    "manaCost": "{1}{U}"
+  },
+  {
+    "name": "Temur Battle Rage",
+    "id": "375bc646-942e-4bf5-9c71-2c5471828e35",
+    "manaCost": "{1}{R}"
+  },
+  {
+    "name": "Thorn of the Black Rose",
+    "id": "b4b266e2-1cad-40df-bc0e-3e1464b299b3",
+    "manaCost": "{3}{B}"
+  },
+  {
+    "name": "Thornwood Falls",
+    "id": "ebb502c2-5fd0-46a9-b77d-010f4a942056",
+    "manaCost": ""
+  },
+  {
+    "name": "Thought Scour",
+    "id": "4afee6b3-55a4-44e5-b08c-85e0c813cd09",
+    "manaCost": "{U}"
+  },
+  {
+    "name": "Thoughtcast",
+    "id": "cdc3f611-5aaf-4e12-8751-adb815aa23f8",
+    "manaCost": "{4}{U}"
+  },
+  {
+    "name": "Thraben Charm",
+    "id": "dd28a646-f38f-4cdf-948c-969cd979e5e6",
+    "manaCost": "{1}{W}"
+  },
+  {
+    "name": "Thraben Inspector",
+    "id": "08a5007f-06a0-40fa-a252-c38baa6b5c6f",
+    "manaCost": "{W}"
+  },
+  {
+    "name": "Timberwatch Elf",
+    "id": "38807f17-1cf2-4736-ad10-df6c8b1a9f55",
+    "manaCost": "{2}{G}"
+  },
+  {
+    "name": "Tithing Blade",
+    "id": "dbaa9a2d-e9fd-4746-a26c-f99ae731f024",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Tolarian Terror",
+    "id": "2569d4f3-55ed-4f99-9592-34c7df0aab72",
+    "manaCost": "{6}{U}"
+  },
+  {
+    "name": "Toxin Analysis",
+    "id": "0eda1aff-c1f4-4171-a800-605396cc8168",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Tragic Slip",
+    "id": "132ccc20-cb42-4474-b747-7e41a661060e",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Tranquil Cove",
+    "id": "1c4efa6c-4f29-41cd-a728-bf0e479ace05",
+    "manaCost": ""
+  },
+  {
+    "name": "Troll of Khazad-dûm",
+    "id": "5edb0c1d-be6a-42b1-829c-ffbea3647ad8",
+    "manaCost": "{5}{B}"
+  },
+  {
+    "name": "Twisted Landscape",
+    "id": "d0e3e7b3-7ba9-47a2-b46c-a40bffb445e2",
+    "manaCost": ""
+  },
+  {
+    "name": "Unearth",
+    "id": "b1f73271-b70f-40ae-be64-f8de7805923a",
+    "manaCost": "{B}"
+  },
+  {
+    "name": "Unexpected Fangs",
+    "id": "aa6494ad-a35e-4b09-8623-7740f3c20b0b",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Unfathomable Truths",
+    "id": "f95b8eb1-4dbb-4bb9-aa31-b7a12e3b4618",
+    "manaCost": "{4}{U}"
+  },
+  {
+    "name": "Universal Automaton",
+    "id": "53c682e2-c90f-4f4b-9010-00b099e85518",
+    "manaCost": "{1}"
+  },
+  {
+    "name": "Urza's Mine",
+    "id": "396bbb7d-ae61-4d8d-b931-9ed2f712832e",
+    "manaCost": ""
+  },
+  {
+    "name": "Urza's Power Plant",
+    "id": "b0449a19-37f7-4169-9e32-928db5ec76fe",
+    "manaCost": ""
+  },
+  {
+    "name": "Urza's Tower",
+    "id": "1e9f09b3-dd2d-4ba9-a57e-4f3c1793f752",
+    "manaCost": ""
+  },
+  {
+    "name": "Utopia Sprawl",
+    "id": "5ea568df-04a1-4012-98ec-ba75e189e0ca",
+    "manaCost": "{G}"
+  },
+  {
+    "name": "Utrom Monitor",
+    "id": "8ce6647c-343a-45e8-9b6e-0292ae01ec81",
+    "manaCost": "{4}{U}"
+  },
+  {
+    "name": "Vampire's Kiss",
+    "id": "974bf8cc-4259-48cc-8e7f-1580bb010d3f",
+    "manaCost": "{1}{B}"
+  },
+  {
+    "name": "Vault of Whispers",
+    "id": "62d35729-de2c-44d8-b274-3eb2394563f3",
+    "manaCost": ""
+  },
+  {
+    "name": "Voldaren Epicure",
+    "id": "e8fe855c-fe94-4de7-a033-9892a9d6ee0e",
+    "manaCost": "{R}"
+  },
+  {
+    "name": "Weather the Storm",
+    "id": "f6a9fa51-78c3-42e6-8c2e-39658f59ed87",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Winding Way",
+    "id": "d3340062-3071-4d8e-98f8-fd3343a011ad",
+    "manaCost": "{1}{G}"
+  },
+  {
+    "name": "Witch's Cottage",
+    "id": "b87891cd-b457-4dff-8d18-a7eaf6748fc6",
+    "manaCost": ""
+  },
+  {
+    "name": "Writhing Chrysalis",
+    "id": "f54dbeb1-51f8-40e2-912a-ec25457de5a2",
+    "manaCost": "{2}{R}{G}"
+  }
+]

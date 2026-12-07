@@ -1,3 +1,6 @@
+import { ArchetypeTileSizeToggle } from "~/components/archetype-tile-size";
+import { ArchetypeTile } from "~/components/archetype-tile";
+import { loadArchetypeTiles } from "~/services/archetype-tiles.server";
 import { Link } from "react-router";
 import { Badge } from "~/components/ui/badge";
 import { loadOverview } from "~/services/overview.server";
@@ -7,9 +10,15 @@ import type { Route } from "./+types/season";
 export const meta: Route.MetaFunction = () => [
   { title: "Season 1 — Abstract Pauper" },
 ];
-export const loader = () => loadOverview();
+export const loader = async () => {
+  const overview = await loadOverview();
+  return {
+    ...overview,
+    tiles: loadArchetypeTiles(),
+  };
+};
 export default function Season({
-  loaderData: { season, summary },
+  loaderData: { season, summary, tiles },
 }: Route.ComponentProps) {
   return (
     <>
@@ -18,8 +27,8 @@ export default function Season({
         <p className="eyebrow">June–December 2026 · Complete</p>
         <h1>Season 1</h1>
         <p>
-          {summary.players} players, {summary.events} events, and{" "}
-          {summary.archetypes.length} archetypes.
+          {summary.players} players, {summary.events} events, and {tiles.length}{" "}
+          archetypes.
         </p>
         <Link to="/leaderboards">View season standings</Link>
       </section>
@@ -72,17 +81,16 @@ export default function Season({
       <section id="archetypes" className="section-block">
         <div className="section-heading">
           <h2>Deck archetypes</h2>
-          <p>Archetype names follow the source exports.</p>
+          <ArchetypeTileSizeToggle />
         </div>
-        <div className="archetype-grid">
-          {summary.archetypes.map((a) => (
-            <article className="archetype-card" key={a.name}>
-              <h3>{a.name}</h3>
-              <p>
-                {a.entries} {a.entries === 1 ? "entry" : "entries"}{" "}
-                <span>·</span> {a.pilots} {a.pilots === 1 ? "pilot" : "pilots"}
-              </p>
-            </article>
+        <p className="archetype-color-note">
+          Color bars use main-deck mana symbols from each archetype’s earliest
+          captured decklist, weighted by card quantity. Hybrid symbols split
+          between colors; sideboards are excluded.
+        </p>
+        <div className="archetype-grid" id="archetype-grid">
+          {tiles.map((tile) => (
+            <ArchetypeTile key={tile.archetype.id} {...tile} />
           ))}
         </div>
       </section>

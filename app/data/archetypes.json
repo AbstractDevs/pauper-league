@@ -1,0 +1,216 @@
+[
+  {
+    "id": "altar-tron",
+    "name": "Altar Tron",
+    "sourceLabels": ["Altar Tron"],
+    "featuredCard": {
+      "printingId": "ee766f7b-4e9c-442d-bf53-31c204646449"
+    }
+  },
+  {
+    "id": "boros-synthesizer",
+    "name": "Boros Synthesizer",
+    "sourceLabels": ["Boros Synthesizer"],
+    "featuredCard": {
+      "printingId": "c47931c9-685d-4b83-8299-bc347224b4e8"
+    }
+  },
+  {
+    "id": "cycling-storm",
+    "name": "Cycling Storm",
+    "sourceLabels": ["Cycling Storm"],
+    "featuredCard": {
+      "printingId": "8c6fecfd-8241-4cf0-b1eb-19472b99e0ed"
+    }
+  },
+  {
+    "id": "dimir-control",
+    "name": "Dimir Control",
+    "sourceLabels": ["Dimir Control"],
+    "featuredCard": {
+      "printingId": "b4b266e2-1cad-40df-bc0e-3e1464b299b3"
+    }
+  },
+  {
+    "id": "dimir-poison",
+    "name": "Dimir Poison",
+    "sourceLabels": ["Dimir Poison"],
+    "featuredCard": null
+  },
+  {
+    "id": "dimir-terror",
+    "name": "Dimir Terror",
+    "sourceLabels": ["Dimir Terror"],
+    "featuredCard": {
+      "printingId": "cedd44eb-f381-46e1-bcb0-88416b4ce33d"
+    }
+  },
+  {
+    "id": "eggs-tron",
+    "name": "Eggs Tron",
+    "sourceLabels": ["Eggs Tron"],
+    "featuredCard": {
+      "printingId": "1a860925-d912-49e5-9ddc-41ab26916bb3"
+    }
+  },
+  {
+    "id": "elves",
+    "name": "Elves",
+    "sourceLabels": ["Elves"],
+    "featuredCard": {
+      "printingId": "965c33c3-0c68-4516-b8b0-5a0552ed44b6"
+    }
+  },
+  {
+    "id": "gw-bogles",
+    "name": "GW Bogles",
+    "sourceLabels": ["GW Bogles"],
+    "featuredCard": {
+      "printingId": "19714d6c-2bfa-4ee0-aa2f-5ccc196bc5d8"
+    }
+  },
+  {
+    "id": "golgari-food",
+    "name": "Golgari Food",
+    "sourceLabels": ["Golgari Food"],
+    "featuredCard": {
+      "printingId": "9a539a23-8383-4525-82dd-acfe1d219fe9"
+    }
+  },
+  {
+    "id": "golgari-gardens",
+    "name": "Golgari Gardens",
+    "sourceLabels": ["Golgari Gardens"],
+    "featuredCard": {
+      "printingId": "736455f6-c1b3-4a5a-a91f-a0cd3986ed53"
+    }
+  },
+  {
+    "id": "grixis-affinity",
+    "name": "Grixis Affinity",
+    "sourceLabels": ["Grixis Affinity"],
+    "featuredCard": {
+      "printingId": "563350ab-1a32-4304-921f-1fd80cb3a630"
+    }
+  },
+  {
+    "id": "gruul-eldrazi",
+    "name": "Gruul Eldrazi",
+    "sourceLabels": ["Gruul Eldrazi"],
+    "featuredCard": {
+      "printingId": "37f79ba7-7b65-4387-b498-f770816ce8dd"
+    }
+  },
+  {
+    "id": "hot-dogs",
+    "name": "Hot Dogs",
+    "sourceLabels": ["Hot Dogs"],
+    "featuredCard": {
+      "printingId": "0c584268-67c3-411b-a26c-aee3adf23872"
+    }
+  },
+  {
+    "id": "jund-wildfire",
+    "name": "Jund Wildfire",
+    "sourceLabels": ["Jund Wildfire"],
+    "featuredCard": {
+      "printingId": "492d77e5-acc6-41b8-8930-f39d69234919"
+    }
+  },
+  {
+    "id": "mono-black-sacrifice",
+    "name": "Mono Black Sacrifice",
+    "sourceLabels": ["Mono Black Sacrifice"],
+    "featuredCard": {
+      "printingId": "48bf0233-1d2e-40cb-9a69-8eeeeb2959ca"
+    }
+  },
+  {
+    "id": "mono-blue-faeries",
+    "name": "Mono Blue Faeries",
+    "sourceLabels": ["Mono Blue Faeries"],
+    "featuredCard": {
+      "printingId": "4e5ba4a9-a282-4d4b-b25a-179e05e458f4"
+    }
+  },
+  {
+    "id": "mono-red-madness",
+    "name": "Mono Red Madness",
+    "sourceLabels": ["Mono Red Madness"],
+    "featuredCard": {
+      "printingId": "9d8590ea-512c-4e09-97cc-7f07d0706f2b"
+    }
+  },
+  {
+    "id": "mono-red-rally",
+    "name": "Mono Red Rally",
+    "sourceLabels": ["Mono Red Rally"],
+    "featuredCard": {
+      "printingId": "ee7292f7-1c7e-449c-9c52-7584d6a14c2c"
+    }
+  },
+  {
+    "id": "monster-tron",
+    "name": "Monster Tron",
+    "sourceLabels": ["Monster Tron"],
+    "featuredCard": {
+      "printingId": "8f16f137-4ceb-469c-a381-e575d58f456b"
+    }
+  },
+  {
+    "id": "naya-gates",
+    "name": "Naya Gates",
+    "sourceLabels": ["Naya Gates"],
+    "featuredCard": {
+      "printingId": "793d4978-9e00-453d-8dc2-6d51ad6c26b7"
+    }
+  },
+  {
+    "id": "persistent-petitioners",
+    "name": "Persistent Petitioners",
+    "sourceLabels": ["Persistent Petitioners"],
+    "featuredCard": {
+      "printingId": "e93f0c57-eb80-4dde-bdb0-326970491621"
+    }
+  },
+  {
+    "id": "rakdos-madness",
+    "name": "Rakdos Madness",
+    "sourceLabels": ["Rakdos Madness"],
+    "featuredCard": {
+      "printingId": "974bf8cc-4259-48cc-8e7f-1580bb010d3f"
+    }
+  },
+  {
+    "id": "reality-acid",
+    "name": "Reality Acid",
+    "sourceLabels": ["Reality Acid"],
+    "featuredCard": {
+      "printingId": "8c6ad9c3-b5dd-46a9-8494-8b395e21aedf"
+    }
+  },
+  {
+    "id": "ug-turbofog",
+    "name": "UG Turbofog",
+    "sourceLabels": ["UG Turbofog"],
+    "featuredCard": {
+      "printingId": "40ebe935-ccf9-435e-8fe8-53bcbf3526e7"
+    }
+  },
+  {
+    "id": "uwx-familiar",
+    "name": "UWx Familiar",
+    "sourceLabels": ["UWx Familiar"],
+    "featuredCard": {
+      "printingId": "9621f341-bf85-4b77-bf19-2fb013b4c955"
+    }
+  },
+  {
+    "id": "white-weenie",
+    "name": "White Weenie",
+    "sourceLabels": ["White Weenie"],
+    "featuredCard": {
+      "printingId": "c3c38264-0d79-47d4-bca2-a20a991bbac9"
+    }
+  }
+]
