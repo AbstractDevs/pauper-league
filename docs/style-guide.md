@@ -104,10 +104,9 @@ phones; counted-event badges remain visible without hover.
 ## Archetype details
 
 Use a compact heading and the shared statistic blocks for entry, pilot, and
-captured-decklist counts. Season archetype tiles are full-card links with hover/focus feedback. List all pilots as wrapping links,
-then dated event entries with inline deck disclosures. Render main deck and
-sideboard as quantity/name lists side by side on desktop and stacked on phones.
-Keep missing-list and capture-uncertainty notes visible outside the disclosures.
+captured-decklist counts. Season archetype tiles are full-card links with hover/focus feedback. List all
+pilots as wrapping links, then dated event entries with links to their captured
+decklists. Keep missing-list and capture-uncertainty notes visible.
 
 Archetype artwork is optional. Detail pages and player rows omit unavailable
 images; grid tiles reserve their artwork region with a neutral labeled placeholder. Use one selected printing for wide
@@ -115,6 +114,16 @@ header/tile strips and square player-history thumbnails; center each crop unless
 its configuration overrides the position. Keep headings outside the image and
 show artist/copyright credits on archetype detail pages and player rows. Reserve image proportions, lazy-load
 art, and remove failed images without hiding names or navigation.
+
+## Captured decklists
+
+Identify the player, event, and archetype above the captured deck. Group the main
+deck by card type and show section counts, quantities, and mana costs. Set the
+main deck and sideboard side by side where space permits and stack them on phones.
+Use a sticky card preview alongside the list on wide hover-capable screens.
+Hover and keyboard focus update that preview. Activating a card opens a
+dismissible dialog that also works by touch, with a link to Scryfall and a readable
+fallback for missing images.
 
 ## Archetype tiles
 

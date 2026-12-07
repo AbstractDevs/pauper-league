@@ -4,6 +4,7 @@ import { loadArchetypeTiles } from "~/services/archetype-tiles.server";
 import { Link } from "react-router";
 import { Badge } from "~/components/ui/badge";
 import { loadOverview } from "~/services/overview.server";
+import { eventPath } from "~/domain/deck";
 import { eventDate } from "~/lib/date";
 import type { Route } from "./+types/season";
 
@@ -60,7 +61,9 @@ export default function Season({
             <tbody>
               {[...season.events].reverse().map((event) => (
                 <tr key={event.id}>
-                  <th scope="row">{event.name}</th>
+                  <th scope="row">
+                    <Link to={eventPath(event.id)}>{event.name}</Link>
+                  </th>
                   <td>{eventDate(event.date)}</td>
                   <td>{event.entries.length}</td>
                   <td>{event.playedMatches}</td>

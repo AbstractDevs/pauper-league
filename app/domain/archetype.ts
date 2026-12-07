@@ -38,8 +38,7 @@ export function buildArchetype(history: History, id: string) {
               registration.deck.status === "captured"
                 ? {
                     status: "captured" as const,
-                    main: registration.deck.snapshot.main,
-                    sideboard: registration.deck.snapshot.sideboard,
+                    id: registration.deck.snapshot.id,
                   }
                 : { status: "missing" as const },
           };

@@ -1,5 +1,8 @@
+import { DecklistLink } from "~/components/decklist-link";
 import { ArchetypeArt } from "~/components/archetype-art";
 import { archetypeForLabel } from "~/domain/archetype";
+import { eventPath } from "~/domain/deck";
+import { capturedDeckId } from "~/services/history.server";
 import { Link } from "react-router";
 import { Badge } from "~/components/ui/badge";
 import { formatPercentage, formatRecord } from "~/domain/leaderboard";
@@ -12,7 +15,19 @@ export async function loader({ params }: Route.LoaderArgs) {
   const { views } = await loadLeaderboardViews();
   const profiles = views.flatMap(({ players, ...view }) => {
     const player = players.find((player) => player.slug === params.playerSlug);
-    return player ? [{ ...view, player }] : [];
+    if (!player) return [];
+    return [
+      {
+        ...view,
+        player: {
+          ...player,
+          events: player.events.map((event) => ({
+            ...event,
+            deckId: capturedDeckId(event.id, player.id),
+          })),
+        },
+      },
+    ];
   });
   if (!profiles.length) throw new Response("Player not found", { status: 404 });
   return { profiles };
@@ -103,7 +118,9 @@ export default function Player({
             <div className="player-event-heading">
               <div>
                 <p className="event-date">{eventDate(event.date)}</p>
-                <h3>{event.name}</h3>
+                <h3>
+                  <Link to={eventPath(event.id)}>{event.name}</Link>
+                </h3>
                 <div className="event-archetype">
                   <Link
                     to={`/archetypes/${archetypeForLabel(event.archetype).id}`}
@@ -120,6 +137,9 @@ export default function Player({
                 {event.counted ? "Counts toward leaderboard" : "Not counted"}
               </Badge>
             </div>
+            {event.deckId && (
+              <DecklistLink id={event.deckId} context={event.name} />
+            )}
             <dl className="event-results">
               <div>
                 <dt>Match record</dt>

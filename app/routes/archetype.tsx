@@ -1,5 +1,7 @@
+import { DecklistLink, DecklistMissing } from "~/components/decklist-link";
 import { ArchetypeArt } from "~/components/archetype-art";
 import { Link } from "react-router";
+import { eventPath } from "~/domain/deck";
 import { eventDate } from "~/lib/date";
 import { loadArchetype } from "~/services/archetype.server";
 import type { Route } from "./+types/archetype";
@@ -70,63 +72,21 @@ export default function Archetype({
         {archetype.entries.map((entry) => (
           <article className="player-event" key={entry.id}>
             <p className="event-date">{eventDate(entry.event.date)}</p>
-            <h3>{entry.event.name}</h3>
+            <h3>
+              <Link to={eventPath(entry.event.id)}>{entry.event.name}</Link>
+            </h3>
             <p className="archetype-entry-pilot">
               <Link to={`/players/${entry.player.slug}?view=season-1`}>
                 {entry.player.name}
               </Link>
             </p>
             {entry.deck.status === "missing" ? (
-              <p className="data-note">
-                Decklist missing — no captured list is available for this entry.
-              </p>
+              <DecklistMissing />
             ) : (
-              <details className="deck-snapshot">
-                <summary>
-                  View captured decklist
-                  <span className="sr-only">
-                    {" "}
-                    for {entry.player.name}, {entry.event.name}
-                  </span>
-                </summary>
-                <div className="deck-boards">
-                  {(
-                    [
-                      ["Main deck", entry.deck.main],
-                      ["Sideboard", entry.deck.sideboard],
-                    ] as const
-                  ).map(([label, cards]) => (
-                    <section
-                      key={label}
-                      aria-label={`${label} for ${entry.player.name}, ${entry.event.name}`}
-                    >
-                      <h4>
-                        {label}{" "}
-                        <span>
-                          (
-                          {cards.reduce(
-                            (total, card) => total + card.quantity,
-                            0
-                          )}
-                          )
-                        </span>
-                      </h4>
-                      {cards.length ? (
-                        <ul>
-                          {cards.map((card) => (
-                            <li key={card.name}>
-                              <span>{card.quantity}</span>
-                              <span>{card.name}</span>
-                            </li>
-                          ))}
-                        </ul>
-                      ) : (
-                        <p>No cards captured.</p>
-                      )}
-                    </section>
-                  ))}
-                </div>
-              </details>
+              <DecklistLink
+                id={entry.deck.id}
+                context={`${entry.player.name}, ${entry.event.name}`}
+              />
             )}
           </article>
         ))}

@@ -143,3 +143,8 @@ Generic/colorless symbols do not affect colored ratios. No colored symbols yield
 C; no captured list yields unknown. Missing card metadata fails the build with a
 sync instruction instead of producing a misleading ratio. This provisional rule
 is tracked by GitHub issue #20.
+
+Run `npm run sync:card-previews` after importing deck history to refresh
+`card-previews.json`. It stores display metadata from Scryfall for the cards in
+captured lists. Preview images are loaded on interaction. The deck contents
+and registration identity come from the history fixture.
