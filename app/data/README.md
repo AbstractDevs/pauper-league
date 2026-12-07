@@ -37,7 +37,8 @@ records and is superseded by the full history command.
   the registration ID. Match participants reference persistent player IDs.
   Provider-specific source field names stay inside the importer. IDs are strings
   in the league model; registration, round, and match IDs are scoped to their event.
-- Registrations retain the recorded player name, archetype, and dropped status.
+- Registrations retain the recorded player name, archetype, dropped status, and
+  published placement from the export's `rank` field.
   The player directory uses the latest imported name in manifest order; earlier
   names remain on registrations.
 - Events retain their original titles and explicit dates. July's title says

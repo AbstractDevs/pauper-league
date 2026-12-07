@@ -19,6 +19,13 @@ export function formatPercentage(record: ResultRecord) {
   const rate = winPercentage(record);
   return rate === null ? "—" : `${(rate * 100).toFixed(1)}%`;
 }
+export function eventPoints(record: ResultRecord) {
+  return 3 * record.wins + record.draws;
+}
+
+export function earnedTrophy(record: ResultRecord) {
+  return record.wins === 3 && record.losses === 0 && record.draws === 0;
+}
 
 const emptyRecord = (): ResultRecord => ({ wins: 0, losses: 0, draws: 0 });
 const addRecords = (a: ResultRecord, b: ResultRecord): ResultRecord => ({
@@ -99,11 +106,8 @@ function buildStandings(events: Season["events"], eventLimit: number) {
         archetype: entry.archetype,
         matchRecord: entry.matchRecord,
         gameRecord: entry.gameRecord,
-        points: 3 * entry.matchRecord.wins + entry.matchRecord.draws,
-        trophy:
-          entry.matchRecord.wins === 3 &&
-          entry.matchRecord.losses === 0 &&
-          entry.matchRecord.draws === 0,
+        points: eventPoints(entry.matchRecord),
+        trophy: earnedTrophy(entry.matchRecord),
       });
       players.set(player.id, player);
     }

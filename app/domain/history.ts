@@ -5,6 +5,10 @@ const Count = Schema.Number.check(
   Schema.isInt(),
   Schema.isGreaterThanOrEqualTo(0)
 );
+export const EventPlacement = Schema.Number.check(
+  Schema.isInt(),
+  Schema.isGreaterThan(0)
+);
 const Source = Schema.Struct({ path: Text, sha256: Text });
 const Card = Schema.Struct({
   name: Text,
@@ -36,6 +40,7 @@ export const History = Schema.Struct({
           playerId: Text,
           playerName: Text,
           archetype: Text,
+          placement: EventPlacement,
           dropped: Schema.Boolean,
           deck: Schema.Union([
             Schema.Struct({

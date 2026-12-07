@@ -17,11 +17,12 @@ function source() {
     status: "COMPLETE",
     standings: [
       {
+        rank: 1,
         playerId: 11,
         competitorId: 7,
         name: "Player",
         archetype: "Food",
-        deckUrl: "https://moxfield.com/decks/example",
+        deckUrl: "https://moxfield.com/decks/example" as string | null,
         dropped: false,
         wins: 1,
         losses: 0,
@@ -69,6 +70,7 @@ describe("complete history import", () => {
       id: "11",
       playerId: "7",
       archetype: "Food",
+      placement: 1,
       deck: {
         status: "captured",
         snapshot: {
@@ -88,6 +90,25 @@ describe("complete history import", () => {
     });
     expect(season.events[0]!.entries[0]!.matchRecord.wins).toBe(1);
     expect(season.events[0]!.entries[0]!.gameRecord.wins).toBe(2);
+  });
+  it("retains published placement even when rows are out of order or a player dropped", () => {
+    const data = source();
+    data.standings.push({
+      ...data.standings[0]!,
+      rank: 1,
+      playerId: 22,
+      competitorId: 8,
+      deckUrl: null,
+      dropped: true,
+      wins: 0,
+      matchPoints: 0,
+    });
+    data.standings[0]!.rank = 2;
+    const { history } = importHistory([input(data)]);
+    expect(history.events[0]!.registrations).toMatchObject([
+      { placement: 2, dropped: false },
+      { placement: 1, dropped: true },
+    ]);
   });
   it("keeps missing lists explicit, whether or not a URL was recorded", () => {
     expect(
@@ -142,6 +163,12 @@ describe("complete history import", () => {
     });
   });
   it.each([
+    [
+      "invalid published rank",
+      (data: ReturnType<typeof source>) => {
+        data.standings[0]!.rank = 0;
+      },
+    ],
     [
       "unreported",
       (data: ReturnType<typeof source>) => {
