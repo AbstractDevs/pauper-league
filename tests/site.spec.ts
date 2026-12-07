@@ -10,8 +10,8 @@ test("public pages render, navigate, and refresh on a static server", async ({
   await expect(page.getByRole("heading", { level: 1 })).toContainText(
     "Abstract Pauper League"
   );
-  await page.getByRole("link", { name: "View Season 0", exact: true }).click();
-  await expect(page.getByRole("heading", { name: "Season 0" })).toBeVisible();
+  await page.getByRole("link", { name: "View Season 1", exact: true }).click();
+  await expect(page.getByRole("heading", { name: "Season 1" })).toBeVisible();
   const refresh = await page.reload();
   expect(refresh?.status()).toBe(200);
   await expect(page.getByRole("table")).toBeVisible();
@@ -27,7 +27,7 @@ test("direct detail links, images, and unknown paths behave honestly", async ({
   page,
   request,
 }) => {
-  const direct = await page.goto("season-0");
+  const direct = await page.goto("season-1");
   expect(direct?.status()).toBe(200);
   await expect(
     page.getByRole("heading", { name: "Deck archetypes" })
@@ -64,7 +64,7 @@ test("theme follows the system until chosen, then persists across pages and relo
   await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
   await page.getByRole("button", { name: "Toggle color theme" }).click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
-  await page.getByRole("link", { name: "View Season 0", exact: true }).click();
+  await page.getByRole("link", { name: "View Season 1", exact: true }).click();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
   await page.reload();
   await expect(page.locator("html")).toHaveAttribute("data-theme", "dark");
@@ -124,3 +124,34 @@ test("summary labels stay inside their links across responsive widths", async ({
     }
   }
 });
+
+for (const colorScheme of ["light", "dark"] as const) {
+  test(`renumbered season links retain history in ${colorScheme} mode`, async ({
+    page,
+  }) => {
+    await page.emulateMedia({ colorScheme });
+    for (const path of ["season-0", "season-1"]) {
+      expect((await page.goto(path))?.status()).toBe(200);
+      await expect(
+        page.getByRole("heading", { name: "Season 1", exact: true })
+      ).toBeVisible();
+      await expect(page.getByRole("row")).toHaveCount(8);
+    }
+    for (const view of ["season-0", "season-1"]) {
+      await page.goto(`leaderboards?view=${view}`);
+      await page.getByRole("link", { name: "Josh E", exact: true }).click();
+      await expect(page).toHaveURL(/view=season-1$/);
+      await page.getByRole("link", { name: "Back to leaderboards" }).click();
+      await expect(
+        page.getByRole("link", { name: "Season 1", exact: true }).last()
+      ).toHaveAttribute("aria-current", "page");
+    }
+    for (const view of ["current", "season-2"]) {
+      await page.goto(`leaderboards?view=${view}`);
+      await expect(
+        page.getByRole("heading", { name: "Season 2 has not yet begun." })
+      ).toBeVisible();
+      await expect(page.getByRole("table")).toHaveCount(0);
+    }
+  });
+}

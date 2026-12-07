@@ -62,7 +62,7 @@ export default function App() {
               <NavLink to="/" end>
                 Home
               </NavLink>
-              <NavLink to="/season-0">Season 0</NavLink>
+              <NavLink to="/season-1">Season 1</NavLink>
               <NavLink to="/leaderboards">Leaderboards</NavLink>
             </nav>
             <ThemeToggle />

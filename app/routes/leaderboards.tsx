@@ -106,7 +106,7 @@ function Standings({
         </nav>
         {view.upcoming ? (
           <div className="season-empty" aria-live="polite">
-            <h2>Season 1 has not yet begun.</h2>
+            <h2>{view.name} has not yet begun.</h2>
             <p>
               Standings will appear here once the season’s first event is
               complete.

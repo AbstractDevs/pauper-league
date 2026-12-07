@@ -1,7 +1,7 @@
 # Abstract Pauper
 
 A league for learning, experimenting, and sharing good games. This is the first
-static application slice, built from real Season 0 data. Product scope lives in
+static application slice, built from real Season 1 data. Product scope lives in
 [the product plan](docs/product-plan.md); domain language lives in
 [the glossary](GLOSSARY.md).
 
@@ -19,8 +19,8 @@ make install
 make dev
 ```
 
-Open the local URL printed by Vite. Available pages are `/`, `/season-0`, `/leaderboards`,
-and `/players/:playerSlug` (for example, `/players/josh-e`) for each Season 0 participant. Archetype detail pages
+Open the local URL printed by Vite. Available pages are `/`, `/season-1`, `/leaderboards`,
+and `/players/:playerSlug` (for example, `/players/josh-e`) for each Season 1 participant. Archetype detail pages
 and the full history import are tracked under [the static-site epic](https://github.com/AbstractDevs/pauper-league/issues/1).
 There are no accounts, database, or editing interface yet.
 
@@ -60,7 +60,7 @@ A local production preview is available through `make preview` after building;
 use the same `SITE_BASE_PATH` for build, preview, and browser tests. Set `PORT`
 for preview and browser tests when the default port (4173) is already occupied.
 
-To rebuild complete Season 0 history and its leaderboard summary from the provenance-pinned local prototype:
+To rebuild complete Season 1 history and its leaderboard summary from the provenance-pinned local prototype:
 
 ```sh
 make import-history PROTOTYPE_ROOT=/path/to/pauper-unwrapped
@@ -97,7 +97,7 @@ simple calculations pure and React presentation ordinary. Add abstractions when
 there is an actual second behavior to support.
 
 The pages consume a summary of seven completed events. Complete registration,
-round, match, and deck snapshot history lives in `app/data/history-0.json`;
+round, match, and deck snapshot history lives in `app/data/history-1.json`;
 `make import-history` rebuilds both artifacts from the pinned sources. The UI
 can change while retaining the data-service boundary.
 

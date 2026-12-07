@@ -1,9 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { Schema } from "effect";
 import { Season, summarizeSeason } from "./season";
-import fixture from "../data/season-0.json";
+import fixture from "../data/season-1.json";
 
-describe("Season 0 public snapshot", () => {
+describe("Season 1 public snapshot", () => {
   it("reconciles source totals and missing lists", () => {
     const season = Schema.decodeUnknownSync(Season)(fixture);
     const summary = summarizeSeason(season);

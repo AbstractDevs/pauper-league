@@ -267,8 +267,8 @@ export function importHistory(inputs: InputEvent[]) {
     "Events"
   );
   const history = Schema.decodeUnknownSync(History)({
-    id: "season-0",
-    name: "Season 0",
+    id: "season-1",
+    name: "Season 1",
     players: [...players].map(([id, name]) => ({ id, name })),
     events,
   });

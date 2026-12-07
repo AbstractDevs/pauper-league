@@ -1,11 +1,11 @@
-# Season 0 public history
+# Season 1 public history
 
-`history-0.json` contains the complete normalized history of the seven completed
-Season 0 exports in `pauper-unwrapped/data/tournaments/`: 17 players, 54
+`history-1.json` contains the complete normalized history of the seven completed
+Season 1 exports in `pauper-unwrapped/data/tournaments/`: 17 players, 54
 registrations, 21 rounds, 75 played matches, 12 awarded byes, and 52 captured deck
 snapshots. December's two missing lists (Dan C and Nick A) remain explicit.
 
-`season-0.json` is a derived summary consumed by the existing pages and scoring
+`season-1.json` is a derived summary consumed by the existing pages and scoring
 functions. Full history and deck text are not loaded into those pages. Both
 artifacts are generated together; edit source data and regenerate rather than
 editing the summaries. The original checkout is

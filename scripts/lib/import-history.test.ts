@@ -1,10 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { importHistory, parseDeck } from "./import-history";
-import historyJson from "../../app/data/history-0.json";
+import historyJson from "../../app/data/history-1.json";
 import { Schema } from "effect";
 import { History } from "../../app/domain/history";
 const history = Schema.decodeUnknownSync(History)(historyJson);
-import season from "../../app/data/season-0.json";
+import season from "../../app/data/season-1.json";
 import { normalizeResults } from "./normalize-results";
 
 const path = "data/tournaments/2026_06_06/2026_06_06.json";

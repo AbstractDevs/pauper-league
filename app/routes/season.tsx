@@ -5,7 +5,7 @@ import { eventDate } from "~/lib/date";
 import type { Route } from "./+types/season";
 
 export const meta: Route.MetaFunction = () => [
-  { title: "Season 0 — Abstract Pauper" },
+  { title: "Season 1 — Abstract Pauper" },
 ];
 export const loader = () => loadOverview();
 export default function Season({
@@ -16,7 +16,7 @@ export default function Season({
       <section className="page-intro">
         <Link to="/">League home</Link>
         <p className="eyebrow">June–December 2026 · Complete</p>
-        <h1>Season 0</h1>
+        <h1>Season 1</h1>
         <p>
           {summary.players} players, {summary.events} events, and{" "}
           {summary.archetypes.length} archetypes.
@@ -27,18 +27,18 @@ export default function Season({
         <div className="section-heading">
           <h2>Events</h2>
           <Badge variant="outline" className="text-sm h-7">
-            Season 0
+            Season 1
           </Badge>
         </div>
         <section
           className="table-scroll"
-          aria-label="Season 0 events table"
+          aria-label="Season 1 events table"
           // Keyboard users need focus here to scroll the wide table.
           // oxlint-disable-next-line jsx-a11y/no-noninteractive-tabindex
           tabIndex={0}
         >
           <table>
-            <caption className="sr-only">Completed Season 0 events</caption>
+            <caption className="sr-only">Completed Season 1 events</caption>
             <thead>
               <tr>
                 <th scope="col">Event</th>

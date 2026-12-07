@@ -62,8 +62,8 @@ const deckSources = history.events.flatMap((event) =>
 await mkdir(output, { recursive: true });
 // Validate the entire import before replacing any generated artifact.
 for (const [name, value] of Object.entries({
-  "history-0.json": history,
-  "season-0.json": season,
+  "history-1.json": history,
+  "season-1.json": season,
   "provenance.json": { ...manifest, deckSources },
 })) {
   const path = resolve(output, name);
