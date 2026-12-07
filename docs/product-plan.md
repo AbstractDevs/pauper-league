@@ -226,3 +226,79 @@ draft content and secrets must not be included.
 The Season 1 prototype is in `/Users/josh/Projects/pauper-unwrapped`.
 Its behavior is evidence to review, not automatically a specification for the
 new application.
+
+## Archetype details
+
+Archetype pages initially cover completed Season 1 at `/archetypes/:archetypeId`.
+Use permanent readable IDs with an explicit mapping to the 27 recorded labels;
+preserve source labels and keep every archetype separate unless a merge is
+explicitly agreed. Display-label changes must not regenerate public IDs.
+Link season archetype cards and player event rows to these pages.
+
+Start with a compact heading, entry/pilot/captured-list counts, every pilot
+linked to their Season 1 profile, and newest-first event entries. Build coverage
+from registrations, including those missing a deck snapshot. Expand each captured
+list inline into main deck and sideboard quantities; explain that capture dates
+are unknown and contents may differ from the deck played. Explicitly mark missing
+lists. Defer aggregate performance metrics, rankings, filters, and educational
+resource sections until their definitions or content exist.
+
+Validate direct static links and refresh for every archetype, all pilots including
+missing-list entries, keyboard deck expansion, and navigation on phones and desktop
+in both themes. Deck columns stack on phones without page-level overflow.
+
+Validation for the initial implementation: all 27 archetype URLs returned static
+HTML; direct refresh, unknown-path 404, pilot navigation, keyboard disclosure,
+and missing-only participation passed desktop and mobile Chromium tests. Visual
+review used Chromium emulation at 320, 390, 768, and 1280 CSS pixels across light
+and dark themes, including expanded decks, long event/card text, and missing
+lists. No page-level overflow was observed. Physical-device testing remains
+outside this validation; no asynchronous loading state was added to these
+pre-rendered pages.
+
+Archetype artwork is configured independently of historical registrations. All
+27 records start without a selected card. Card selection, face, and crop
+adjustments are optional; an exact selected printing uses centered crops by
+default. Saved local images and metadata support offline builds. Organizer editing
+is future work. Requirements are tracked in GitHub issue #19.
+
+Artwork validation used temporary local fixtures for selected cards, default and
+custom crop positions, and failed-image fallback. Chromium emulation exercised
+320, 390, and 1280 CSS pixel widths in both themes, with visual review of detail
+headers and player thumbnails. The configuration now selects artwork for 26 of 27 archetypes. Live Scryfall
+downloads succeeded; empty-selection and cached-selection sync paths also have
+offline tests.
+
+Archetype tile color bars provisionally use the earliest available captured deck
+for each archetype, ordered by event date, event ID, then registration ID.
+Missing lists are skipped. As in MTG-Decks, count main-deck colored mana symbols
+weighted by card quantity, split hybrid symbols equally between their colors,
+and exclude generic/colorless symbols and sideboards. With no colored symbols,
+show C; with no captured list, show unknown. Multiple-face cards follow the
+reference's top-level mana cost, falling back to the front face. Issue #20 tracks
+replacement of this representative-deck rule and the broader metric design.
+
+Tile validation: visually inspected the running season page in light and dark
+modes at 320, 390, 768, and 1280 CSS pixels using Chromium emulation. Checked
+edge-to-edge artwork, readable mana labels, wrapping titles, keyboard navigation,
+missing decklists, and failed-image fallback. Desktop/mobile browser tests cover
+these journeys; card metadata is saved locally and the production build succeeds
+offline. No physical-device testing was performed.
+
+The archetype grid offers Large and Small display sizes, following MTG-Decks.
+Large is the default; Small fits more tiles across wider screens while retaining
+a readable single column on narrow phones. The preference persists across
+navigation and reloads when browser storage is available. Sizing affects display
+only, preserving the same archetypes, metadata, and navigation in either mode.
+
+Archetype tiles retain equal grid dimensions when artwork is absent or fails,
+using a neutral labeled placeholder with the same image ratio. Hovering a tile
+subtly zooms its artwork within that region, without moving its text or changing
+its dimensions. Reduced-motion preferences disable the zoom.
+
+Art credits remain on archetype detail pages and are omitted from season grid
+tiles. Final tile-polish validation covered both sizes at 320, 390, 768, and 1280
+CSS pixels in light and dark themes using Chromium emulation. Browser tests
+verify saved sizing, blocked storage, keyboard activation, equal tile heights,
+missing-art placeholders, clipped hover zoom, reduced motion, and credit placement.
+No physical-device testing was performed.

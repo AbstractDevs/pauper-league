@@ -20,7 +20,9 @@
     "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build",
     "prepare": "husky",
     "import:leaderboard-results": "node scripts/import-leaderboard-results.ts",
-    "import:history": "node scripts/import-history.ts"
+    "import:history": "node scripts/import-history.ts",
+    "sync:archetype-artwork": "node scripts/sync-archetype-artwork.ts",
+    "sync:archetype-colors": "node scripts/sync-archetype-colors.ts"
   },
   "dependencies": {
     "@base-ui/react": "1.9.0",

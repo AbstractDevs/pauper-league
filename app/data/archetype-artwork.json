@@ -1,0 +1,236 @@
+[
+  {
+    "key": "ee766f7b-4e9c-442d-bf53-31c204646449-front",
+    "name": "Myr Retriever",
+    "set": "mrd",
+    "collectorNumber": "215",
+    "artist": "Trevor Hairsine",
+    "sourceUrl": "https://scryfall.com/card/mrd/215/myr-retriever?utm_source=api",
+    "image": "cards/archetypes/ee766f7b-4e9c-442d-bf53-31c204646449-front.jpg"
+  },
+  {
+    "key": "c47931c9-685d-4b83-8299-bc347224b4e8-front",
+    "name": "Experimental Synthesizer",
+    "set": "neo",
+    "collectorNumber": "138",
+    "artist": "Yeong-Hao Han",
+    "sourceUrl": "https://scryfall.com/card/neo/138/experimental-synthesizer?utm_source=api",
+    "image": "cards/archetypes/c47931c9-685d-4b83-8299-bc347224b4e8-front.jpg"
+  },
+  {
+    "key": "8c6fecfd-8241-4cf0-b1eb-19472b99e0ed-front",
+    "name": "Page, Loose Leaf",
+    "set": "sos",
+    "collectorNumber": "250",
+    "artist": "Michal Ivan",
+    "sourceUrl": "https://scryfall.com/card/sos/250/page-loose-leaf?utm_source=api",
+    "image": "cards/archetypes/8c6fecfd-8241-4cf0-b1eb-19472b99e0ed-front.jpg"
+  },
+  {
+    "key": "b4b266e2-1cad-40df-bc0e-3e1464b299b3-front",
+    "name": "Thorn of the Black Rose",
+    "set": "cmm",
+    "collectorNumber": "190",
+    "artist": "David Gaillet",
+    "sourceUrl": "https://scryfall.com/card/cmm/190/thorn-of-the-black-rose?utm_source=api",
+    "image": "cards/archetypes/b4b266e2-1cad-40df-bc0e-3e1464b299b3-front.jpg"
+  },
+  {
+    "key": "cedd44eb-f381-46e1-bcb0-88416b4ce33d-front",
+    "name": "Gurmag Angler",
+    "set": "uma",
+    "collectorNumber": "102",
+    "artist": "YW Tang",
+    "sourceUrl": "https://scryfall.com/card/uma/102/gurmag-angler?utm_source=api",
+    "image": "cards/archetypes/cedd44eb-f381-46e1-bcb0-88416b4ce33d-front.jpg"
+  },
+  {
+    "key": "1a860925-d912-49e5-9ddc-41ab26916bb3-front",
+    "name": "Candy Trail",
+    "set": "woe",
+    "collectorNumber": "243",
+    "artist": "Alix Branwyn",
+    "sourceUrl": "https://scryfall.com/card/woe/243/candy-trail?utm_source=api",
+    "image": "cards/archetypes/1a860925-d912-49e5-9ddc-41ab26916bb3-front.jpg"
+  },
+  {
+    "key": "965c33c3-0c68-4516-b8b0-5a0552ed44b6-front",
+    "name": "Priest of Titania",
+    "set": "usg",
+    "collectorNumber": "270",
+    "artist": "Rebecca Guay",
+    "sourceUrl": "https://scryfall.com/card/usg/270/priest-of-titania?utm_source=api",
+    "image": "cards/archetypes/965c33c3-0c68-4516-b8b0-5a0552ed44b6-front.jpg"
+  },
+  {
+    "key": "19714d6c-2bfa-4ee0-aa2f-5ccc196bc5d8-front",
+    "name": "Slippery Bogle",
+    "set": "eve",
+    "collectorNumber": "160",
+    "artist": "Dave Allsop",
+    "sourceUrl": "https://scryfall.com/card/eve/160/slippery-bogle?utm_source=api",
+    "image": "cards/archetypes/19714d6c-2bfa-4ee0-aa2f-5ccc196bc5d8-front.jpg"
+  },
+  {
+    "key": "9a539a23-8383-4525-82dd-acfe1d219fe9-front",
+    "name": "Cauldron Familiar",
+    "set": "eld",
+    "collectorNumber": "81",
+    "artist": "Milivoj Ćeran",
+    "sourceUrl": "https://scryfall.com/card/eld/81/cauldron-familiar?utm_source=api",
+    "image": "cards/archetypes/9a539a23-8383-4525-82dd-acfe1d219fe9-front.jpg"
+  },
+  {
+    "key": "736455f6-c1b3-4a5a-a91f-a0cd3986ed53-front",
+    "name": "Crypt Rats",
+    "set": "vis",
+    "collectorNumber": "55",
+    "artist": "Paul Lee",
+    "sourceUrl": "https://scryfall.com/card/vis/55/crypt-rats?utm_source=api",
+    "image": "cards/archetypes/736455f6-c1b3-4a5a-a91f-a0cd3986ed53-front.jpg"
+  },
+  {
+    "key": "563350ab-1a32-4304-921f-1fd80cb3a630-front",
+    "name": "Myr Enforcer",
+    "set": "mma",
+    "collectorNumber": "209",
+    "artist": "Jim Murray",
+    "sourceUrl": "https://scryfall.com/card/mma/209/myr-enforcer?utm_source=api",
+    "image": "cards/archetypes/563350ab-1a32-4304-921f-1fd80cb3a630-front.jpg"
+  },
+  {
+    "key": "37f79ba7-7b65-4387-b498-f770816ce8dd-front",
+    "name": "Eldrazi Repurposer",
+    "set": "mh3",
+    "collectorNumber": "150",
+    "artist": "Daren Bader",
+    "sourceUrl": "https://scryfall.com/card/mh3/150/eldrazi-repurposer?utm_source=api",
+    "image": "cards/archetypes/37f79ba7-7b65-4387-b498-f770816ce8dd-front.jpg"
+  },
+  {
+    "key": "0c584268-67c3-411b-a26c-aee3adf23872-front",
+    "name": "Kiln Fiend",
+    "set": "roe",
+    "collectorNumber": "153",
+    "artist": "Adi Granov",
+    "sourceUrl": "https://scryfall.com/card/roe/153/kiln-fiend?utm_source=api",
+    "image": "cards/archetypes/0c584268-67c3-411b-a26c-aee3adf23872-front.jpg"
+  },
+  {
+    "key": "492d77e5-acc6-41b8-8930-f39d69234919-front",
+    "name": "Cleansing Wildfire",
+    "set": "znr",
+    "collectorNumber": "137",
+    "artist": "Mathias Kollros",
+    "sourceUrl": "https://scryfall.com/card/znr/137/cleansing-wildfire?utm_source=api",
+    "image": "cards/archetypes/492d77e5-acc6-41b8-8930-f39d69234919-front.jpg"
+  },
+  {
+    "key": "48bf0233-1d2e-40cb-9a69-8eeeeb2959ca-front",
+    "name": "Bloodthrone Vampire",
+    "set": "roe",
+    "collectorNumber": "98",
+    "artist": "Steve Argyle",
+    "sourceUrl": "https://scryfall.com/card/roe/98/bloodthrone-vampire?utm_source=api",
+    "image": "cards/archetypes/48bf0233-1d2e-40cb-9a69-8eeeeb2959ca-front.jpg"
+  },
+  {
+    "key": "4e5ba4a9-a282-4d4b-b25a-179e05e458f4-front",
+    "name": "Spellstutter Sprite",
+    "set": "lrw",
+    "collectorNumber": "89",
+    "artist": "Rebecca Guay",
+    "sourceUrl": "https://scryfall.com/card/lrw/89/spellstutter-sprite?utm_source=api",
+    "image": "cards/archetypes/4e5ba4a9-a282-4d4b-b25a-179e05e458f4-front.jpg"
+  },
+  {
+    "key": "9d8590ea-512c-4e09-97cc-7f07d0706f2b-front",
+    "name": "Guttersnipe",
+    "set": "rtr",
+    "collectorNumber": "98",
+    "artist": "Steve Prescott",
+    "sourceUrl": "https://scryfall.com/card/rtr/98/guttersnipe?utm_source=api",
+    "image": "cards/archetypes/9d8590ea-512c-4e09-97cc-7f07d0706f2b-front.jpg"
+  },
+  {
+    "key": "ee7292f7-1c7e-449c-9c52-7584d6a14c2c-front",
+    "name": "Rally at the Hornburg",
+    "set": "ltr",
+    "collectorNumber": "142",
+    "artist": "Ekaterina Burmak",
+    "sourceUrl": "https://scryfall.com/card/ltr/142/rally-at-the-hornburg?utm_source=api",
+    "image": "cards/archetypes/ee7292f7-1c7e-449c-9c52-7584d6a14c2c-front.jpg"
+  },
+  {
+    "key": "8f16f137-4ceb-469c-a381-e575d58f456b-front",
+    "name": "Bramble Wurm",
+    "set": "vow",
+    "collectorNumber": "189",
+    "artist": "Lars Grant-West",
+    "sourceUrl": "https://scryfall.com/card/vow/189/bramble-wurm?utm_source=api",
+    "image": "cards/archetypes/8f16f137-4ceb-469c-a381-e575d58f456b-front.jpg"
+  },
+  {
+    "key": "793d4978-9e00-453d-8dc2-6d51ad6c26b7-front",
+    "name": "Manor Gate",
+    "set": "clb",
+    "collectorNumber": "356",
+    "artist": "Andreas Rocha",
+    "sourceUrl": "https://scryfall.com/card/clb/356/manor-gate?utm_source=api",
+    "image": "cards/archetypes/793d4978-9e00-453d-8dc2-6d51ad6c26b7-front.jpg"
+  },
+  {
+    "key": "e93f0c57-eb80-4dde-bdb0-326970491621-front",
+    "name": "Persistent Petitioners",
+    "set": "rna",
+    "collectorNumber": "44",
+    "artist": "Jason Rainville",
+    "sourceUrl": "https://scryfall.com/card/rna/44/persistent-petitioners?utm_source=api",
+    "image": "cards/archetypes/e93f0c57-eb80-4dde-bdb0-326970491621-front.jpg"
+  },
+  {
+    "key": "974bf8cc-4259-48cc-8e7f-1580bb010d3f-front",
+    "name": "Vampire's Kiss",
+    "set": "vow",
+    "collectorNumber": "136",
+    "artist": "Ilse Gort",
+    "sourceUrl": "https://scryfall.com/card/vow/136/vampires-kiss?utm_source=api",
+    "image": "cards/archetypes/974bf8cc-4259-48cc-8e7f-1580bb010d3f-front.jpg"
+  },
+  {
+    "key": "8c6ad9c3-b5dd-46a9-8494-8b395e21aedf-front",
+    "name": "Reality Acid",
+    "set": "plc",
+    "collectorNumber": "45",
+    "artist": "James Wong",
+    "sourceUrl": "https://scryfall.com/card/plc/45/reality-acid?utm_source=api",
+    "image": "cards/archetypes/8c6ad9c3-b5dd-46a9-8494-8b395e21aedf-front.jpg"
+  },
+  {
+    "key": "40ebe935-ccf9-435e-8fe8-53bcbf3526e7-front",
+    "name": "Moment's Peace",
+    "set": "ody",
+    "collectorNumber": "251",
+    "artist": "Rebecca Guay",
+    "sourceUrl": "https://scryfall.com/card/ody/251/moments-peace?utm_source=api",
+    "image": "cards/archetypes/40ebe935-ccf9-435e-8fe8-53bcbf3526e7-front.jpg"
+  },
+  {
+    "key": "9621f341-bf85-4b77-bf19-2fb013b4c955-front",
+    "name": "Sunscape Familiar",
+    "set": "pls",
+    "collectorNumber": "17",
+    "artist": "Brian Despain",
+    "sourceUrl": "https://scryfall.com/card/pls/17/sunscape-familiar?utm_source=api",
+    "image": "cards/archetypes/9621f341-bf85-4b77-bf19-2fb013b4c955-front.jpg"
+  },
+  {
+    "key": "c3c38264-0d79-47d4-bca2-a20a991bbac9-front",
+    "name": "Battle Screech",
+    "set": "jud",
+    "collectorNumber": "3",
+    "artist": "Randy Gallegos",
+    "sourceUrl": "https://scryfall.com/card/jud/3/battle-screech?utm_source=api",
+    "image": "cards/archetypes/c3c38264-0d79-47d4-bca2-a20a991bbac9-front.jpg"
+  }
+]

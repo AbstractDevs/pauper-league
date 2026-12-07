@@ -10,6 +10,7 @@ import {
 import type { Route } from "./+types/root";
 import { Layers3 } from "lucide-react";
 import "./app.css";
+import { archetypeTileSizeScript } from "~/lib/archetype-tile-size";
 import { ThemeToggle, themeScript } from "~/components/theme-toggle";
 
 export const links: Route.LinksFunction = () => [
@@ -32,6 +33,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+        <script dangerouslySetInnerHTML={{ __html: archetypeTileSizeScript }} />
         <Meta />
         <Links />
       </head>

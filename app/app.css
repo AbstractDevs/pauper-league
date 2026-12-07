@@ -18,6 +18,15 @@
   --radius-md: 0.5rem;
 }
 :root {
+  /* Mana colors keep the same contrast pair in both themes. */
+  --mana-foreground: #171917;
+  --mana-white: #eee8c7;
+  --mana-blue: #8ec5d5;
+  --mana-black: #aaa4a1;
+  --mana-red: #d58a6d;
+  --mana-green: #91c9a1;
+  --mana-colorless: #c4c5bf;
+
   --background: #f6f7f3;
   --foreground: #202822;
   --primary: #356246;
@@ -343,19 +352,7 @@ tbody th {
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
 }
-.archetype-card {
-  padding: 24px;
-  border: 1px solid var(--color-border);
-  border-radius: 5px;
-}
-.archetype-card p {
-  font-size: 0.875rem;
-  color: var(--muted-foreground);
-  margin-top: 8px;
-}
-.archetype-card span {
-  margin: 0 8px;
-}
+
 .skip-link {
   position: fixed;
   top: -100px;
@@ -517,12 +514,7 @@ tbody th {
   max-width: 640px;
   font-size: clamp(2.5rem, 4.4vw, 3.75rem);
 }
-.archetype-card {
-  background: var(--surface);
-}
-.archetype-card h3 {
-  font-size: 1.0625rem;
-}
+
 thead th {
   font-size: 0.6875rem;
   text-transform: uppercase;
@@ -870,4 +862,293 @@ summary:focus-visible {
 .season-empty p {
   margin-top: 12px;
   color: var(--muted-foreground);
+}
+
+/* Archetype exploration and captured decklists. */
+
+.archetype-detail h1 {
+  overflow-wrap: anywhere;
+}
+.archetype-pilots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.archetype-pilots a,
+.archetype-entry-pilot a,
+.event-archetype a {
+  text-decoration: underline;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.deck-snapshot summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding-block: 10px;
+  color: var(--primary);
+  font-weight: 600;
+}
+.deck-boards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface);
+}
+.deck-boards h4 {
+  margin: 0 0 12px;
+}
+.deck-boards h4 span {
+  color: var(--muted-foreground);
+  font-weight: 400;
+}
+.deck-boards ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.deck-boards li {
+  display: grid;
+  grid-template-columns: 2ch minmax(0, 1fr);
+  gap: 12px;
+  padding-block: 3px;
+  overflow-wrap: anywhere;
+}
+.deck-boards li > span:first-child {
+  color: var(--muted-foreground);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 700px) {
+  .deck-boards {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+}
+
+.archetype-art {
+  margin: 0 0 20px;
+  min-width: 0;
+}
+.archetype-art img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 10 / 3;
+  height: auto;
+  object-fit: cover;
+  border-radius: 5px;
+}
+.archetype-art figcaption {
+  margin-top: 6px;
+  font-size: 0.6875rem;
+  color: var(--muted-foreground);
+  line-height: 1.5;
+}
+.archetype-art-square {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 320px;
+  margin: 0 0 12px;
+}
+.archetype-art-square img {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  aspect-ratio: 1;
+}
+.archetype-art-square figcaption {
+  margin: 0;
+  font-size: 0.75rem;
+}
+
+/* Artwork-led archetype tiles and quantity-weighted mana profiles. */
+.archetype-grid {
+  align-items: stretch;
+  grid-auto-rows: 1fr;
+}
+.archetype-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: var(--surface);
+  text-decoration: none;
+}
+.archetype-card:hover {
+  border-color: var(--primary);
+}
+.archetype-tile-art {
+  flex-shrink: 0;
+  aspect-ratio: 16 / 8.7;
+  overflow: hidden;
+}
+.archetype-tile-art img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.archetype-tile-body {
+  flex: 1;
+  padding: 12px 16px;
+}
+.archetype-tile-body h3 {
+  font-size: clamp(1.25rem, 2vw, 1.6rem);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.archetype-tile-counts {
+  margin-top: 6px;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+.archetype-color-note {
+  max-width: 850px;
+  margin: -8px 0 24px;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+}
+.mana-profile {
+  --mana-divider: 6px;
+  --mana-separator: 3px;
+  display: flex;
+  min-height: 38px;
+  overflow: hidden;
+}
+.mana-segment {
+  position: relative;
+  display: grid;
+  flex-basis: 0;
+  min-width: 32px;
+  place-items: center;
+  color: var(--mana-foreground);
+  font-size: 0.8125rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.mana-segment + .mana-segment {
+  margin-left: calc(-1 * var(--mana-divider));
+  padding-left: var(--mana-divider);
+  clip-path: polygon(var(--mana-divider) 0, 100% 0, 100% 100%, 0 100%);
+}
+.mana-segment + .mana-segment::before {
+  position: absolute;
+  inset: 0;
+  background: var(--background);
+  clip-path: polygon(
+    var(--mana-divider) 0,
+    calc(var(--mana-divider) + var(--mana-separator)) 0,
+    var(--mana-separator) 100%,
+    0 100%
+  );
+  content: "";
+}
+.mana-segment > span {
+  position: relative;
+}
+.mana-w {
+  background: var(--mana-white);
+}
+.mana-u {
+  background: var(--mana-blue);
+}
+.mana-b {
+  background: var(--mana-black);
+}
+.mana-r {
+  background: var(--mana-red);
+}
+.mana-g {
+  background: var(--mana-green);
+}
+.mana-c {
+  background: var(--mana-colorless);
+}
+.mana-profile-unknown {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 0 8px;
+  background: var(--border);
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+}
+@media (min-width: 701px) and (max-width: 1000px) {
+  .archetype-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.archetype-tile-size {
+  display: flex;
+  gap: 8px;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+.archetype-tile-size .tile-size-button {
+  min-height: 44px;
+  padding-inline: 12px;
+}
+:root[data-archetype-tile-size="small"] .archetype-grid {
+  grid-auto-rows: auto;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11.5rem), 1fr));
+  gap: 14px;
+}
+:root[data-archetype-tile-size="small"] .archetype-tile-body {
+  padding: 8px 10px;
+}
+:root[data-archetype-tile-size="small"] .archetype-tile-body h3 {
+  font-size: 1.05rem;
+}
+:root[data-archetype-tile-size="small"] .archetype-tile-counts {
+  margin-top: 4px;
+  font-size: 0.8125rem;
+}
+:root[data-archetype-tile-size="small"] .mana-profile {
+  min-height: 28px;
+}
+:root[data-archetype-tile-size="small"] .mana-segment {
+  min-width: 26px;
+  font-size: 0.6875rem;
+}
+:root[data-archetype-tile-size="small"] .mana-profile-unknown {
+  min-height: 28px;
+}
+
+.archetype-tile-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px;
+  background: linear-gradient(135deg, var(--border), var(--background));
+  color: var(--muted-foreground);
+  text-align: center;
+  font-size: 0.8125rem;
+}
+.archetype-tile-placeholder svg {
+  width: 28px;
+  height: 28px;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .archetype-tile-art img {
+    transition: transform 300ms ease;
+  }
+  .archetype-card:hover .archetype-tile-art img,
+  .archetype-card:focus-visible .archetype-tile-art img {
+    transform: scale(1.025);
+  }
 }
