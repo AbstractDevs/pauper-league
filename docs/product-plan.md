@@ -123,19 +123,22 @@ cap; rank uses total points, then match and game win percentages across those
 events. Individual seasons retain best-five scoring. Sorting defaults to rank
 and search resets when switching views.
 
-Season 1 is currently a virtual upcoming season with no events or participants.
+Season 2 is currently a virtual upcoming season with no events or participants.
 The Current season chip opens it and explains that the season has not yet begun.
 Do not infer a start date or populate it with historical participants. Its chip
-is labeled “Current Season”; the view heading identifies Season 1.
+is labeled “Current Season”; the view heading identifies Season 2.
 
 Selections are bookmarkable through the `view` query parameter (`lifetime`,
-`current`, or a season ID). Existing unqualified URLs continue to show Season 0.
+`current`, or a season ID). Existing unqualified URLs continue to show Season 1.
+Legacy `/season-0` and `view=season-0` links still open completed Season 1.
+The canonical history route is `/season-1`; `view=season-1` now selects completed
+history, while `current` and `view=season-2` select upcoming Season 2.
 Player links and their return navigation retain the selected scope so points,
 ranks, and counted-event markers agree with the originating leaderboard.
 
 ## Initial design phase and historical data
 
-Include all available Season 0 results and captured decklists, with missing
+Include all available Season 1 results and captured decklists, with missing
 decklists identified explicitly. Start designing the site using static data
 from the existing prototype.
 
@@ -169,7 +172,7 @@ requirement. Detailed organizer permissions remain to be decided.
 
 ## Current workflow
 
-- The league is organized into seasons; Season 0 has concluded.
+- The league is organized into seasons; Season 1 has concluded.
 - Events currently consist of three Swiss rounds.
 - Players choose their own decks.
 - Event times are coordinated in a group chat server and then put on a calendar.
@@ -208,7 +211,7 @@ configuration are deferred. Backend
 hosting, persistence, and authentication will be explored separately.
 
 Use React Router's static pre-rendering for public routes, including routes
-derived from the Season 0 data. Direct navigation and refresh must work for
+derived from the Season 1 data. Direct navigation and refresh must work for
 `/leaderboards` and detail pages on static hosting. Configure the deployment
 base path so the initial repository-path deployment and a later custom domain
 do not require hard-coded navigation changes. New static content requires a
@@ -220,6 +223,6 @@ draft content and secrets must not be included.
 
 ## Reference
 
-The Season 0 prototype is in `/Users/josh/Projects/pauper-unwrapped`.
+The Season 1 prototype is in `/Users/josh/Projects/pauper-unwrapped`.
 Its behavior is evidence to review, not automatically a specification for the
 new application.

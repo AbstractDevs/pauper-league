@@ -7,7 +7,7 @@ import { loadOverview } from "./overview.server";
 /** The upcoming season is a placeholder, not imported event history. */
 export async function loadLeaderboardViews() {
   const { season } = await loadOverview();
-  const upcoming = { id: "season-1", name: "Season 1", events: [] };
+  const upcoming = { id: "season-2", name: "Season 2", events: [] };
   return {
     views: [
       {

@@ -31,7 +31,7 @@ test("standings search preserves ranks and player pages survive direct navigatio
   await expect(
     page.getByText("Counts toward leaderboard", { exact: true })
   ).toHaveCount(5);
-  await expect(page).toHaveURL(/\/players\/josh-e\?view=season-0$/);
+  await expect(page).toHaveURL(/\/players\/josh-e\?view=season-1$/);
   const url = page.url();
   expect((await page.reload())?.status()).toBe(200);
   expect((await request.get(url))?.status()).toBe(200);
@@ -220,7 +220,7 @@ test("view chips preserve bookmarkable lifetime and season context, including th
   await page.goto("leaderboards");
   const views = page.getByRole("navigation", { name: "Leaderboard views" });
   await expect(
-    views.getByRole("link", { name: "Season 0", exact: true })
+    views.getByRole("link", { name: "Season 1", exact: true })
   ).toHaveAttribute("aria-current", "page");
   await views.getByRole("link", { name: "Lifetime", exact: true }).click();
   await expect(page).toHaveURL(/view=lifetime/);
@@ -247,24 +247,24 @@ test("view chips preserve bookmarkable lifetime and season context, including th
     .getByRole("link", { name: "Current Season", exact: true })
     .click();
   await expect(
-    page.getByRole("heading", { name: "Season 1 has not yet begun." })
+    page.getByRole("heading", { name: "Season 2 has not yet begun." })
   ).toBeVisible();
   await expect(page.getByRole("table")).toHaveCount(0);
   await page.reload();
   await expect(
-    page.getByRole("heading", { name: "Season 1 has not yet begun." })
+    page.getByRole("heading", { name: "Season 2 has not yet begun." })
   ).toBeVisible();
-  await views.getByRole("link", { name: "Season 0", exact: true }).click();
+  await views.getByRole("link", { name: "Season 1", exact: true }).click();
   await expect(josh.locator("xpath=../..").locator("td").nth(1)).toHaveText(
     "31"
   );
   await page.goBack();
   await expect(
-    page.getByRole("heading", { name: "Season 1 has not yet begun." })
+    page.getByRole("heading", { name: "Season 2 has not yet begun." })
   ).toBeVisible();
-  await page.goto("leaderboards?view=season-1");
+  await page.goto("leaderboards?view=season-2");
   await expect(
-    page.getByRole("heading", { name: "Season 1 has not yet begun." })
+    page.getByRole("heading", { name: "Season 2 has not yet begun." })
   ).toBeVisible();
   expect(errors).toEqual([]);
 });

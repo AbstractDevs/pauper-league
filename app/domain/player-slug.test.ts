@@ -3,7 +3,7 @@ import { playerSlug } from "./player-slug";
 import { buildLeaderboard } from "./leaderboard";
 import { Season } from "./season";
 import { Schema } from "effect";
-import fixture from "../data/season-0.json";
+import fixture from "../data/season-1.json";
 
 it("creates readable first-name/last-initial URLs", () => {
   expect(playerSlug("Josh E")).toBe("josh-e");

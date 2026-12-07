@@ -44,5 +44,5 @@ test-e2e: ## Run browser tests against the built application
 import-leaderboard-results: ## Enrich result records (PROTOTYPE_ROOT=/path/to/prototype)
 	npm run import:leaderboard-results -- "$(PROTOTYPE_ROOT)"
 
-import-history: ## Rebuild Season 0 history (PROTOTYPE_ROOT=/path/to/prototype)
+import-history: ## Rebuild Season 1 history (PROTOTYPE_ROOT=/path/to/prototype)
 	npm run import:history -- "$(PROTOTYPE_ROOT)"

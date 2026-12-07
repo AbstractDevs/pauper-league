@@ -53,7 +53,7 @@ export function ScoringRules({ lifetime = false }: { lifetime?: boolean }) {
         Percentages sort before rounding, with undefined values last. Select a
         player to see their counted events and{" "}
         {lifetime ? "lifetime" : "full-season"} statistics.{" "}
-        <Link to="/season-0">Explore Season 0</Link>.
+        <Link to="/season-1">Explore Season 1</Link>.
       </p>
     </details>
   );

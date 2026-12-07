@@ -7,7 +7,7 @@ import {
   winPercentage,
 } from "./leaderboard";
 import { Season, type ResultRecord } from "./season";
-import fixture from "../data/season-0.json";
+import fixture from "../data/season-1.json";
 
 const record = (wins: number, losses = 0, draws = 0): ResultRecord => ({
   wins,
@@ -156,7 +156,7 @@ describe("provisional best-five standings", () => {
     );
     expect(tied.map((player) => player.rank)).toEqual([1, 1]);
   });
-  it("does not mutate input and reconciles Season 0 attendance and awards", () => {
+  it("does not mutate input and reconciles Season 1 attendance and awards", () => {
     const input = Schema.decodeUnknownSync(Season)(fixture);
     const before = JSON.stringify(input);
     const result = buildLeaderboard(input);

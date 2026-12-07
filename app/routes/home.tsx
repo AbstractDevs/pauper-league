@@ -11,7 +11,7 @@ export const meta: Route.MetaFunction = () => [
   {
     name: "description",
     content:
-      "Season 0 events, player participation, and deck archetypes for the Abstract Games MTG Pauper League.",
+      "Season 1 events, player participation, and deck archetypes for the Abstract Games MTG Pauper League.",
   },
 ];
 export const loader = () => loadOverview();
@@ -26,22 +26,22 @@ export default function Home({
           <p className="eyebrow">Abstract Games · Pauper</p>
           <h1>Abstract Pauper League</h1>
           <p className="hero-description">
-            View Season 0 events, participation, and deck archetypes.
+            View Season 1 events, participation, and deck archetypes.
           </p>
           <Link
             className={buttonVariants({
               className: "hero-button h-12 px-6 text-base",
             })}
-            to="/season-0"
+            to="/season-1"
           >
-            View Season 0
+            View Season 1
           </Link>
         </div>
-        <section className="season-summary" aria-label="Season 0 at a glance">
+        <section className="season-summary" aria-label="Season 1 at a glance">
           <div>
-            <Link to="/season-0" className="season-summary-heading">
+            <Link to="/season-1" className="season-summary-heading">
               <Badge variant="outline" className="text-sm h-7">
-                Season 0 · Complete
+                Season 1 · Complete
               </Badge>
             </Link>
             <p>June–December 2026</p>
@@ -56,17 +56,17 @@ export default function Home({
               {
                 value: summary.events,
                 label: "events",
-                to: "/season-0#events",
+                to: "/season-1#events",
               },
               {
                 value: summary.archetypes.length,
                 label: "archetypes",
-                to: "/season-0#archetypes",
+                to: "/season-1#archetypes",
               },
               {
                 value: summary.playedMatches,
                 label: "matches",
-                to: "/season-0#events",
+                to: "/season-1#events",
               },
             ].map(({ value, label, to }) => (
               <li key={label}>
@@ -83,7 +83,7 @@ export default function Home({
       <section className="section-block recent-section">
         <div>
           <h2>Recent events</h2>
-          <Link to="/season-0#events">View all events</Link>
+          <Link to="/season-1#events">View all events</Link>
         </div>
         <div className="event-list">
           {[...season.events]

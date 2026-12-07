@@ -8,7 +8,7 @@ The league organizes MTG Pauper play into seasons and events.
 The shared MTG Pauper community and its ongoing competition, organized into **Seasons**.
 
 **Season**:
-A named grouping of **Events** within the **League**, sharing its player community. Season 0 is the first completed season; seasons are not necessarily mutually exclusive in time.
+A named grouping of **Events** within the **League**, sharing its player community. Season 1 is the first completed season; seasons are not necessarily mutually exclusive in time.
 
 **Event**:
 An individual tournament within a **Season**. Events currently use three rounds of Swiss play.

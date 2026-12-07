@@ -2,7 +2,7 @@ import { expect, it } from "vitest";
 import { Schema } from "effect";
 import { Season } from "../domain/season";
 import { buildLeaderboard } from "../domain/leaderboard";
-import fixture from "../data/season-0.json";
+import fixture from "../data/season-1.json";
 import {
   sortStandings,
   defaultSortDirection,

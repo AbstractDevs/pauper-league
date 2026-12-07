@@ -11,7 +11,7 @@ if (!sourceRoot)
   throw new Error(
     "Usage: node scripts/import-leaderboard-results.ts <prototype-root>"
   );
-const fixture = JSON.parse(await readFile("app/data/season-0.json", "utf8"));
+const fixture = JSON.parse(await readFile("app/data/season-1.json", "utf8"));
 const provenance = JSON.parse(
   await readFile("app/data/provenance.json", "utf8")
 );
@@ -40,7 +40,7 @@ for (const source of provenance.sources) {
 }
 Schema.decodeUnknownSync(Season)(fixture);
 await writeFile(
-  "app/data/season-0.json",
+  "app/data/season-1.json",
   JSON.stringify(fixture, null, 2) + "\n"
 );
-console.log("Reconciled match and game records for all Season 0 entries.");
+console.log("Reconciled match and game records for all Season 1 entries.");

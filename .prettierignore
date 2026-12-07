@@ -5,4 +5,4 @@ coverage
 playwright-report
 test-results
 package-lock.json
-app/data/season-0.json
+app/data/season-1.json
