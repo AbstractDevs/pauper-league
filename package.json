@@ -19,7 +19,8 @@
     "test:e2e": "playwright test",
     "check": "npm run format:check && npm run lint && npm run typecheck && npm test && npm run build",
     "prepare": "husky",
-    "import:leaderboard-results": "node scripts/import-leaderboard-results.ts"
+    "import:leaderboard-results": "node scripts/import-leaderboard-results.ts",
+    "import:history": "node scripts/import-history.ts"
   },
   "dependencies": {
     "@base-ui/react": "1.9.0",

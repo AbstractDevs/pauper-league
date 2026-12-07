@@ -60,13 +60,13 @@ A local production preview is available through `make preview` after building;
 use the same `SITE_BASE_PATH` for build, preview, and browser tests. Set `PORT`
 for preview and browser tests when the default port (4173) is already occupied.
 
-To reproduce leaderboard records from the provenance-pinned local prototype:
+To rebuild complete Season 0 history and its leaderboard summary from the provenance-pinned local prototype:
 
 ```sh
-make import-leaderboard-results PROTOTYPE_ROOT=/path/to/pauper-unwrapped
+make import-history PROTOTYPE_ROOT=/path/to/pauper-unwrapped
 ```
 
-This validates and enriches existing Season 0 entries; see
+This imports events, registrations, rounds, matches, and captured deck contents; see
 [data provenance](app/data/README.md) for its scope.
 
 ## Adding commands
@@ -86,7 +86,7 @@ Use hyphens for Make target names (for example, `format-check` wraps
   implementation. Schema failures become `InvalidLeagueData` errors.
 - `app/services/overview.server.ts`: the boundary where route loaders run an
   Effect and receive ordinary typed data. These loaders run at build time.
-- `app/data/`: normalized public participation/result fixture and source-file provenance.
+- `app/data/`: normalized public history, derived summaries, and source-file provenance.
 - `app/routes/`: page components and loaders.
 - `app/components/ui/`: owned shadcn/ui components using Base UI primitives.
 - `app/app.css`: Tailwind tokens and the initial editorial visual treatment.
@@ -96,9 +96,10 @@ failure handling and replacing a service without changing its consumer. Keep
 simple calculations pure and React presentation ordinary. Add abstractions when
 there is an actual second behavior to support.
 
-The fixture currently summarizes seven completed events; it is not the complete
-match/deck history model. Detailed import is tracked in issue #3. The UI can
-change while retaining the data-service boundary.
+The pages consume a summary of seven completed events. Complete registration,
+round, match, and deck snapshot history lives in `app/data/history-0.json`;
+`make import-history` rebuilds both artifacts from the pinned sources. The UI
+can change while retaining the data-service boundary.
 
 ## GitHub Pages
 

@@ -5,32 +5,28 @@ const Count = Schema.Number.check(
   Schema.isInt(),
   Schema.isGreaterThanOrEqualTo(0)
 );
+export const SourceStanding = Schema.Struct({
+  playerId: Count,
+  competitorId: Count,
+  wins: Count,
+  losses: Count,
+  draws: Count,
+});
+export const SourceMatch = Schema.Struct({
+  player1Id: Schema.NullOr(Count),
+  player2Id: Schema.NullOr(Count),
+  player1Wins: Count,
+  player2Wins: Count,
+  draws: Count,
+  reported: Schema.Boolean,
+  bye: Schema.Boolean,
+});
 const Source = Schema.Struct({
   id: Count,
   status: Schema.Literal("COMPLETE"),
-  standings: Schema.Array(
-    Schema.Struct({
-      playerId: Count,
-      competitorId: Count,
-      wins: Count,
-      losses: Count,
-      draws: Count,
-    })
-  ),
+  standings: Schema.Array(SourceStanding),
   roundViews: Schema.Array(
-    Schema.Struct({
-      matches: Schema.Array(
-        Schema.Struct({
-          player1Id: Schema.NullOr(Count),
-          player2Id: Schema.NullOr(Count),
-          player1Wins: Count,
-          player2Wins: Count,
-          draws: Count,
-          reported: Schema.Boolean,
-          bye: Schema.Boolean,
-        })
-      ),
-    })
+    Schema.Struct({ matches: Schema.Array(SourceMatch) })
   ),
 });
 const empty = (): { wins: number; losses: number; draws: number } => ({
