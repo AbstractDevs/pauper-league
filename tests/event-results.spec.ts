@@ -1,9 +1,24 @@
-import { expect, test, type Page } from "@playwright/test";
+import { expect, test, type Locator, type Page } from "@playwright/test";
 
 async function expectNoPageOverflow(page: Page) {
   expect(
     await page.evaluate(() => document.documentElement.scrollWidth)
   ).toBeLessThanOrEqual(await page.evaluate(() => innerWidth));
+}
+
+async function useLongStandingsNames(playerLink: Locator, decklist: Locator) {
+  // The public fixture uses abbreviated player names. Stress the same row with unbroken text.
+  await playerLink.evaluate((link) => {
+    link.textContent = "Extraordinarilylongplayername H";
+  });
+  await decklist.getByText("UWx Familiar").evaluate((label) => {
+    label.firstChild!.textContent = "Extraordinarilylongarchetypename";
+  });
+  await expect(playerLink).toBeVisible();
+  await expect(decklist).toHaveAccessibleName(
+    "Extraordinarilylongarchetypename (captured decklist)"
+  );
+  await expect(decklist).toBeVisible();
 }
 
 for (const colorScheme of ["light", "dark"] as const) {
@@ -49,6 +64,7 @@ for (const colorScheme of ["light", "dark"] as const) {
     ).toHaveCount(0);
     const round = roundResults.getByRole("region", { name: "Round 1" });
     const matchGrid = round.getByRole("list");
+    const lastMatch = matchGrid.getByRole("listitem").last();
     const matchup = round.getByRole("listitem").filter({ hasText: "Sam E" });
     const players = matchup.locator(".match-player");
     await expect(players.locator(".match-identity")).toHaveText([
@@ -64,11 +80,34 @@ for (const colorScheme of ["light", "dark"] as const) {
       "Round 2",
       "Round 3",
     ]);
+    await expect(
+      roundResults
+        .getByRole("region", { name: "Round 2" })
+        .getByRole("listitem")
+    ).toHaveText([
+      /Jens H.*Alex L/,
+      /Greg S.*Alex M/,
+      /Nick B.*Sam E/,
+      /Josh E.*Brenden B/,
+      /Chase H.*Bye/,
+    ]);
+    await expect(
+      roundResults
+        .getByRole("region", { name: "Round 3" })
+        .getByRole("listitem")
+    ).toHaveText([
+      /Greg S.*Jens H/,
+      /Alex M.*Nick B/,
+      /Chase H.*Josh E/,
+      /Alex L.*Brenden B/,
+      /Sam E.*Bye/,
+    ]);
     const bye = roundResults
       .getByRole("listitem")
       .filter({ hasText: "Bye" })
       .first();
     await expect(bye).toBeVisible();
+    await expect(lastMatch.getByText("Bye", { exact: true })).toBeVisible();
     await expect(bye.locator(".match-player")).toHaveCount(1);
     const byeOpponent = bye.getByText("Bye", { exact: true });
     const byeScore = bye.locator(".match-score");
@@ -88,7 +127,24 @@ for (const colorScheme of ["light", "dark"] as const) {
       await expect(artwork).toHaveCSS("height", "56px");
     }
 
+    if (isMobile) {
+      await page.setViewportSize({ width: 481, height: 844 });
+      const matchRecord = standings.getByRole("columnheader", {
+        name: "Match record",
+      });
+      expect(
+        await matchRecord.evaluate((header) => {
+          const text = document.createRange();
+          text.selectNodeContents(header);
+          return (
+            text.getBoundingClientRect().right <=
+            header.getBoundingClientRect().right
+          );
+        })
+      ).toBe(true);
+    }
     const winner = rows.first();
+    const playerLink = winner.getByRole("rowheader").getByRole("link");
     const artworkLink = winner.getByRole("link", {
       name: "UWx Familiar archetype (artwork)",
     });
@@ -96,6 +152,7 @@ for (const colorScheme of ["light", "dark"] as const) {
       "href",
       /archetypes\/uwx-familiar$/
     );
+    await expect(artworkLink).toBeVisible();
     const artwork = artworkLink.locator(".archetype-icon");
     await expect(artwork).toHaveCSS("border-radius", "0px");
     expect(
@@ -121,40 +178,36 @@ for (const colorScheme of ["light", "dark"] as const) {
         .getByRole("link")
     ).toHaveCount(1);
     if (isMobile) {
-      await expect(byeOpponent).toHaveCSS("grid-row-start", "2");
-      await expect(byeScore).toHaveCSS("grid-column-start", "2");
+      await page.setViewportSize({ width: 390, height: 844 });
+      await expect(byeOpponent).toHaveCSS("grid-row-start", "1");
+      await expect(byeOpponent).toHaveCSS("grid-column-start", "2");
+      await expect(byeScore).toBeHidden();
+      await expect(matchup).toHaveCSS("border-bottom-width", "2px");
+      await expect(matchup).toHaveCSS("padding-block-end", "12px");
+      await expect(lastMatch).toHaveCSS("border-bottom-width", "0px");
+      await expect(lastMatch).toHaveCSS("padding-block-end", "0px");
+      await expect(matchGrid).toHaveCSS("row-gap", "12px");
       await expect(matchGrid).toHaveCSS("grid-template-columns", /^\S+$/);
       await expect(players.last()).toHaveCSS("flex-direction", "row");
       await expect(standings.getByRole("columnheader")).toHaveText([
-        "Deck artwork",
         "Place",
         "Player",
         "Deck",
         "Match record",
       ]);
+      await expect(
+        standings.locator(".event-standings-art:visible")
+      ).toHaveCount(0);
       await expectNoPageOverflow(page);
       await page.setViewportSize({ width: 320, height: 720 });
-      // The public fixture uses abbreviated player names. Stress the same row with unbroken text.
-      await winner
-        .getByRole("link", { name: "Jens H", exact: true })
-        .evaluate((link) => {
-          link.textContent = "Extraordinarilylongplayername H";
-        });
-      await decklist.getByText("UWx Familiar").evaluate((label) => {
-        label.firstChild!.textContent = "Extraordinarilylongarchetypename";
-      });
-      await expect(
-        winner.getByRole("link", {
-          name: "Extraordinarilylongarchetypename (captured decklist)",
-        })
-      ).toBeVisible();
+      await useLongStandingsNames(playerLink, decklist);
       expect((await decklist.boundingBox())?.height).toBeGreaterThanOrEqual(44);
       expect(await standings.evaluate((region) => region.scrollWidth)).toBe(
         await standings.evaluate((region) => region.clientWidth)
       );
       await expectNoPageOverflow(page);
-      await artworkLink.tap();
-      await expect(page).toHaveURL(/archetypes\/uwx-familiar$/);
+      await playerLink.tap();
+      await expect(page).toHaveURL(/players\/jens-h(?:\?view=season-1)?$/);
       await page.goBack();
       await decklist.tap();
       await expect(page).toHaveURL(/decks\/1:6$/);
@@ -168,6 +221,7 @@ for (const colorScheme of ["light", "dark"] as const) {
       await expect(page).toHaveURL(/archetypes\/grixis-affinity$/);
       await page.goBack();
       await expect(standings.getByRole("columnheader")).toHaveCount(9);
+      await expect(artworkLink).toBeVisible();
       expect(await standings.evaluate((region) => region.scrollWidth)).toBe(
         await standings.evaluate((region) => region.clientWidth)
       );
@@ -183,7 +237,10 @@ for (const colorScheme of ["light", "dark"] as const) {
       await expectNoPageOverflow(page);
     } else {
       await expect(byeOpponent).toHaveCSS("grid-column-start", "4");
+      await expect(byeScore).toBeVisible();
       await expect(byeScore).toHaveCSS("grid-column", "2 / 4");
+      await expect(matchup).toHaveCSS("border-bottom-width", "1px");
+      await expect(lastMatch).toHaveCSS("border-bottom-width", "1px");
       await expect(matchGrid).toHaveCSS("grid-template-columns", /^\S+ \S+$/);
       await expect(players.first()).toHaveCSS("flex-direction", "row");
       await expect(players.last()).toHaveCSS("flex-direction", "row-reverse");
@@ -206,6 +263,12 @@ for (const colorScheme of ["light", "dark"] as const) {
       await page.keyboard.press("Enter");
       await expect(page).toHaveURL(/archetypes\/uwx-familiar$/);
       await page.goBack();
+      await useLongStandingsNames(playerLink, decklist);
+      await expectNoPageOverflow(page);
+      await playerLink.focus();
+      await page.keyboard.press("Enter");
+      await expect(page).toHaveURL(/players\/jens-h(?:\?view=season-1)?$/);
+      await page.goBack();
       await decklist.focus();
       await page.keyboard.press("Enter");
       await expect(page).toHaveURL(/decks\/1:6$/);
@@ -215,6 +278,7 @@ for (const colorScheme of ["light", "dark"] as const) {
       await expect(page).toHaveURL(/archetypes\/grixis-affinity$/);
     }
 
+    if (isMobile) await page.setViewportSize({ width: 390, height: 844 });
     await page.route("**/cards/archetypes/**", (route) => route.abort());
     expect((await page.goto("events/10"))?.status()).toBe(200);
     const missing = standings.getByRole("row").filter({ hasText: "Nick A" });
@@ -229,10 +293,14 @@ for (const colorScheme of ["light", "dark"] as const) {
         exact: false,
       })
     ).toHaveCount(0);
-    await expect(
-      missing.getByRole("link", { name: "Gruul Eldrazi archetype (artwork)" })
-    ).toHaveAttribute("href", /archetypes\/gruul-eldrazi$/);
-    await expect(missing.locator(".archetype-icon-fallback")).toBeVisible();
+    if (isMobile) {
+      await expect(missing.locator(".event-standings-art")).toBeHidden();
+    } else {
+      await expect(
+        missing.getByRole("link", { name: "Gruul Eldrazi archetype (artwork)" })
+      ).toHaveAttribute("href", /archetypes\/gruul-eldrazi$/);
+      await expect(missing.locator(".archetype-icon-fallback")).toBeVisible();
+    }
     await archetypeLink.click();
     await expect(page).toHaveURL(/archetypes\/gruul-eldrazi$/);
   });

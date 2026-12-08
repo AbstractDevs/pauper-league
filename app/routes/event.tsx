@@ -3,6 +3,7 @@ import { ArchetypeArt } from "~/components/archetype-art";
 import { TrophyIcon } from "~/components/trophy-icon";
 import { archetypeForLabel } from "~/domain/archetype";
 import { deckPath } from "~/domain/deck";
+import { orderEventRounds } from "~/domain/event-rounds";
 import {
   earnedTrophy,
   eventPoints,
@@ -47,13 +48,7 @@ export async function loader({ params }: Route.LoaderArgs) {
   return {
     name: event.name,
     entries: entries.sort((a, b) => a.placement - b.placement),
-    rounds: [...event.rounds]
-      .sort((a, b) => a.number - b.number)
-      .map(({ id, number, matches }) => ({
-        id,
-        number,
-        matches: matches.filter((match) => match.reported),
-      })),
+    rounds: orderEventRounds(event.rounds),
   };
 }
 

@@ -106,10 +106,10 @@ phones; counted-event badges remain visible without hover.
 Use the event name as a compact page heading directly above the standings table.
 
 As the standings table narrows, collapse secondary columns before placement,
-player, deck, and match record. Keep those four and the artwork visible in portrait and let
-long player and deck names wrap. Restore the full standings in landscape. On
-landscape screens that are too narrow to fit every column, keep horizontal
-scrolling inside the accessible table region.
+player, deck, and match record. Hide the artwork column in narrow portrait
+layouts so player and deck names have more room to wrap. Restore the full
+standings in landscape. On landscape screens that are too narrow to fit every
+column, keep horizontal scrolling inside the accessible table region.
 
 Use the same square archetype crop as player history in the standings and
 round matchups. Show a simple deck icon when artwork is unavailable and keep
@@ -121,15 +121,21 @@ Link the deck name to the captured decklist when available and to the archetype
 page when the list is missing.
 
 Start with Round 1 just below the standings table and show each round expanded
-in order. Use one column of matches on narrow screens and two when the round has
-room. Give each match in the two-column grid a quiet, square-cornered border.
+in order. List matches with the highest player match points entering the round
+first. Break ties by the other player's points, then keep the recorded order.
+Put awarded byes last. On narrow screens, use one column of matches and center
+a slightly larger round heading above it. Keep equal space above and below
+each horizontal divider. After the last match, use the round spacing alone.
+Use two columns when the round has room and give each match a quiet,
+square-cornered border. In the two-column layout, use the same space above
+Round 1 as between rounds.
 In wide matches, place the artwork at both outer edges. In narrow matches, stack the
 players with artwork on the left and game wins on the right. Use square-cornered
 artwork the height of a player row, flush with the box edge and spaced away from
 the name. Separate the linked player name and archetype with a vertical bar.
 Put draw details below a divider so the artwork uses the same size for every result.
-For an awarded bye, put “Bye” in the opponent position and a dash in the score
-position.
+For an awarded bye in a stacked match, put “Bye” in the score position. In wide
+matches, put “Bye” in the opponent position and a dash in the score position.
 
 ## Archetype details
 
