@@ -37,7 +37,7 @@ export function formatPercentage(record: ResultRecord, kind: RecordKind) {
   const rate = winPercentage(record, kind);
   return rate === null ? "—" : `${(rate * 100).toFixed(1)}%`;
 }
-export function eventPoints(record: ResultRecord) {
+export function eventPoints(record: Pick<ResultRecord, "wins" | "draws">) {
   return 3 * record.wins + record.draws;
 }
 
