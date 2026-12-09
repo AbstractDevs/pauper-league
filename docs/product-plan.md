@@ -98,8 +98,9 @@ count toward the leaderboard. The agreed provisional rules are:
 - Select up to five completed events by points, then match win percentage, then
   game win percentage, then recency; use the higher stable event ID for otherwise
   identical selections. Include every participant, including zero-point players.
-- Calculate percentages from combined records as wins divided by wins plus
-  losses, excluding draws. No decisive results displays “—” and ranks as zero.
+- Calculate percentages from combined records. For matches, divide wins plus
+  half the draws by the sum of match wins, losses, and draws. For games, divide
+  wins by wins plus losses. A zero denominator displays “—” and ranks as zero.
 - Include awarded bye wins and game scores. Players equal on selected-event
   points and both percentages share competition ranks (1, 2, 2, 4).
 - Only points and rank use selected events. Display full-season trophies,

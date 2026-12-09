@@ -64,6 +64,14 @@ it("sorts counted points, numeric records, and full-season percentages with unde
       matchRecord: { wins: 0, losses: 0, draws: 3 },
     },
   };
+  const empty = {
+    ...c,
+    id: "empty",
+    fullSeason: {
+      ...c.fullSeason,
+      matchRecord: { wins: 0, losses: 0, draws: 0 },
+    },
+  };
   expect(
     sortStandings([a, b], "points", "descending").map((p) => p.id)
   ).toEqual(["b", "a"]);
@@ -71,11 +79,15 @@ it("sorts counted points, numeric records, and full-season percentages with unde
     sortStandings([a, b], "matchRecord", "descending").map((p) => p.id)
   ).toEqual(["b", "a"]);
   expect(
-    sortStandings([a, b, c], "matchWinRate", "descending").map((p) => p.id)
-  ).toEqual(["a", "b", "c"]);
+    sortStandings([a, b, c, empty], "matchWinRate", "descending").map(
+      (p) => p.id
+    )
+  ).toEqual(["a", "c", "b", "empty"]);
   expect(
-    sortStandings([a, b, c], "matchWinRate", "ascending").map((p) => p.id)
-  ).toEqual(["b", "a", "c"]);
+    sortStandings([a, b, c, empty], "matchWinRate", "ascending").map(
+      (p) => p.id
+    )
+  ).toEqual(["b", "c", "a", "empty"]);
   const tiedWins = {
     ...b,
     fullSeason: {

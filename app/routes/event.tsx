@@ -186,13 +186,13 @@ function FinalStandings({
                 </td>
                 <td>{formatRecord(entry.matchRecord)}</td>
                 <td className="event-win-rate">
-                  {formatPercentage(entry.matchRecord)}
+                  {formatPercentage(entry.matchRecord, "match")}
                 </td>
                 <td className="event-game-record">
                   {formatRecord(entry.gameRecord)}
                 </td>
                 <td className="event-win-rate">
-                  {formatPercentage(entry.gameRecord)}
+                  {formatPercentage(entry.gameRecord, "game")}
                 </td>
               </tr>
             ))}

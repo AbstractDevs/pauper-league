@@ -177,9 +177,16 @@ function Standings({
                       </td>
                       <td>{player.events.length}</td>
                       <td>{formatRecord(player.fullSeason.matchRecord)}</td>
-                      <td>{formatPercentage(player.fullSeason.matchRecord)}</td>
+                      <td>
+                        {formatPercentage(
+                          player.fullSeason.matchRecord,
+                          "match"
+                        )}
+                      </td>
                       <td>{formatRecord(player.fullSeason.gameRecord)}</td>
-                      <td>{formatPercentage(player.fullSeason.gameRecord)}</td>
+                      <td>
+                        {formatPercentage(player.fullSeason.gameRecord, "game")}
+                      </td>
                     </tr>
                   ))}
                 </tbody>
