@@ -147,7 +147,7 @@ export function DeckViewer({
       </aside>
       <dialog
         ref={dialog}
-        className="deck-preview-dialog"
+        className="detail-dialog deck-preview-dialog"
         aria-labelledby={`${id}-preview`}
         onClose={() => setDialogCard(undefined)}
       >

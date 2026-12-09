@@ -2,13 +2,15 @@ import { DecklistLink } from "~/components/decklist-link";
 import { ArchetypeArt } from "~/components/archetype-art";
 import { archetypeForLabel } from "~/domain/archetype";
 import { eventPath } from "~/domain/deck";
-import { capturedDeckId } from "~/services/history.server";
+import { Matchups } from "~/components/matchups";
+import { collectMatchups } from "~/domain/matchups";
+import { capturedDeckId, history } from "~/services/history.server";
 import { Link } from "react-router";
 import { Badge } from "~/components/ui/badge";
 import { formatPercentage, formatRecord } from "~/domain/leaderboard";
 import { eventDate } from "~/lib/date";
 import { loadLeaderboardViews } from "~/services/leaderboard.server";
-import { useLeaderboardView } from "~/lib/leaderboard-view";
+import { playerProfilePath, useLeaderboardView } from "~/lib/leaderboard-view";
 import type { Route } from "./+types/player";
 
 export async function loader({ params }: Route.LoaderArgs) {
@@ -16,9 +18,21 @@ export async function loader({ params }: Route.LoaderArgs) {
   const profiles = views.flatMap(({ players, ...view }) => {
     const player = players.find((player) => player.slug === params.playerSlug);
     if (!player) return [];
+    const matches = collectMatchups(
+      history,
+      player.id,
+      new Set(player.events.map((event) => event.id))
+    );
     return [
       {
         ...view,
+        matchupColumns: players.map(({ id, name, rank, slug }) => ({
+          id,
+          name,
+          rank,
+          href: `${playerProfilePath(slug, view.query)}#matchups`,
+          meetings: matches.get(id) ?? [],
+        })),
         player: {
           ...player,
           events: player.events.map((event) => ({
@@ -103,6 +117,12 @@ export default function Player({
           Trophies mark 3–0 events.
         </p>
       </section>
+      <Matchups
+        key={`${player.id}:${view.id}`}
+        id="matchups"
+        playerId={player.id}
+        columns={view.matchupColumns}
+      />
       <section
         className="section-block player-events"
         aria-labelledby="player-events-heading"

@@ -101,6 +101,15 @@ copy. Put the provisional scoring explanation in a keyboard-accessible details
 element. Player pages use compact statistic blocks and event rows that stack on
 phones; counted-event badges remain visible without hover.
 
+Place Matchups between the profile statistics and Event results. Put the score
+explanation in a footnote directly below the table. Keep one column per ranked
+player and always highlight the profile player's column. Stack game-score
+tiles with the latest meeting at the top. Give wins, losses, and
+draws distinct colors in both themes, with stronger colors for 2–0 and 0–2.
+Scale the Overall match-record colors consistently across profiles. Keep scores
+readable without color and open meeting details on selection. Preserve all
+columns in a focusable horizontal scroll region with the row labels pinned.
+
 ## Event results
 
 Use the event name as a compact page heading directly above the standings table.

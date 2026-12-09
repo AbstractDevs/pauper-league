@@ -1,6 +1,10 @@
 import { useSyncExternalStore } from "react";
 import { useSearchParams } from "react-router";
 
+export function playerProfilePath(slug: string, view: string) {
+  return `/players/${encodeURIComponent(slug)}?view=${encodeURIComponent(view)}`;
+}
+
 /** Keep existing /leaderboards bookmarks on Season 1; explicit views are shareable. */
 export function selectLeaderboardView<T extends { id: string; query: string }>(
   views: readonly T[],
