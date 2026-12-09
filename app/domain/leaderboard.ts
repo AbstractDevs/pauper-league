@@ -34,7 +34,10 @@ export function formatRecord(record: ResultRecord) {
 }
 
 export function formatPercentage(record: ResultRecord, kind: RecordKind) {
-  const rate = winPercentage(record, kind);
+  return formatWinRate(winPercentage(record, kind));
+}
+
+export function formatWinRate(rate: number | null) {
   return rate === null ? "—" : `${(rate * 100).toFixed(1)}%`;
 }
 export function eventPoints(record: ResultRecord) {

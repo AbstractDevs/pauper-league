@@ -87,6 +87,7 @@
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
           "placement": 1,
+          "opponentMatchWinRate": 0.37,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -229,6 +230,7 @@
           "playerName": "Nick B",
           "archetype": "Mono Red Madness",
           "placement": 2,
+          "opponentMatchWinRate": 0.407,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -327,6 +329,7 @@
           "playerName": "Chase H",
           "archetype": "Dimir Terror",
           "placement": 3,
+          "opponentMatchWinRate": 0.389,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -465,6 +468,7 @@
           "playerName": "Greg S",
           "archetype": "White Weenie",
           "placement": 4,
+          "opponentMatchWinRate": 0.704,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -587,6 +591,7 @@
           "playerName": "Alex M",
           "archetype": "Grixis Affinity",
           "placement": 5,
+          "opponentMatchWinRate": 0.611,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -721,6 +726,7 @@
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
           "placement": 6,
+          "opponentMatchWinRate": 0.481,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -839,6 +845,7 @@
           "playerName": "Sam E",
           "archetype": "Boros Synthesizer",
           "placement": 7,
+          "opponentMatchWinRate": 0.889,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -953,6 +960,7 @@
           "playerName": "Alex L",
           "archetype": "Altar Tron",
           "placement": 8,
+          "opponentMatchWinRate": 0.593,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1087,6 +1095,7 @@
           "playerName": "Josh E",
           "archetype": "Monster Tron",
           "placement": 9,
+          "opponentMatchWinRate": 0.481,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1406,6 +1415,7 @@
           "playerName": "Sam E",
           "archetype": "GW Bogles",
           "placement": 1,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1524,6 +1534,7 @@
           "playerName": "Alex M",
           "archetype": "Naya Gates",
           "placement": 2,
+          "opponentMatchWinRate": 0.333,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1654,6 +1665,7 @@
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
           "placement": 3,
+          "opponentMatchWinRate": 0.667,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1784,6 +1796,7 @@
           "playerName": "Chase H",
           "archetype": "Dimir Terror",
           "placement": 4,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -1922,6 +1935,7 @@
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
           "placement": 5,
+          "opponentMatchWinRate": 0.444,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2052,6 +2066,7 @@
           "playerName": "Josh E",
           "archetype": "Elves",
           "placement": 6,
+          "opponentMatchWinRate": 0.667,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2158,6 +2173,7 @@
           "playerName": "Greg S",
           "archetype": "Dimir Terror",
           "placement": 7,
+          "opponentMatchWinRate": 0.593,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2292,6 +2308,7 @@
           "playerName": "Alex L",
           "archetype": "Altar Tron",
           "placement": 8,
+          "opponentMatchWinRate": 0.333,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2426,6 +2443,7 @@
           "playerName": "Ben B",
           "archetype": "Grixis Affinity",
           "placement": 9,
+          "opponentMatchWinRate": 0.593,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2556,6 +2574,7 @@
           "playerName": "Lily M",
           "archetype": "Golgari Food",
           "placement": 10,
+          "opponentMatchWinRate": 0.704,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -2875,6 +2894,7 @@
           "playerName": "Josh E",
           "archetype": "Grixis Affinity",
           "placement": 1,
+          "opponentMatchWinRate": 0.63,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3013,6 +3033,7 @@
           "playerName": "Sam E",
           "archetype": "Persistent Petitioners",
           "placement": 2,
+          "opponentMatchWinRate": 0.722,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3127,6 +3148,7 @@
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
           "placement": 3,
+          "opponentMatchWinRate": 0.481,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3253,6 +3275,7 @@
           "playerName": "Nick B",
           "archetype": "Rakdos Madness",
           "placement": 4,
+          "opponentMatchWinRate": 0.444,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3371,6 +3394,7 @@
           "playerName": "Chase H",
           "archetype": "Jund Wildfire",
           "placement": 5,
+          "opponentMatchWinRate": 0.519,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3517,6 +3541,7 @@
           "playerName": "Greg S",
           "archetype": "Eggs Tron",
           "placement": 6,
+          "opponentMatchWinRate": 0.407,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3659,6 +3684,7 @@
           "playerName": "Will O",
           "archetype": "Jund Wildfire",
           "placement": 7,
+          "opponentMatchWinRate": 0.667,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3805,6 +3831,7 @@
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
           "placement": 8,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -3927,6 +3954,7 @@
           "playerName": "Nate M",
           "archetype": "Golgari Food",
           "placement": 9,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4250,6 +4278,7 @@
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
           "placement": 1,
+          "opponentMatchWinRate": 0.667,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4372,6 +4401,7 @@
           "playerName": "Josh E",
           "archetype": "Elves",
           "placement": 2,
+          "opponentMatchWinRate": 0.667,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4486,6 +4516,7 @@
           "playerName": "Chase H",
           "archetype": "Jund Wildfire",
           "placement": 3,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4632,6 +4663,7 @@
           "playerName": "Sam E",
           "archetype": "Mono Blue Faeries",
           "placement": 4,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4726,6 +4758,7 @@
           "playerName": "Nick B",
           "archetype": "Mono Red Rally",
           "placement": 5,
+          "opponentMatchWinRate": 0.667,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4828,6 +4861,7 @@
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
           "placement": 6,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -4946,6 +4980,7 @@
           "playerName": "Jens H",
           "archetype": "Reality Acid",
           "placement": 7,
+          "opponentMatchWinRate": 0.5,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5231,6 +5266,7 @@
           "playerName": "Brenden B",
           "archetype": "Naya Gates",
           "placement": 1,
+          "opponentMatchWinRate": 0.444,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5353,6 +5389,7 @@
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
           "placement": 2,
+          "opponentMatchWinRate": 0.667,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5471,6 +5508,7 @@
           "playerName": "Nate M",
           "archetype": "Golgari Gardens",
           "placement": 3,
+          "opponentMatchWinRate": 0.5,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5601,6 +5639,7 @@
           "playerName": "Josh E",
           "archetype": "White Weenie",
           "placement": 4,
+          "opponentMatchWinRate": 0.333,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5715,6 +5754,7 @@
           "playerName": "Greg S",
           "archetype": "Gruul Eldrazi",
           "placement": 5,
+          "opponentMatchWinRate": 0.833,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5833,6 +5873,7 @@
           "playerName": "Sam D",
           "archetype": "Monster Tron",
           "placement": 6,
+          "opponentMatchWinRate": 0.833,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -5967,6 +6008,7 @@
           "playerName": "Sam E",
           "archetype": "Mono Black Sacrifice",
           "placement": 7,
+          "opponentMatchWinRate": 0.667,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6224,6 +6266,7 @@
           "playerName": "Brenden B",
           "archetype": "Dimir Control",
           "placement": 1,
+          "opponentMatchWinRate": 0.444,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6354,6 +6397,7 @@
           "playerName": "Josh E",
           "archetype": "Altar Tron",
           "placement": 2,
+          "opponentMatchWinRate": 0.444,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6492,6 +6536,7 @@
           "playerName": "Sam E",
           "archetype": "Cycling Storm",
           "placement": 3,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6614,6 +6659,7 @@
           "playerName": "Jens H",
           "archetype": "UWx Familiar",
           "placement": 4,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6831,6 +6877,7 @@
           "playerName": "Sam D",
           "archetype": "GW Bogles",
           "placement": 1,
+          "opponentMatchWinRate": 0.444,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -6949,6 +6996,7 @@
           "playerName": "Chase H",
           "archetype": "Jund Wildfire",
           "placement": 2,
+          "opponentMatchWinRate": 0.778,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -7095,6 +7143,7 @@
           "playerName": "Tanner B",
           "archetype": "Grixis Affinity",
           "placement": 3,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -7233,6 +7282,7 @@
           "playerName": "Sam E",
           "archetype": "Hot Dogs",
           "placement": 4,
+          "opponentMatchWinRate": 0.444,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -7343,6 +7393,7 @@
           "playerName": "Josh E",
           "archetype": "UG Turbofog",
           "placement": 5,
+          "opponentMatchWinRate": 0.444,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -7473,6 +7524,7 @@
           "playerName": "Brenden B",
           "archetype": "Dimir Control",
           "placement": 6,
+          "opponentMatchWinRate": 0.667,
           "dropped": false,
           "deck": {
             "status": "captured",
@@ -7619,6 +7671,7 @@
           "playerName": "Dan C",
           "archetype": "Dimir Poison",
           "placement": 7,
+          "opponentMatchWinRate": 0.778,
           "dropped": false,
           "deck": {
             "status": "missing",
@@ -7631,6 +7684,7 @@
           "playerName": "Nick A",
           "archetype": "Gruul Eldrazi",
           "placement": 8,
+          "opponentMatchWinRate": 0.556,
           "dropped": false,
           "deck": {
             "status": "missing",

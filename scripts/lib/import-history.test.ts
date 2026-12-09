@@ -9,7 +9,7 @@ import { normalizeResults } from "./normalize-results";
 
 const path = "data/tournaments/2026_06_06/2026_06_06.json";
 const deckPath = "data/tournaments/2026_06_06/decks/2026_06_06-example.txt";
-function source() {
+function source(opponentMatchWinRate?: number | null) {
   return {
     id: 1,
     name: "Event",
@@ -28,6 +28,7 @@ function source() {
         losses: 0,
         draws: 0,
         matchPoints: 3,
+        omwp: opponentMatchWinRate,
       },
     ],
     roundViews: [
@@ -110,6 +111,17 @@ describe("complete history import", () => {
       { placement: 1, dropped: true },
     ]);
   });
+  it.each([
+    [0.407, 0.407],
+    [0, 0],
+    [null, null],
+    [undefined, null],
+  ])("imports opponent match win rate %s as %s", (sourceRate, expected) => {
+    const { history } = importHistory([input(source(sourceRate))]);
+    expect(history.events[0]!.registrations[0]!.opponentMatchWinRate).toBe(
+      expected
+    );
+  });
   it("keeps missing lists explicit, whether or not a URL was recorded", () => {
     expect(
       importHistory([{ ...input(), decks: [] }]).history.events[0]!
@@ -167,6 +179,12 @@ describe("complete history import", () => {
       "invalid published rank",
       (data: ReturnType<typeof source>) => {
         data.standings[0]!.rank = 0;
+      },
+    ],
+    [
+      "opponent match win rate outside the unit interval",
+      (data: ReturnType<typeof source>) => {
+        data.standings[0]!.omwp = 1.1;
       },
     ],
     [

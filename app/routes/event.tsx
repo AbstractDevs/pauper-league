@@ -1,5 +1,6 @@
 import { Link } from "react-router";
 import { ArchetypeArt } from "~/components/archetype-art";
+import { SortableColumnHeader } from "~/components/sortable-column-header";
 import { TrophyIcon } from "~/components/trophy-icon";
 import { archetypeForLabel } from "~/domain/archetype";
 import { deckPath } from "~/domain/deck";
@@ -8,8 +9,16 @@ import {
   eventPoints,
   formatPercentage,
   formatRecord,
+  formatWinRate,
 } from "~/domain/leaderboard";
 import { playerSlug } from "~/domain/player-slug";
+import {
+  compareRecord,
+  compareWinPercentage,
+  compareWinRates,
+  type SortDirection,
+} from "~/lib/standings-sort";
+import { useStandingsSort } from "~/lib/use-standings-sort";
 import { history } from "~/services/history.server";
 import { loadOverview } from "~/services/overview.server";
 import type { Route } from "./+types/event";
@@ -39,14 +48,16 @@ export async function loader({ params }: Route.LoaderArgs) {
       placement,
       slug: playerSlug(playerNames.get(playerId) ?? playerName),
       archetype: archetypeForLabel(archetype),
+      opponentMatchWinRate: registration.opponentMatchWinRate ?? null,
       matchRecord: result.matchRecord,
       gameRecord: result.gameRecord,
       deckId: deck.status === "captured" ? deck.snapshot.id : null,
     };
   });
   return {
+    id: event.id,
     name: event.name,
-    entries: entries.sort((a, b) => a.placement - b.placement),
+    entries,
     rounds: [...event.rounds]
       .sort((a, b) => a.number - b.number)
       .map(({ id, number, matches }) => ({
@@ -64,6 +75,76 @@ export const meta: Route.MetaFunction = ({ loaderData }) => [
 type Entry = Route.ComponentProps["loaderData"]["entries"][number];
 type Match =
   Route.ComponentProps["loaderData"]["rounds"][number]["matches"][number];
+
+const eventColumns = [
+  { key: "placement", label: "Place", className: "event-place" },
+  { key: "playerName", label: "Player", className: "event-player" },
+  { key: "deck", label: "Deck", className: "event-deck" },
+  { key: "points", label: "Event points", className: "event-points" },
+  {
+    key: "matchRecord",
+    label: "Match record",
+    className: "event-match-record",
+  },
+  { key: "matchWinRate", label: "Match win %", className: "event-win-rate" },
+  {
+    key: "opponentMatchWinRate",
+    label: "Opponent win %",
+    className: "event-opponent-win-rate",
+  },
+  { key: "gameRecord", label: "Game record", className: "event-game-record" },
+  { key: "gameWinRate", label: "Game win %", className: "event-win-rate" },
+] as const;
+
+type EventSortKey = (typeof eventColumns)[number]["key"];
+
+function defaultEventSortDirection(key: EventSortKey): SortDirection {
+  return key === "placement" || key === "playerName" || key === "deck"
+    ? "ascending"
+    : "descending";
+}
+
+function compareEntries(
+  a: Entry,
+  b: Entry,
+  key: EventSortKey,
+  direction: SortDirection
+) {
+  const sign = direction === "ascending" ? 1 : -1;
+  switch (key) {
+    case "placement":
+      return sign * (a.placement - b.placement);
+    case "playerName":
+      return sign * a.playerName.localeCompare(b.playerName);
+    case "deck":
+      return sign * a.archetype.name.localeCompare(b.archetype.name);
+    case "points":
+      return sign * (eventPoints(a.matchRecord) - eventPoints(b.matchRecord));
+    case "matchRecord":
+    case "gameRecord":
+      return sign * compareRecord(a[key], b[key]);
+    case "matchWinRate":
+      return compareWinPercentage(
+        a.matchRecord,
+        b.matchRecord,
+        "match",
+        direction
+      );
+    case "gameWinRate":
+      return compareWinPercentage(
+        a.gameRecord,
+        b.gameRecord,
+        "game",
+        direction
+      );
+    case "opponentMatchWinRate":
+      return compareWinRates(
+        a.opponentMatchWinRate,
+        b.opponentMatchWinRate,
+        direction
+      );
+  }
+}
 
 function EventPlayerLink({ entry }: { entry: Entry }) {
   return (
@@ -103,6 +184,16 @@ function FinalStandings({
   eventName: string;
   entries: Entry[];
 }) {
+  const { sort, changeSort } = useStandingsSort<EventSortKey>(
+    "placement",
+    defaultEventSortDirection
+  );
+  const sortedEntries = [...entries].sort(
+    (a, b) =>
+      compareEntries(a, b, sort.key, sort.direction) ||
+      a.placement - b.placement
+  );
+
   return (
     <section
       className="section-block event-standings"
@@ -113,6 +204,9 @@ function FinalStandings({
           {eventName}
         </h1>
       </div>
+      <p className="event-standings-scroll-hint data-note">
+        Scroll the table to see more statistics.
+      </p>
       <section
         className="table-scroll"
         aria-label="Final standings table"
@@ -125,34 +219,20 @@ function FinalStandings({
               <th scope="col" className="event-standings-art">
                 <span className="sr-only">Deck artwork</span>
               </th>
-              <th scope="col" className="event-place" aria-sort="ascending">
-                Place
-              </th>
-              <th scope="col" className="event-player">
-                Player
-              </th>
-              <th scope="col" className="event-deck">
-                Deck
-              </th>
-              <th scope="col" className="event-points">
-                Event points
-              </th>
-              <th scope="col" className="event-match-record">
-                Match record
-              </th>
-              <th scope="col" className="event-win-rate">
-                Match win %
-              </th>
-              <th scope="col" className="event-game-record">
-                Game record
-              </th>
-              <th scope="col" className="event-win-rate">
-                Game win %
-              </th>
+              {eventColumns.map(({ key, label, className }) => (
+                <SortableColumnHeader
+                  key={key}
+                  className={className}
+                  label={label}
+                  direction={sort.key === key ? sort.direction : undefined}
+                  onSort={() => changeSort(key)}
+                  scrollOnFocus
+                />
+              ))}
             </tr>
           </thead>
           <tbody>
-            {entries.map((entry) => (
+            {sortedEntries.map((entry) => (
               <tr key={entry.playerId}>
                 <td className="event-standings-art">
                   <Link
@@ -187,6 +267,9 @@ function FinalStandings({
                 <td>{formatRecord(entry.matchRecord)}</td>
                 <td className="event-win-rate">
                   {formatPercentage(entry.matchRecord, "match")}
+                </td>
+                <td className="event-opponent-win-rate">
+                  {formatWinRate(entry.opponentMatchWinRate)}
                 </td>
                 <td className="event-game-record">
                   {formatRecord(entry.gameRecord)}
@@ -274,7 +357,11 @@ export default function Event({ loaderData: event }: Route.ComponentProps) {
   );
   return (
     <>
-      <FinalStandings eventName={event.name} entries={event.entries} />
+      <FinalStandings
+        key={event.id}
+        eventName={event.name}
+        entries={event.entries}
+      />
       <section
         className="section-block event-round-results"
         aria-label="Round Results"

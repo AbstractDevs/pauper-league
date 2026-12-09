@@ -784,7 +784,7 @@ summary:focus-visible {
 .standings-table thead th {
   padding-block: 8px;
 }
-.standings-table thead button {
+.table-sort-button {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -800,17 +800,21 @@ summary:focus-visible {
   text-transform: inherit;
   cursor: pointer;
 }
-.standings-table thead th:nth-child(2) button {
+.standings-table thead th:nth-child(2) .table-sort-button,
+.event-standings-table :is(.event-player, .event-deck) .table-sort-button {
   justify-content: flex-start;
 }
-.standings-table thead button svg {
+.table-sort-button svg {
   width: 12px;
   height: 12px;
   flex-shrink: 0;
 }
-.standings-table thead th[aria-sort] button,
-.standings-table thead button:hover {
+th[aria-sort] .table-sort-button,
+.table-sort-button:hover {
   color: var(--primary);
+}
+.table-sort-button:focus-visible {
+  outline-offset: -2px;
 }
 .standings-table thead th:nth-child(3) {
   padding-inline: 4px;
@@ -1282,7 +1286,12 @@ summary:focus-visible {
 }
 
 .event-standings {
+  container-type: inline-size;
   padding-block-end: 0;
+}
+.event-standings-scroll-hint {
+  display: none;
+  padding: 0 0 8px;
 }
 .event-standings-title {
   font-size: clamp(1.625rem, 3vw, 2rem);
@@ -1290,7 +1299,7 @@ summary:focus-visible {
   overflow-wrap: anywhere;
 }
 .event-standings-table {
-  min-width: 40rem;
+  min-width: 46rem;
   table-layout: fixed;
   text-align: center;
   font-variant-numeric: tabular-nums;
@@ -1323,16 +1332,23 @@ summary:focus-visible {
   border-radius: 0;
 }
 .event-standings-table thead .event-place {
-  width: 3.25rem;
+  width: 3.5rem;
+  padding-inline: 4px;
 }
 .event-standings-table thead .event-player {
-  width: 19%;
+  width: 16%;
 }
 .event-standings-table thead .event-deck {
-  width: 22%;
+  width: 18%;
+}
+.event-standings-table thead .event-opponent-win-rate {
+  width: 6.25rem;
 }
 .event-standings-table :is(.event-player, .event-deck) {
   text-align: left;
+}
+.event-standings-table :is(.event-player, .event-deck) .table-sort-button {
+  padding-inline: 4px;
 }
 .event-standings-table .event-points {
   font-weight: 600;
@@ -1516,43 +1532,37 @@ summary:focus-visible {
     margin-inline-end: 0;
   }
 }
-@media (orientation: portrait) and (max-width: 700px) {
-  .event-standings-table {
-    min-width: 0;
+@container (width < 52rem) {
+  .event-standings-table thead .event-player {
+    width: 5rem;
   }
-  .event-standings-table :is(.event-win-rate, .event-game-record) {
-    display: none;
+  .event-standings .table-scroll {
+    scroll-padding-inline-start: 5rem;
+  }
+  .event-standings-table .event-player {
+    position: sticky;
+    inset-inline-start: 0;
+    z-index: 1;
+    background: var(--background);
   }
   .event-standings-table thead .event-player {
-    width: 23%;
+    background: var(--surface);
   }
   .event-standings-table thead .event-deck {
-    width: 27%;
+    width: 6rem;
   }
 }
-@media (orientation: portrait) and (max-width: 480px) {
-  .event-standings-table .event-points {
-    display: none;
+@container (width < 46rem) {
+  .event-standings-scroll-hint {
+    display: block;
   }
+}
+@media (max-width: 480px) {
   .event-standings-table thead th {
     letter-spacing: 0.03em;
   }
   .event-standings-table thead .event-standings-art {
     width: 44px;
-  }
-  .event-standings-table thead .event-place {
-    width: 2.75rem;
-    font-size: 0.6875rem;
-    letter-spacing: normal;
-  }
-  .event-standings-table thead .event-player {
-    width: auto;
-  }
-  .event-standings-table thead .event-deck {
-    width: 26%;
-  }
-  .event-standings-table thead .event-match-record {
-    width: 3.625rem;
   }
   .event-standings-table :is(th, td):not(.event-standings-art) {
     padding-inline: 4px;
