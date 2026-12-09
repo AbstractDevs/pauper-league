@@ -34,9 +34,10 @@ export function ScoringRules({ lifetime = false }: { lifetime?: boolean }) {
         </>
       )}
       <p>
-        Win percentages are wins divided by wins plus losses; draws are
-        excluded. With no decisive results, we show “—” and use zero for
-        ranking. Byes count as awarded match wins and game scores.
+        Match win percentage counts a draw as half a win and includes it in
+        total matches. Game win percentage divides wins by wins plus losses.
+        Missing percentages show as “—” and rank as zero. Byes count as awarded
+        match wins and game scores.
       </p>
       <p>
         Trophies mark exactly 3 wins, 0 losses, and 0 draws in a completed

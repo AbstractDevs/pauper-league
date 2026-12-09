@@ -63,12 +63,12 @@ describe("provisional best-five standings", () => {
   });
   it("selects cutoff ties by match percentage, then game percentage, before recency", () => {
     const events = [0, 1, 2, 3].map((i) => event(String(i), record(3)));
-    events.push(event("4", record(1, 1, 1), record(3, 2)));
+    events.push(event("4", record(0, 1, 3), record(3, 2)));
     events.push({
-      ...event("5", record(1, 2, 1), record(6)),
+      ...event("5", record(1, 3), record(6)),
       date: "2026-02-01",
     });
-    events.push(event("6", record(1, 1, 1), record(4, 2)));
+    events.push(event("6", record(0, 1, 3), record(4, 2)));
     const result = buildLeaderboard(season(events))[0]!;
     expect(
       result.events.filter((event) => event.counted).map((event) => event.id)
@@ -137,12 +137,28 @@ describe("provisional best-five standings", () => {
     const aggregated = buildLeaderboard(
       season([event("one", record(1)), event("two", record(1, 2))])
     )[0]!;
-    expect(winPercentage(aggregated.selected.matchRecord)).toBe(0.5);
+    expect(winPercentage(aggregated.selected.matchRecord, "match")).toBe(0.5);
   });
-  it("excludes draws from both percentages, earns draw points, and handles no decisive results", () => {
-    expect(winPercentage(record(1, 1, 1))).toBe(0.5);
-    expect(formatPercentage(record(0, 0, 3))).toBe("—");
-    expect(formatPercentage(record(0, 3))).toBe("0.0%");
+  it("uses half-win match draws to break a points tie", () => {
+    const ranked = buildLeaderboard(
+      season([
+        event("a", record(1, 3), record(6), "a"),
+        event("b", record(0, 1, 3), record(0, 6), "b"),
+      ])
+    );
+    expect(ranked.map((p) => [p.id, p.rank])).toEqual([
+      ["b", 1],
+      ["a", 2],
+    ]);
+  });
+  it("counts match draws as half wins and preserves game and zero-result percentages", () => {
+    expect(winPercentage(record(2, 0, 1), "match")).toBe(2.5 / 3);
+    expect(winPercentage(record(2, 1), "match")).toBe(2 / 3);
+    expect(formatPercentage(record(0, 0, 3), "match")).toBe("50.0%");
+    expect(formatPercentage(record(0), "match")).toBe("—");
+    expect(formatPercentage(record(0, 3), "match")).toBe("0.0%");
+    expect(winPercentage(record(2, 0, 1), "game")).toBe(1);
+    expect(formatPercentage(record(0, 0, 3), "game")).toBe("—");
     const result = buildLeaderboard(
       season([event("one", record(0, 0, 3), record(0, 0, 3))])
     )[0]!;

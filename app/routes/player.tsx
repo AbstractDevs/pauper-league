@@ -82,12 +82,12 @@ export default function Player({
             ["Match record", formatRecord(player.fullSeason.matchRecord)],
             [
               "Match win percentage",
-              formatPercentage(player.fullSeason.matchRecord),
+              formatPercentage(player.fullSeason.matchRecord, "match"),
             ],
             ["Game record", formatRecord(player.fullSeason.gameRecord)],
             [
               "Game win percentage",
-              formatPercentage(player.fullSeason.gameRecord),
+              formatPercentage(player.fullSeason.gameRecord, "game"),
             ],
           ].map(([label, value]) => (
             <div key={label}>
@@ -97,9 +97,10 @@ export default function Player({
           ))}
         </dl>
         <p className="data-note">
-          Records are wins–losses–draws. Win percentages exclude draws; “—”
-          means no decisive results. Awarded byes are included. Trophies mark
-          3–0 events.
+          Records are wins–losses–draws. A drawn match counts as half a win in
+          match win percentage. Game win percentage divides wins by wins plus
+          losses. Missing percentages show as “—”. Awarded byes are included.
+          Trophies mark 3–0 events.
         </p>
       </section>
       <section

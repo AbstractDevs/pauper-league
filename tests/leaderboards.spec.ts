@@ -3,6 +3,7 @@ import { expect, test } from "@playwright/test";
 test("standings search preserves ranks and player pages survive direct navigation and refresh", async ({
   page,
   request,
+  isMobile,
 }) => {
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
@@ -11,6 +12,24 @@ test("standings search preserves ranks and player pages survive direct navigatio
     "Leaderboards"
   );
   await expect(page.locator("tbody tr")).toHaveCount(17);
+  const nick = page.locator("tbody tr").filter({
+    has: page.getByRole("link", { name: "Nick B", exact: true }),
+  });
+  if (isMobile) {
+    await nick.getByRole("link", { name: "Nick B", exact: true }).click();
+    const matchWinPercentage = page.getByText("Match win percentage", {
+      exact: true,
+    });
+    await expect(
+      matchWinPercentage.locator("xpath=following-sibling::dd")
+    ).toHaveText("61.1%");
+    await expect(page.getByText("61.1%", { exact: true })).toBeVisible();
+    await page.getByRole("link", { name: "Back to leaderboards" }).click();
+  } else {
+    await expect(
+      nick.getByRole("cell", { name: "61.1%", exact: true })
+    ).toBeVisible();
+  }
   const name = page.getByRole("link", { name: "Josh E", exact: true });
   const originalRank = await name
     .locator("xpath=../..")
@@ -40,7 +59,7 @@ test("standings search preserves ranks and player pages survive direct navigatio
     .getByText("How provisional scoring works", { exact: true })
     .click();
   await expect(
-    page.getByText(/Win percentages are wins divided/)
+    page.getByText(/Match win percentage counts a draw as half a win/)
   ).toBeVisible();
   expect((await request.get("players/unknown"))?.status()).toBe(404);
   expect(errors).toEqual([]);

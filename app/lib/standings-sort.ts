@@ -40,9 +40,10 @@ export function sortStandings(
       comparison =
         ar.wins - br.wins || br.losses - ar.losses || ar.draws - br.draws;
     } else {
-      const record = key === "matchWinRate" ? "matchRecord" : "gameRecord";
-      const ar = winPercentage(a.fullSeason[record]),
-        br = winPercentage(b.fullSeason[record]);
+      const kind = key === "matchWinRate" ? "match" : "game";
+      const record = kind === "match" ? "matchRecord" : "gameRecord";
+      const ar = winPercentage(a.fullSeason[record], kind),
+        br = winPercentage(b.fullSeason[record], kind);
       // Undefined percentages stay last in either direction.
       if (ar === null && br !== null) return 1;
       if (br === null && ar !== null) return -1;

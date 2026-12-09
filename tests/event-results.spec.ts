@@ -40,6 +40,18 @@ for (const colorScheme of ["light", "dark"] as const) {
     await expect(rows.locator(".event-place")).toHaveText(
       Array.from({ length: 9 }, (_, index) => String(index + 1))
     );
+    const nick = rows.filter({
+      has: page.getByRole("link", { name: "Nick B", exact: true }),
+    });
+    if (isMobile) await page.setViewportSize({ width: 844, height: 390 });
+    await expect(nick.locator(".event-win-rate:visible")).toHaveText([
+      "83.3%",
+      "62.5%",
+    ]);
+    await expect(
+      rows.first().locator(".event-win-rate:visible").first()
+    ).toHaveText("100.0%");
+    if (isMobile) await page.setViewportSize({ width: 390, height: 844 });
     await expect(
       rows.first().getByText("Trophy for a 3–0 finish")
     ).toBeAttached();

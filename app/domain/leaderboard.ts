@@ -1,22 +1,40 @@
 import type { ResultRecord, Season } from "./season";
 import { playerSlug } from "./player-slug";
 
-export function winPercentage(record: ResultRecord): number | null {
-  const decisive = record.wins + record.losses;
-  return decisive ? record.wins / decisive : null;
+type RecordKind = "match" | "game";
+
+function winRateParts(record: ResultRecord, kind: RecordKind) {
+  const draws = kind === "match" ? record.draws : 0;
+  return {
+    weightedWins: record.wins + 0.5 * draws,
+    total: record.wins + record.losses + draws,
+  };
 }
 
-/** Compare exact ratios before rounding for display; no decisive results rank as zero. */
-function compareRates(a: ResultRecord, b: ResultRecord) {
-  return b.wins * (a.wins + a.losses || 1) - a.wins * (b.wins + b.losses || 1);
+export function winPercentage(
+  record: ResultRecord,
+  kind: RecordKind
+): number | null {
+  const { weightedWins, total } = winRateParts(record, kind);
+  return total ? weightedWins / total : null;
+}
+
+/** Compare exact ratios before rounding for display; missing percentages rank as zero. */
+function compareRates(a: ResultRecord, b: ResultRecord, kind: RecordKind) {
+  const first = winRateParts(a, kind);
+  const second = winRateParts(b, kind);
+  return (
+    second.weightedWins * (first.total || 1) -
+    first.weightedWins * (second.total || 1)
+  );
 }
 
 export function formatRecord(record: ResultRecord) {
   return `${record.wins}–${record.losses}–${record.draws}`;
 }
 
-export function formatPercentage(record: ResultRecord) {
-  const rate = winPercentage(record);
+export function formatPercentage(record: ResultRecord, kind: RecordKind) {
+  const rate = winPercentage(record, kind);
   return rate === null ? "—" : `${(rate * 100).toFixed(1)}%`;
 }
 export function eventPoints(record: ResultRecord) {
@@ -60,14 +78,13 @@ function total(events: readonly PlayerEvent[]) {
   };
 }
 
-function compareScores(
-  a: ReturnType<typeof total>,
-  b: ReturnType<typeof total>
-) {
+type Score = Pick<PlayerEvent, "points" | "matchRecord" | "gameRecord">;
+
+function compareScores(a: Score, b: Score) {
   return (
     b.points - a.points ||
-    compareRates(a.matchRecord, b.matchRecord) ||
-    compareRates(a.gameRecord, b.gameRecord)
+    compareRates(a.matchRecord, b.matchRecord, "match") ||
+    compareRates(a.gameRecord, b.gameRecord, "game")
   );
 }
 
@@ -126,9 +143,7 @@ function buildStandings(events: Season["events"], eventLimit: number) {
       const counted = [...player.events]
         .sort(
           (a, b) =>
-            b.points - a.points ||
-            compareRates(a.matchRecord, b.matchRecord) ||
-            compareRates(a.gameRecord, b.gameRecord) ||
+            compareScores(a, b) ||
             b.date.localeCompare(a.date) ||
             b.id.localeCompare(a.id, "en", { numeric: true })
         )
