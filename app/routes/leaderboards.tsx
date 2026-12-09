@@ -1,15 +1,15 @@
 import { useState } from "react";
 import { Link } from "react-router";
-import { ArrowUp, ArrowDown, ArrowUpDown } from "lucide-react";
 import {
   defaultSortDirection,
   sortStandings,
   standingsColumns,
   type StandingsSortKey,
-  type SortDirection,
 } from "~/lib/standings-sort";
+import { useStandingsSort } from "~/lib/use-standings-sort";
 import { Badge } from "~/components/ui/badge";
 import { ScoringRules } from "~/components/scoring-rules";
+import { SortableColumnHeader } from "~/components/sortable-column-header";
 import { TrophyIcon } from "~/components/trophy-icon";
 import { formatPercentage, formatRecord } from "~/domain/leaderboard";
 import { loadLeaderboardViews } from "~/services/leaderboard.server";
@@ -37,10 +37,10 @@ function Standings({
 }) {
   const { players } = view;
   const [search, setSearch] = useState("");
-  const [sort, setSort] = useState<{
-    key: StandingsSortKey;
-    direction: SortDirection;
-  }>({ key: "rank", direction: "ascending" });
+  const { sort, changeSort } = useStandingsSort<StandingsSortKey>(
+    "rank",
+    defaultSortDirection
+  );
   const shown = sortStandings(
     players.filter((player) =>
       player.name
@@ -50,17 +50,6 @@ function Standings({
     sort.key,
     sort.direction
   );
-  function changeSort(key: StandingsSortKey) {
-    setSort((previous) => ({
-      key,
-      direction:
-        previous.key === key
-          ? previous.direction === "ascending"
-            ? "descending"
-            : "ascending"
-          : defaultSortDirection(key),
-    }));
-  }
   return (
     <>
       <section className="section-block" aria-labelledby="standings-heading">
@@ -128,26 +117,16 @@ function Standings({
                 </caption>
                 <thead>
                   <tr>
-                    {standingsColumns.map(({ key, label }) => {
-                      const active = sort.key === key;
-                      const Icon = active
-                        ? sort.direction === "ascending"
-                          ? ArrowUp
-                          : ArrowDown
-                        : ArrowUpDown;
-                      return (
-                        <th
-                          key={key}
-                          scope="col"
-                          aria-sort={active ? sort.direction : undefined}
-                        >
-                          <button type="button" onClick={() => changeSort(key)}>
-                            <span>{label}</span>
-                            <Icon aria-hidden="true" />
-                          </button>
-                        </th>
-                      );
-                    })}
+                    {standingsColumns.map(({ key, label }) => (
+                      <SortableColumnHeader
+                        key={key}
+                        label={label}
+                        direction={
+                          sort.key === key ? sort.direction : undefined
+                        }
+                        onSort={() => changeSort(key)}
+                      />
+                    ))}
                   </tr>
                 </thead>
                 <tbody>

@@ -9,6 +9,10 @@ export const EventPlacement = Schema.Number.check(
   Schema.isInt(),
   Schema.isGreaterThan(0)
 );
+export const OpponentMatchWinRate = Schema.Number.check(
+  Schema.isGreaterThanOrEqualTo(0),
+  Schema.isLessThanOrEqualTo(1)
+);
 const Source = Schema.Struct({ path: Text, sha256: Text });
 const Card = Schema.Struct({
   name: Text,
@@ -41,6 +45,9 @@ export const History = Schema.Struct({
           playerName: Text,
           archetype: Text,
           placement: EventPlacement,
+          opponentMatchWinRate: Schema.optionalKey(
+            Schema.NullOr(OpponentMatchWinRate)
+          ),
           dropped: Schema.Boolean,
           deck: Schema.Union([
             Schema.Struct({

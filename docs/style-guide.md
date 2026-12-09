@@ -105,11 +105,12 @@ phones; counted-event badges remain visible without hover.
 
 Use the event name as a compact page heading directly above the standings table.
 
-As the standings table narrows, collapse secondary columns before placement,
-player, deck, and match record. Keep those four and the artwork visible in portrait and let
-long player and deck names wrap. Restore the full standings in landscape. On
-landscape screens that are too narrow to fit every column, keep horizontal
-scrolling inside the accessible table region.
+Default to ascending Event placement and preserve the published placement when
+sorting. Use the leaderboard's sortable header buttons and active direction
+indicators. Keep all columns available at every width. On narrow screens, keep
+artwork, placement, player, and deck at the start of the table, wrap long names,
+and provide a scroll hint above the focusable table region. Pin the player column
+while scrolling so results stay associated with each player.
 
 Use the same square archetype crop as player history in the standings and
 round matchups. Show a simple deck icon when artwork is unavailable and keep

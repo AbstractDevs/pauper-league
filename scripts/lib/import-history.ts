@@ -1,6 +1,10 @@
 import { createHash } from "node:crypto";
 import { Schema } from "effect";
-import { EventPlacement, History } from "../../app/domain/history.ts";
+import {
+  EventPlacement,
+  History,
+  OpponentMatchWinRate,
+} from "../../app/domain/history.ts";
 import { Season } from "../../app/domain/season.ts";
 import {
   normalizeResults,
@@ -22,6 +26,7 @@ const SourceEvent = Schema.Struct({
     Schema.Struct({
       ...SourceStanding.fields,
       rank: EventPlacement,
+      omwp: Schema.optionalKey(Schema.NullOr(OpponentMatchWinRate)),
       name: Text,
       archetype: Text,
       deckUrl: Schema.NullOr(Text),
@@ -225,6 +230,7 @@ export function importHistory(inputs: InputEvent[]) {
           playerName: row.name,
           archetype: row.archetype,
           placement: row.rank,
+          opponentMatchWinRate: row.omwp ?? null,
           dropped: row.dropped,
           deck,
         };
