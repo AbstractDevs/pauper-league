@@ -19,7 +19,7 @@ export const meta: Route.MetaFunction = () => [
   { title: "Leaderboards — Abstract Pauper" },
 ];
 export const loader = () => loadLeaderboardViews();
-import { useLeaderboardView } from "~/lib/leaderboard-view";
+import { playerProfilePath, useLeaderboardView } from "~/lib/leaderboard-view";
 
 export default function Leaderboards({
   loaderData: { views },
@@ -134,9 +134,7 @@ function Standings({
                     <tr key={player.id}>
                       <td>{player.rank}</td>
                       <th scope="row">
-                        <Link
-                          to={`/players/${encodeURIComponent(player.slug)}?view=${view.query}`}
-                        >
+                        <Link to={playerProfilePath(player.slug, view.query)}>
                           {player.name}
                         </Link>
                         {player.fullSeason.trophies > 0 && (

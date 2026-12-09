@@ -112,9 +112,11 @@ count toward the leaderboard. The agreed provisional rules are:
   beside player names, with a ×N multiplier for multiple trophies. Hide columns from right to left
   as available width shrinks, always showing rank, player, and points. All
   statistics remain available on the player page.
-- Minimal player pages show season rank and counted points, full-season records
-  and percentages, and event results identifying which events count. Deeper
-  analysis and further player-page design remain future work.
+- Player pages show rank and counted points, records and percentages, Matchups,
+  and event results identifying which events count. Matchups follows the profile's
+  season or Lifetime view and includes every reported match against another
+  player, including those outside the best five. Awarded byes are excluded from
+  Matchups.
 
 ## Leaderboard views
 
